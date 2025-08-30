@@ -1,0 +1,56 @@
+Port      Name               Status       Vlan       Duplex  Speed Type
+Gi1/1     ESEORAGRIDB1_EROG2 disabled     169          auto   auto 10/100/1000-TX
+Gi1/2     ESEORAGRIDB1_EROG4 disabled     169          auto   auto 10/100/1000-TX
+Gi1/3     ESEORAGRIDB1_PRIV2 disabled     905          auto   auto 10/100/1000-TX
+Gi1/4                        notconnect   1            auto   auto 10/100/1000-TX
+Gi1/5     ESEORAGRIDB1_EROG1 disabled     169          auto   auto 10/100/1000-TX
+Gi1/6     ESEORAGRIDB1_EROG3 disabled     169          auto   auto 10/100/1000-TX
+Gi1/7     ESEORAGRIDB2_PRIV2 notconnect   905          auto   auto 10/100/1000-TX
+Gi1/8                        notconnect   1            auto   auto 10/100/1000-TX
+Gi1/9     EPGSRV-ESE1_LAN2   notconnect   44           auto   auto 10/100/1000-TX
+Gi1/10                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/11    esecmsanyapp01_LAN notconnect   633          auto   auto 10/100/1000-TX
+Gi1/12    esecmsanyapp01_LAN notconnect   169          auto   auto 10/100/1000-TX
+Gi1/13                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/14    esecmsanyapp02_LAN notconnect   633          auto   auto 10/100/1000-TX
+Gi1/15    esecmsanypp2 lan4  notconnect   169          auto   auto 10/100/1000-TX
+Gi1/16    ESEORAGRIDB3_PrePr disabled     809          auto   auto 10/100/1000-TX
+Gi1/17    ESEORAGRIDB3_PrePr disabled     809          auto   auto 10/100/1000-TX
+Gi1/18    esesbedb2_CL1      notconnect   907          auto   auto 10/100/1000-TX
+Gi1/19                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/20    vparSAP1_LAN02     notconnect   42           auto   auto 10/100/1000-TX
+Gi1/21    vparIBMS_LAN04_pro notconnect   42           auto   auto 10/100/1000-TX
+Gi1/22                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/23                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/24    eseoragridb3_LAN9  notconnect   905          auto   auto 10/100/1000-TX
+Gi1/25    Kenan1-I/O-10-nic1 notconnect   42           auto   auto 10/100/1000-TX
+Gi1/26                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/27    Kenan2-I/O-12-nic1 notconnect   42           auto   auto 10/100/1000-TX
+Gi1/28                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/29    Kenan1-I/O-10-nic2 notconnect   626          auto   auto 10/100/1000-TX
+Gi1/30    Kenan1-I/O-9-nic2  notconnect   626          auto   auto 10/100/1000-TX
+Gi1/31                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/32                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/33    nPAR-1 SCMSDBS1    notconnect   42           auto   auto 10/100/1000-TX
+Gi1/34                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/35                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/36                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/37                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/38                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/39    cluster_vparSAP1   notconnect   632          auto   auto 10/100/1000-TX
+Gi1/40                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/41    cluster_vparSAP1   notconnect   632          auto   auto 10/100/1000-TX
+Gi1/42    vparIBMS_LAN01     notconnect   42           auto   auto 10/100/1000-TX
+Gi1/43                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/44    vparSAP1_LAN01     notconnect   42           auto   auto 10/100/1000-TX
+Gi1/45                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/46                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/47                       notconnect   1            auto   auto 10/100/1000-TX
+Gi1/48    parPREPIBMS_LAN0   notconnect   809          auto   auto 10/100/1000-TX
+Te1/49    P2P_MSG-CIE-DSF1   connected    trunk        full    10G 10GBase-SR
+Te1/50    P2P_MSG-CIE-DSF2   connected    trunk        full    10G 10GBase-SR
+Po1       siebel-1_prod      notconnect   126          auto   auto 
+Po4       vparSAP1-2         notconnect   42           auto   auto 
+Po5       parPREPIBMS        notconnect   809          auto   auto 
+Po10      ESEORAGRIDB1_EROG  disabled     169          auto   auto 
+Po11      ESEORAGRIDB3_PREPR disabled     809          auto   auto 

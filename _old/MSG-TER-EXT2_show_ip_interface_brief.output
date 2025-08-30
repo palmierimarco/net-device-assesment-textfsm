@@ -1,0 +1,178 @@
+Interface              IP-Address      OK? Method Status                Protocol
+GigabitEthernet1/1     unassigned      YES unset  up                    up
+GigabitEthernet1/2     unassigned      YES unset  up                    up
+GigabitEthernet1/3     unassigned      YES unset  up                    up
+GigabitEthernet1/4     unassigned      YES unset  administratively down down
+GigabitEthernet1/5     unassigned      YES unset  up                    up
+GigabitEthernet1/6     unassigned      YES unset  down                  down
+GigabitEthernet1/7     unassigned      YES TFTP   administratively down down
+GigabitEthernet1/8     unassigned      YES unset  up                    up
+GigabitEthernet1/9     unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/10    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/11    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/12    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/13    unassigned      YES unset  administratively down down
+GigabitEthernet1/14    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/15    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/16    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/17    unassigned      YES unset  administratively down down
+GigabitEthernet1/18    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/19    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/20    unassigned      YES unset  administratively down down
+GigabitEthernet1/21    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/22    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/23    unassigned      YES NVRAM  administratively down down
+GigabitEthernet1/24    unassigned      YES unset  administratively down down
+GigabitEthernet2/1     unassigned      YES unset  up                    up
+GigabitEthernet2/2     unassigned      YES unset  up                    up
+GigabitEthernet2/3     unassigned      YES unset  up                    up
+GigabitEthernet2/4     unassigned      YES unset  administratively down down
+GigabitEthernet2/5     unassigned      YES unset  up                    up
+GigabitEthernet2/6     unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/7     unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/8     unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/9     unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/10    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/11    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/12    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/13    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/14    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/15    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/16    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/17    unassigned      YES unset  down                  down
+GigabitEthernet2/18    unassigned      YES unset  up                    up
+GigabitEthernet2/19    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/20    unassigned      YES unset  administratively down down
+GigabitEthernet2/21    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/22    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/23    unassigned      YES NVRAM  administratively down down
+GigabitEthernet2/24    unassigned      YES TFTP   administratively down down
+TenGigabitEthernet3/1  unassigned      YES unset  up                    up
+TenGigabitEthernet3/2  unassigned      YES unset  up                    up
+TenGigabitEthernet3/3  unassigned      YES unset  up                    up
+TenGigabitEthernet3/4  unassigned      YES unset  up                    down
+TenGigabitEthernet4/1  unassigned      YES unset  up                    up
+TenGigabitEthernet4/2  unassigned      YES unset  up                    up
+TenGigabitEthernet4/3  10.72.254.90    YES NVRAM  up                    up
+TenGigabitEthernet4/4  unassigned      YES unset  up                    up
+GigabitEthernet5/1     unassigned      YES unset  up                    up
+GigabitEthernet5/2     unassigned      YES unset  administratively down down
+GigabitEthernet6/1     unassigned      YES unset  up                    up
+GigabitEthernet6/2     unassigned      YES unset  administratively down down
+GigabitEthernet8/1     unassigned      YES unset  up                    up
+GigabitEthernet8/2     unassigned      YES TFTP   down                  down
+GigabitEthernet8/3     unassigned      YES TFTP   administratively down down
+GigabitEthernet8/4     unassigned      YES TFTP   down                  down
+GigabitEthernet8/5     unassigned      YES unset  down                  down
+GigabitEthernet8/6     unassigned      YES unset  up                    up
+GigabitEthernet8/7     unassigned      YES TFTP   down                  down
+GigabitEthernet8/8     unassigned      YES TFTP   down                  down
+GigabitEthernet8/9     unassigned      YES TFTP   down                  down
+GigabitEthernet8/10    unassigned      YES TFTP   administratively down down
+GigabitEthernet8/11    unassigned      YES TFTP   down                  down
+GigabitEthernet8/12    unassigned      YES TFTP   administratively down down
+GigabitEthernet8/13    unassigned      YES unset  down                  down
+GigabitEthernet8/14    unassigned      YES unset  up                    up
+GigabitEthernet8/15    unassigned      YES unset  down                  down
+GigabitEthernet8/16    unassigned      YES unset  down                  down
+GigabitEthernet8/17    unassigned      YES unset  administratively down down
+GigabitEthernet8/18    unassigned      YES unset  administratively down down
+GigabitEthernet8/19    unassigned      YES unset  administratively down down
+GigabitEthernet8/20    unassigned      YES unset  down                  down
+GigabitEthernet8/21    unassigned      YES unset  down                  down
+GigabitEthernet8/22    unassigned      YES unset  down                  down
+GigabitEthernet8/23    unassigned      YES TFTP   down                  down
+GigabitEthernet8/24    unassigned      YES unset  up                    up
+GigabitEthernet8/25    unassigned      YES unset  up                    up
+GigabitEthernet8/26    unassigned      YES unset  down                  down
+GigabitEthernet8/27    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/28    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/29    unassigned      YES unset  administratively down down
+GigabitEthernet8/30    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/31    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/32    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/33    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/34    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/35    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/36    unassigned      YES unset  down                  down
+GigabitEthernet8/37    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/38    unassigned      YES unset  up                    up
+GigabitEthernet8/39    unassigned      YES unset  down                  down
+GigabitEthernet8/40    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/41    unassigned      YES unset  administratively down down
+GigabitEthernet8/42    unassigned      YES unset  administratively down down
+GigabitEthernet8/43    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/44    unassigned      YES unset  up                    up
+GigabitEthernet8/45    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/46    unassigned      YES NVRAM  down                  down
+GigabitEthernet8/47    unassigned      YES unset  up                    up
+GigabitEthernet8/48    unassigned      YES NVRAM  down                  down
+GigabitEthernet9/1     unassigned      YES unset  down                  down
+GigabitEthernet9/2     unassigned      YES unset  down                  down
+GigabitEthernet9/3     unassigned      YES TFTP   administratively down down
+GigabitEthernet9/4     unassigned      YES unset  down                  down
+GigabitEthernet9/5     unassigned      YES unset  down                  down
+GigabitEthernet9/6     unassigned      YES TFTP   administratively down down
+GigabitEthernet9/7     unassigned      YES TFTP   down                  down
+GigabitEthernet9/8     unassigned      YES TFTP   down                  down
+GigabitEthernet9/9     unassigned      YES unset  down                  down
+GigabitEthernet9/10    unassigned      YES unset  down                  down
+GigabitEthernet9/11    unassigned      YES unset  administratively down down
+GigabitEthernet9/12    unassigned      YES unset  administratively down down
+GigabitEthernet9/13    unassigned      YES unset  administratively down down
+GigabitEthernet9/14    unassigned      YES unset  administratively down down
+GigabitEthernet9/15    unassigned      YES unset  administratively down down
+GigabitEthernet9/16    unassigned      YES unset  administratively down down
+GigabitEthernet9/17    unassigned      YES unset  down                  down
+GigabitEthernet9/18    unassigned      YES unset  down                  down
+GigabitEthernet9/19    unassigned      YES unset  administratively down down
+GigabitEthernet9/20    unassigned      YES unset  down                  down
+GigabitEthernet9/21    unassigned      YES unset  down                  down
+GigabitEthernet9/22    unassigned      YES unset  down                  down
+GigabitEthernet9/23    unassigned      YES TFTP   down                  down
+GigabitEthernet9/24    unassigned      YES TFTP   down                  down
+GigabitEthernet9/25    unassigned      YES unset  administratively down down
+GigabitEthernet9/26    unassigned      YES NVRAM  administratively down down
+GigabitEthernet9/27    unassigned      YES unset  administratively down down
+GigabitEthernet9/28    unassigned      YES unset  down                  down
+GigabitEthernet9/29    unassigned      YES TFTP   down                  down
+GigabitEthernet9/30    unassigned      YES unset  down                  down
+GigabitEthernet9/31    unassigned      YES NVRAM  administratively down down
+GigabitEthernet9/32    unassigned      YES NVRAM  administratively down down
+GigabitEthernet9/33    unassigned      YES unset  down                  down
+GigabitEthernet9/34    unassigned      YES unset  down                  down
+GigabitEthernet9/35    unassigned      YES unset  down                  down
+GigabitEthernet9/36    unassigned      YES TFTP   administratively down down
+GigabitEthernet9/37    unassigned      YES unset  down                  down
+GigabitEthernet9/38    unassigned      YES unset  up                    up
+GigabitEthernet9/39    unassigned      YES TFTP   administratively down down
+GigabitEthernet9/40    unassigned      YES NVRAM  administratively down down
+GigabitEthernet9/41    unassigned      YES unset  administratively down down
+GigabitEthernet9/42    unassigned      YES unset  down                  down
+GigabitEthernet9/43    unassigned      YES TFTP   administratively down down
+GigabitEthernet9/44    unassigned      YES NVRAM  administratively down down
+GigabitEthernet9/45    unassigned      YES unset  administratively down down
+GigabitEthernet9/46    unassigned      YES NVRAM  administratively down down
+GigabitEthernet9/47    unassigned      YES unset  administratively down down
+GigabitEthernet9/48    unassigned      YES NVRAM  administratively down down
+Loopback0              10.72.255.16    YES NVRAM  up                    up
+Loopback10             unassigned      YES NVRAM  up                    up
+Port-channel10         unassigned      YES unset  up                    up
+Port-channel30         unassigned      YES unset  up                    up
+Port-channel40         unassigned      YES unset  up                    up
+Port-channel50         unassigned      YES unset  up                    up
+Port-channel60         unassigned      YES unset  up                    up
+Port-channel70         unassigned      YES unset  down                  down
+Port-channel75         unassigned      YES unset  down                  down
+Port-channel85         unassigned      YES unset  administratively down down
+Port-channel95         unassigned      YES unset  administratively down down
+Vlan1                  unassigned      YES NVRAM  administratively down down
+Vlan500                10.72.250.226   YES manual up                    up
+Vlan510                10.72.159.3     YES NVRAM  up                    up
+Vlan520                10.72.19.85     YES NVRAM  administratively down down
+Vlan544                1.1.1.2         YES manual up                    up
+Vlan547                10.72.19.58     YES NVRAM  up                    up
+Vlan563                10.72.63.3      YES NVRAM  administratively down down
+Vlan589                10.72.58.253    YES NVRAM  administratively down down
+Vlan590                10.72.199.3     YES NVRAM  up                    up
+Vlan595                10.72.152.3     YES manual administratively down down

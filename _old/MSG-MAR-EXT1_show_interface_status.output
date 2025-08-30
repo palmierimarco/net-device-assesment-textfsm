@@ -1,0 +1,167 @@
+Port         Name               Status       Vlan       Duplex  Speed Type
+Gi1/1        P2P_MSG-CIE_EXT-A2 connected    trunk        full   1000 1000BaseLH
+Gi1/2        P2P_MSG-CIE-EXT-A3 connected    trunk        full   1000 1000BaseLH
+Gi1/3        P2P_MSG-CIE_EXT-A4 connected    trunk        full   1000 1000BaseLH
+Gi1/4                           disabled     routed       full   1000 No Transceiver
+Gi1/5        MSG-MCR-EXT 1/0/49 connected    trunk        full   1000 1000BaseLH
+Gi1/6        VIPRION-SRX        notconnect   588          full   1000 1000BaseLH
+Gi1/7                           disabled     routed       full   1000 1000BaseLH
+Gi1/8        P2P_MSG-CIE_EXT-A2 connected    trunk        full   1000 1000BaseLH
+Gi1/9                           disabled     routed       full   1000 No Transceiver
+Gi1/10                          disabled     routed       full   1000 No Transceiver
+Gi1/11       P2P_MSG-N7K-SPA-1- disabled     1            full   1000 No Transceiver
+Gi1/12                          disabled     routed       full   1000 No Transceiver
+Gi1/13       P2P_SWITCH1_BT_APP disabled     524          full   1000 No Transceiver
+Gi1/14                          disabled     routed       full   1000 No Transceiver
+Gi1/15                          disabled     routed       full   1000 No Transceiver
+Gi1/16                          disabled     routed       full   1000 No Transceiver
+Gi1/17       P2P_BMS-C2_D1      disabled     1            full   1000 No Transceiver
+Gi1/18                          disabled     routed       full   1000 No Transceiver
+Gi1/19                          disabled     routed       full   1000 No Transceiver
+Gi1/20       Router_Juniper_str disabled     582          full   1000 No Transceiver
+Gi1/21                          disabled     routed       full   1000 No Transceiver
+Gi1/22       TEST_MPLS_VPN      disabled     1            full   1000 No Transceiver
+Gi1/23                          disabled     routed       full   1000 No Transceiver
+Gi1/24       MPLS Fornitori - A disabled     1            full   1000 1000BaseLH
+Gi2/1        P2P_MSG-CIE_EXT-A2 connected    trunk        full   1000 1000BaseLH
+Gi2/2        P2P_MSG-CIE-EXT-A3 connected    trunk        full   1000 1000BaseLH
+Gi2/3        P2P_MSG-CIE_EXT-A4 connected    trunk        full   1000 1000BaseLH
+Gi2/4        P2P_MSG-CIE-DSF-A8 disabled     1            full   1000 No Transceiver
+Gi2/5        P2P_MSG-CIE_EXT-A2 connected    trunk        full   1000 1000BaseLH
+Gi2/6                           disabled     routed       full   1000 No Transceiver
+Gi2/7        P2P_MSG-MAR-ANCHOR disabled     1            full   1000 No Transceiver
+Gi2/8                           disabled     routed       full   1000 No Transceiver
+Gi2/9                           disabled     routed       full   1000 No Transceiver
+Gi2/10       ADM_FASTWEB_CALL_C notconnect   unassigned   full   1000 1000BaseSX
+Gi2/11                          disabled     routed       full   1000 No Transceiver
+Gi2/12                          disabled     routed       full   1000 No Transceiver
+Gi2/13       ***Switch EBD ***  connected    513          full   1000 1000BaseLH
+Gi2/14                          disabled     routed       full   1000 No Transceiver
+Gi2/15                          disabled     routed       full   1000 No Transceiver
+Gi2/16                          disabled     routed       full   1000 No Transceiver
+Gi2/17       P2P_PaloAlto_Main_ notconnect   588          full   1000 1000BaseLH
+Gi2/18       P2P_PaloAlto_Main_ connected    588          full   1000 1000BaseLH
+Gi2/19                          disabled     routed       full   1000 No Transceiver
+Gi2/20       Technology Juniper disabled     588          full   1000 No Transceiver
+Gi2/21                          disabled     routed       full   1000 No Transceiver
+Gi2/22                          disabled     routed       full   1000 No Transceiver
+Gi2/23                          disabled     routed       full   1000 No Transceiver
+Gi2/24                          disabled     1            full   1000 1000BaseLH
+Te3/1        ASA-SSP40-Outside- connected    trunk        full    10G 10Gbase-SR
+Te3/2        ASA-SSP40-Inside-P connected    trunk        full    10G 10Gbase-SR
+Te3/3        PTP_MSG-MAR-4500X- connected    trunk        full    10G 10Gbase-SR
+Te3/4        MONITORING_MSG-S2- monitoring   unassigned   full    10G 10Gbase-SR
+Te4/1        P2P_MSG-TER-EXT2_T connected    trunk        full    10G 10Gbase-LR
+Te4/2        P2P_Juniper_QFX520 connected    trunk        full    10G 10Gbase-LR
+Te4/3        P2P_MSG-MAR-EXT-N9 connected    trunk        full    10G 10Gbase-LR
+Te4/4        MSG-N9K-TER-CORE-0 connected    routed       full    10G 10Gbase-LR
+Gi5/1        P2P_MSG-TER-EXT2_G connected    trunk        full   1000 1000BaseLH
+Gi5/2        P2P_MSG-TER-EXT2_G disabled     1            full   1000 No Transceiver
+Gi6/1        P2P_MSG-TER-EXT2_G connected    trunk        full   1000 1000BaseLH
+Gi6/2        P2P_MSG-TER-EXT2_G disabled     1            full   1000 No Transceiver
+Gi8/1        DLPMONMI-ESE01 LAN notconnect   1            full   auto 10/100/1000BaseT
+Gi8/2        FWHP01A_ETH3       disabled     1            auto   auto 10/100/1000BaseT
+Gi8/3        TO_MSG-MAR-EDS_F0/ disabled     511          full    100 10/100/1000BaseT
+Gi8/4                           disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/5                           disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/6        MI-IMPERVA-GW-PRD0 connected    534        a-full a-1000 10/100/1000BaseT
+Gi8/7        Swi-Appiano-1      connected    524        a-full  a-100 10/100/1000BaseT
+Gi8/8        Swi-Appiano-2      connected    524        a-full  a-100 10/100/1000BaseT
+Gi8/9        ASA-SSP40-FAILOVER connected    587        a-full a-1000 10/100/1000BaseT
+Gi8/10                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/11                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/12                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/13       Checkpoint VSXINTM notconnect   521          auto   auto 10/100/1000BaseT
+Gi8/14                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/15       MGT IMPERVA        notconnect   534          full   auto 10/100/1000BaseT
+Gi8/16       MGT F5 Slot1       connected    534        a-full a-1000 10/100/1000BaseT
+Gi8/17       ViprionTRN-SKYGO   notconnect   583          auto   auto 10/100/1000BaseT
+Gi8/18       ViprionTRN-SKYGO   notconnect   583          auto   auto 10/100/1000BaseT
+Gi8/19       VIPRION-OTHERS     notconnect   584          auto   auto 10/100/1000BaseT
+Gi8/20       RouterVerizon_NEW  connected    trunk      a-full a-1000 10/100/1000BaseT
+Gi8/21       BACKUP-P2P_mi-cpe- notconnect   526          full    100 10/100/1000BaseT
+Gi8/22       P2P_MSG-MAR-4500X- disabled     1            auto   auto 10/100/1000BaseT
+Gi8/23                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/24       MGT F5 Slot2       connected    534        a-full a-1000 10/100/1000BaseT
+Gi8/25       P2P_MSG-MAR-ADSL2_ connected    trunk      a-full a-1000 10/100/1000BaseT
+Gi8/26       MGT F5 Slot2       notconnect   534          auto   auto 10/100/1000BaseT
+Gi8/27       MI-F5-01-MNGT-BlAD connected    534        a-full a-1000 10/100/1000BaseT
+Gi8/28                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/29       P2P_MSG-MAR-4500X- disabled     1            auto   auto 10/100/1000BaseT
+Gi8/30                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/31       Globecast_GC-SKYMI connected    530        a-full a-1000 10/100/1000BaseT
+Gi8/32                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/33       ***10.72.19.19_NTB connected    538        a-full a-1000 10/100/1000BaseT
+Gi8/34       ***10.72.19.18_DSM connected    538        a-full a-1000 10/100/1000BaseT
+Gi8/35       Lint_to_MSG-3725-M notconnect   1            full    100 10/100/1000BaseT
+Gi8/36                          notconnect   585          auto   auto 10/100/1000BaseT
+Gi8/37       CiscoCube 10.72.19 connected    548        a-full a-1000 10/100/1000BaseT
+Gi8/38       Transit Verizon Cu connected    553        a-full a-1000 10/100/1000BaseT
+Gi8/39                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/40                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi8/41       Checkpoint VSXIDCM disabled     576          full   auto 10/100/1000BaseT
+Gi8/42       Checkpoint VSXIDCM disabled     576          full   auto 10/100/1000BaseT
+Gi8/43                          notconnect   routed       full   auto 10/100/1000BaseT
+Gi8/44       Checkpoint VSXIDCM connected    521        a-full a-1000 10/100/1000BaseT
+Gi8/45                          notconnect   routed       auto   auto 10/100/1000BaseT
+Gi8/46                          notconnect   routed       auto   auto 10/100/1000BaseT
+Gi8/47       MSG-MAR-4500X-EXT1 connected    510        a-full a-1000 10/100/1000BaseT
+Gi8/48                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi9/1        NETSCALER SDWAN PO notconnect   510          full   auto 10/100/1000BaseT
+Gi9/2        NESCALER SDWAN POC notconnect   598          full   auto 10/100/1000BaseT
+Gi9/3        P2P_mi-fwhp03a_10. notconnect   521          auto   auto 10/100/1000BaseT
+Gi9/4        P2P_MI-VPNHP01A_IL notconnect   521          full   auto 10/100/1000BaseT
+Gi9/5        P2P_MI-VPNHP01A_10 notconnect   563          full   auto 10/100/1000BaseT
+Gi9/6        IPV6HSTMI-PRD01    notconnect   563          full   auto 10/100/1000BaseT
+Gi9/7        MI-FWHP03A_eth2_10 notconnect   506          auto   auto 10/100/1000BaseT
+Gi9/8        MI-FWHP03A_eth3_10 notconnect   542          auto   auto 10/100/1000BaseT
+Gi9/9        ASA-SSP40-FAILOVER connected    587        a-full a-1000 10/100/1000BaseT
+Gi9/10       MI-FWHP03A_ETH5    notconnect   543          auto   auto 10/100/1000BaseT
+Gi9/11                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi9/12       P2P_mi-FWHP01A_10. disabled     563          auto   auto 10/100/1000BaseT
+Gi9/13       P2P_mi-fwhp03a_10. notconnect   563          auto   auto 10/100/1000BaseT
+Gi9/14       MI-FWHP03A_ETH4    disabled     582          auto   auto 10/100/1000BaseT
+Gi9/15       P2P_MSG-MAR-EXT-TB disabled     582          auto   auto 10/100/1000BaseT
+Gi9/16       MI-FWHP03A_ETH6    notconnect   550          auto   auto 10/100/1000BaseT
+Gi9/17       VIMINALE-BKP disme connected    trunk      a-full  a-100 10/100/1000BaseT
+Gi9/18       MI-FWHP02A_eth2_10 notconnect   538          auto   auto 10/100/1000BaseT
+Gi9/19       MI-FWHP02A_eth3_10 notconnect   541          auto   auto 10/100/1000BaseT
+Gi9/20       MI-FWHP04A-ETH2 RI notconnect   1            auto   auto 10/100/1000BaseT
+Gi9/21       ASA-VPN-ALMAWAVE:m notconnect   1            full   auto 10/100/1000BaseT
+Gi9/22       MI-FWHP04A-ETH3    notconnect   1            auto   auto 10/100/1000BaseT
+Gi9/23                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi9/24       MI-FWHP03A eth9    notconnect   549          auto   auto 10/100/1000BaseT
+Gi9/25       MI-FWHP04A-ETH4    notconnect   1            auto   auto 10/100/1000BaseT
+Gi9/26                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi9/27       INSIDE_MI-ASA-VPN  disabled     563          auto   auto 10/100/1000BaseT
+Gi9/28       FAILOVER_MI-ASA-VP notconnect   546          full   auto 10/100/1000BaseT
+Gi9/29       ITTL01 MI-FWHP02A  notconnect   581          auto   auto 10/100/1000BaseT
+Gi9/30       Sniffer_Security   notconnect   507          auto   auto 10/100/1000BaseT
+Gi9/31       DLPMONMI-ESE01 LAN notconnect   507          full   auto 10/100/1000BaseT
+Gi9/32       DLPMONMI-ESE01 LAN notconnect   507          full   auto 10/100/1000BaseT
+Gi9/33       DLPMONMI-ESE01 ILO notconnect   521          full   auto 10/100/1000BaseT
+Gi9/34       SJH007_fw_BB_dati_ notconnect   525          full    100 10/100/1000BaseT
+Gi9/35       MI-FWHP04A-ETH1    notconnect   563          auto   auto 10/100/1000BaseT
+Gi9/36       MI-FWHP04A-ETH5    notconnect   574          auto   auto 10/100/1000BaseT
+Gi9/37       2900 per Intesa Sa connected    528        a-full a-1000 10/100/1000BaseT
+Gi9/38                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi9/39       SJH013_to_2960_fw_ notconnect   512          full    100 10/100/1000BaseT
+Gi9/40       P2P_mi-cpe-unic1-4 connected    526          full    100 10/100/1000BaseT
+Gi9/41       MI-FWHP01A_ETH7    disabled     572          auto   auto 10/100/1000BaseT
+Gi9/42                          notconnect   570          auto   auto 10/100/1000BaseT
+Gi9/43       Speech-Server-ALMA connected    571        a-full a-1000 10/100/1000BaseT
+Gi9/44       MI-FWHP01A_ETH5    disabled     591          auto   auto 10/100/1000BaseT
+Gi9/45       MI-FWHP01A_ETH6    disabled     592          auto   auto 10/100/1000BaseT
+Gi9/46       SJH008_fw_BB_dati_ notconnect   525          full    100 10/100/1000BaseT
+Gi9/47       P2P_MSG-MAR-ADSL_G connected    trunk      a-full a-1000 10/100/1000BaseT
+Gi9/48                          connected    510        a-full a-1000 10/100/1000BaseT
+Po10         P2P_MSG-TER-EXT2_P connected    trunk      a-full a-1000
+Po16         P2P_MSG-MAR-ADSL2  connected    trunk      a-full a-1000
+Po30         P2P_MSG-CIE-EXT-A3 connected    trunk      a-full a-1000
+Po40         P2P_MSG-CIE-EXT-A3 connected    trunk      a-full a-1000
+Po50         P2P_MSG-CIE_EXT-A2 connected    trunk      a-full a-1000
+Po60         P2P_MSG-CIE_EXT-A2 connected    trunk      a-full a-1000
+Po70         ViprionTRN-SKYGO   notconnect   583          auto   auto
+Po75         VIPRION-OTHERS     notconnect   584          auto   auto
+Po85         P2P_MSG-MAR-4500X- disabled     unassigne    auto   auto
+Po95         Checkpoint VSXIDCM disabled     576          full   auto

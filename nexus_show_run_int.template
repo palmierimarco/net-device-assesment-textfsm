@@ -1,0 +1,13 @@
+Value INTERFACE (\S+)
+Value DESC (\w.+)
+Value SWITCHPORT (access|trunk(?! native))
+Value SPEED (\d+)
+Value CHANNEL (\d.+)
+Value VLAN (\d.+)
+
+Start
+  ^interface ${INTERFACE}
+  ^  description ${DESC}
+  ^  channel-group ${CHANNEL}
+  ^  speed ${SPEED}
+  ^  switchport ${SWITCHPORT} (vlan|allowed vlan) ${VLAN} -> Record

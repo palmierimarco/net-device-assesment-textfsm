@@ -1,0 +1,116 @@
+RM-4507-A2-Main#show interfaces status
+
+Port      Name               Status       Vlan       Duplex  Speed Type
+Gi1/1     P2P_RM-4507-A2-PT- disabled     1            full   auto 1000BaseSX
+Gi1/2                        notconnect   1            full   auto No Gbic
+Gi1/3     LINK to RM-4507-A2 disabled     1            full   auto 1000BaseSX
+Gi1/4     P2P_RM-C9800-WLC01 notconnect   110          full   auto 1000BaseT
+Gi1/5     NAC-FORESCOUT-A2-C notconnect   202          full   auto No Gbic
+Gi1/6     NAC-FORESCOUT-A2-M notconnect   1            full   auto No Gbic
+Gi1/7     P2P_RM-3560-A2-PT- disabled     1            full   auto 1000BaseSX
+Gi1/8     BYPASS_ASA_14GIU19 connected    routed       full a-1000 1000BaseSX
+Gi1/9     VRF OFFICE forward connected    routed       full a-1000 1000BaseSX
+Gi1/10    P2P_RM-2960-A2-PT_ disabled     1            full   auto 1000BaseSX
+Gi1/11    P2P_RM-3750-A2-PT_ disabled     1            full   auto 1000BaseSX
+Gi1/12    P2P_RM-3560-A2-PT- disabled     1            full   auto No Gbic
+Gi1/13    P2P_RM-3560-A2-PT- disabled     1            full   auto 1000BaseSX
+Gi1/14    P2_RM-3560-A2-CED0 disabled     1            full   auto 1000BaseSX
+Gi1/15    ***Forescot MGMT** notconnect   1            full   auto 1000BaseSX
+Gi1/16    DHCP 192.168.162.1 notconnect   161          full   auto 1000BaseSX
+Gi1/17                       disabled     1            full   auto No Gbic
+Gi1/18    Prova Quadro       notconnect   265          full   auto No Gbic
+Gi1/19    Quadro elettrico A notconnect   265          full   auto No Gbic
+Gi1/20    A2_VS_19Giugno19   disabled     routed       full   auto No Gbic
+Gi1/21    RM-SAF-WLC2_Servic notconnect   74           full   auto No Gbic
+Gi1/22    *** verso giga 1/2 disabled     routed       full   auto No Gbic
+Gi1/23    SG300-SHELTER MONO disabled     1            full   auto 1000BaseLH
+Gi1/24    *** P2P RM-4507-A2 disabled     routed       full   auto No Gbic
+Gi2/1     P2P_RM-4507-A2-PT- disabled     1            full   auto 1000BaseSX
+Gi2/2     LINK to RM-4507-A2 disabled     1            full   auto 1000BaseSX
+Gi2/3     LINK to RM-4507-A2 disabled     1            full   auto 1000BaseSX
+Gi2/4     P2P_RM-C9800-WLC02 notconnect   110          full   auto 1000BaseT
+Gi2/5     Quadro Elettrico   notconnect   265          full   auto 1000BaseT
+Gi2/6                        disabled     1            full   auto No Gbic
+Gi2/7     P2P_RM-3560-A2-PT- disabled     1            full   auto 1000BaseSX
+Gi2/8     P2P_RM-2960-A2-PT- notconnect   1            full   auto 1000BaseSX
+Gi2/9                        disabled     1            full   auto No Gbic
+Gi2/10    P2P_RM-2960-A2-PT_ disabled     1            full   auto 1000BaseSX
+Gi2/11    P2P_RM-3750-A2-PT_ disabled     1            full   auto 1000BaseSX
+Gi2/12    P2P_RM-3560-A2-PT- disabled     1            full   auto No Gbic
+Gi2/13    P2P_RM-3560-A2-PT- disabled     1            full   auto No Gbic
+Gi2/14    P2_RM-3560-A2-CED0 notconnect   1            full   auto 1000BaseSX
+Gi2/15                       notconnect   1            full   auto 1000BaseSX
+Gi2/16                       disabled     1            full   auto No Gbic
+Gi2/17                       disabled     1            full   auto No Gbic
+Gi2/18    P2P_RM-SAF-WLC2    notconnect   1            full   auto No Gbic
+Gi2/19                       disabled     1            full   auto No Gbic
+Gi2/20    P2P_RM-2960XR-A2-T notconnect   1            full   auto 1000BaseSX
+Gi2/21                       disabled     1            full   auto No Gbic
+Gi2/22    MON SESS x test sm notconnect   1            full   auto No Gbic
+Gi2/23                       disabled     1            full   auto No Gbic
+Gi2/24    *** P2P RM-4507-B2 disabled     routed       full   auto 1000BaseSX
+Te3/1     *** P2P RM-N7k-Cam notconnect   routed       full   auto No XCVR
+Te3/2                        notconnect   routed       full   auto No XCVR
+Te3/3                        disabled     1            full   auto No XCVR
+Te3/4                        disabled     1            full   auto No XCVR
+Te4/1     *** P2P RM-N7k-Cam disabled     routed       full   auto 10GBase-SR
+Te4/2     *** RM-4507-A2-Mai notconnect   1            full   auto 10GBase-SR
+Te4/3                        disabled     1            full   auto No XCVR
+Te4/4                        disabled     1            full   auto No XCVR
+Te5/1                        disabled     1            full   auto No XCVR
+Te5/2                        disabled     1            full   auto No XCVR
+Te5/3     *** P2P Rm-4507-A2 notconnect   routed       full   auto 10GBase-SR
+Te5/4     NAC-FORESCOUT-A2-M notconnect   1            full   auto No XCVR
+Te5/5     NAC-FORESCOUT-B2-M notconnect   1            full   auto 10GBase-SR
+Te5/6     DARKTRACE DT-1108- notconnect   1            full   auto 10GBase-SR
+Te5/7     P2P_ASA-OFFICE-INS disabled     1            full   auto 10GBase-SR
+Te5/8     P2P_ASA-OFFICE-OUT disabled     1            full   auto 10GBase-SR
+Te5/9     VDI-TECHNOLOGY-SEM disabled     1            full   auto No XCVR
+Te5/10    *** P2P RM-N7k-Cam notconnect   routed       full   auto No XCVR
+Te5/11                       disabled     1            full   auto No XCVR
+Te5/12                       disabled     1            full   auto No XCVR
+Te6/1     P2P_RM-2960X-A2-1P disabled     1            full   auto 10GBase-SR
+Te6/2                        notconnect   1            full   auto No XCVR
+Te6/3     P2P_L3_RM-C93180-C connected    routed       full    10G 10GBase-SR
+Te6/4     P2P_RM-C93180-CED- disabled     1            full   auto 10GBase-SR
+Te6/5     RM-C9800-WLC01_TE0 notconnect   1            full   auto 10GBase-SR
+Te6/6     P2P_PA-OFFICE-TBD  disabled     1            full   auto 10GBase-SR
+Te6/7     P2P_PA-OFFICE_TBD  notconnect   1            full   auto 10GBase-SR
+Te6/8     RM-C9800-WLC02_TE0 notconnect   1            full   auto 10GBase-SR
+Te6/9     VDI-TECHNOLOGY-SEM notconnect   1            full   auto No XCVR
+Te6/10    P2P_RM-C9500-OFFIC connected    trunk        full    10G 10GBase-SR
+Te6/11    P2P_RM-BMS-C9300-A disabled     1            full   auto 10GBase-SR
+Te6/12    P2P_RM-2960XR-A2-T connected    trunk        full    10G 10GBase-SR
+Te7/1     P2P_RM-2960X-A2-1P disabled     1            full   auto 10GBase-SR
+Te7/2     P2P_L3_SAL-PE2_xe- connected    routed       full    10G 10GBase-SR
+Te7/3     P2P_L3_RM-C93180-C connected    routed       full    10G 10GBase-SR
+Te7/4     P2P_RM-C93180-CED- connected    trunk        full    10G 10GBase-SR
+Te7/5     RM-C9800-WLC01_TE0 notconnect   1            full   auto 10GBase-SR
+Te7/6     P2P_PA-OFFICE02-TB notconnect   1            full   auto 10GBase-SR
+Te7/7     P2P_PA-OFFICE02-TB notconnect   1            full   auto 10GBase-SR
+Te7/8     RM-C9800-WLC02_TE0 notconnect   1            full   auto 10GBase-SR
+Te7/9                        notconnect   1            full   auto No XCVR
+Te7/10    P2P_RM-C9500-OFFIC connected    trunk        full    10G 10GBase-SR
+Te7/11    P2P_RM-BMS-C9300-A disabled     1            full   auto 10GBase-SR
+Te7/12                       notconnect   1            full   auto No XCVR
+Po1       P2P_RM-4507-A2-PT- notconnect   1            auto   auto
+Po3       Port-Channel to RM notconnect   0            auto   auto
+Po4       P2P_RM-2960-A2-PT- notconnect   1            auto   auto
+Po5       P2P_RM-3750-A2-PT_ notconnect   1            auto   auto
+Po6                          notconnect   0            auto   auto
+Po7       P2P_RM-3560-A2-PT- notconnect   1            auto   auto
+Po8       P2P_RM-3560-A2-PT- notconnect   1            auto   auto
+Po10      P2P_RM-4507-B2-Mai notconnect   0            auto   auto
+Po15      P2P_ASA-OFFICE-INS disabled     0            auto   auto
+Po20      P2P_ASA-OFFICE-OUT disabled     0            auto   auto
+Po25      P2P_RM-SAF-WLC2    notconnect   0            auto   auto
+Po30      P2P_RM-2960X-B2-SA notconnect   0            auto   auto
+Po35      P2_RM-3560-A2-CED0 notconnect   1            auto   auto
+Po40      P2P_RM-C9500-OFFIC connected    trunk      a-full    10G
+Po45      P2P_RM-BMS-C9300-A notconnect   1            auto   auto
+Po50      RM-C9800-WLC01 - W notconnect   1            auto   auto
+Po55      RM-C9800-WLC02 - W notconnect   1            auto   auto
+Po60      TRANSITO OFFICE OU disabled     0            auto   auto
+Po61      TRANSITO OFFICE IN notconnect   0            auto   auto
+Po62      TRANSITO OFFICE OU notconnect   0            auto   auto
+Po63      TRANSITO OFFICE IN notconnect   0            auto   auto

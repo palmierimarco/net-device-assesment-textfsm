@@ -1,0 +1,531 @@
+PORT,NAME,STATUS,VLAN_ID,DUPLEX,SPEED,TYPE
+Te1/1/1,P2P_MSG-CIE-N93180,connected,trunk,full,10G,10Gbase-LR
+Te1/1/2,P2P_MSG-151-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/3,P2P_MSG-152-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/4,P2P_MSG-153-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/5,MSG-C9800-WLC-1_Te,connected,trunk,full,10G,10Gbase-SR
+Te1/1/6, ,disabled,routed,full,10G,10Gbase-LR
+Te1/1/7,P2P_MSG-MAR-VOD_T4,connected,routed,full,10G,10Gbase-SR
+Te1/1/8, ,disabled,routed,full,10G,No Connector
+Te1/1/9,P2P_MSG-131-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/10,P2P_MSG-132-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/11,P2P_MSG-133-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/12,P2P_MSG-111-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/13,P2P_MSG-112-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/14,P2P_MSG-113-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/15,P2P_MSG-271-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/16,P2P_MSG-251-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/17,P2P_MSG-231-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/18,P2P_MSG-211-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/1/19,P2P_MSG-301-OFFICE,connected,trunk,full,10G,10Gbase-LR
+Te1/1/20, ,disabled,routed,full,10G,10Gbase-LR
+Te1/1/21,P2P_MI2-N93180-AVI,connected,routed,full,10G,10Gbase-LR
+Te1/1/22, ,disabled,routed,full,10G,10Gbase-LR
+Te1/1/23,P2P_MSG-251-BRO-AV,connected,trunk,full,10G,10Gbase-LR
+Te1/1/24,P2P_MSG-231-OFFICE,connected,trunk,full,10G,10Gbase-LR
+Te1/1/25,P2P_MSG-121-BRO-AV,connected,trunk,full,10G,10Gbase-LR
+Te1/1/26,P2P_MSG-122-BRO-AV,connected,trunk,full,10G,10Gbase-LR
+Te1/1/27,"""PA-OFF-01_Outside",connected,trunk,full,10G,10Gbase-LR
+Te1/1/28,"""PA-OFF-02_Outside",connected,trunk,full,10G,10Gbase-SR
+Te1/1/29,"""PA-OFF-01_Inside_",connected,trunk,full,10G,10Gbase-LR
+Te1/1/30,"""PA-OFF-02_Inside_",connected,trunk,full,10G,10Gbase-SR
+Te1/1/31,P2P_to_ARISTA_MSG-,monitoring,1,full,10G,10Gbase-SR
+Te1/1/32,P2P_MSG-MAR-OFFICE,connected,trunk,full,10G,10Gbase-SR
+Te1/2/1, ,disabled,routed,full,10G,No Connector
+Te1/2/2,P2P_MSG-141-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/3,P2P_MSG-142-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/4,P2P_MSG-143-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/5,MSG-C9800-WLC-2_Te,connected,trunk,full,10G,10Gbase-LR
+Te1/2/6, ,disabled,routed,full,10G,No Connector
+Te1/2/7,P2P_MSG-MAR-SDXITO,connected,trunk,full,10G,10Gbase-SR
+Te1/2/8, ,disabled,routed,full,10G,No Connector
+Te1/2/9,P2P_MSG-121-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/10,P2P_MSG-122-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/11,P2P_MSG-123-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/12,P2P_MSG-101-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/13,P2P_MSG-102-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/14,P2P_MSG-103-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/15,P2P_MSG-281-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/16,P2P_MSG-261-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/17,P2P_MSG-241-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/18,P2P_MSG-221-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/19,P2P_MSG-2B1-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/20,P2P_MSG-221-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/21,P2P_MSG-221-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te1/2/22, ,disabled,routed,full,10G,No Connector
+Te1/2/23, ,disabled,routed,full,10G,No Connector
+Te1/2/24, ,disabled,routed,full,10G,No Connector
+Te1/2/25, ,disabled,routed,full,10G,No Connector
+Te1/2/26, ,disabled,routed,full,10G,No Connector
+Te1/2/27, ,disabled,routed,full,10G,No Connector
+Te1/2/28, ,disabled,routed,full,10G,No Connector
+Te1/2/29, ,disabled,routed,full,10G,No Connector
+Te1/2/30, ,disabled,routed,full,10G,No Connector
+Te1/2/31,P2P_to_ARISTA_MSG-,monitoring,1,full,10G,10Gbase-LR
+Te1/2/32,P2P_MSG-TER-OFFICE,disabled,routed,full,10G,10Gbase-LR
+Fo1/3/9,P2P_MSG-C6807-TER-,connected,routed,full,40G,40Gbase-LR4
+Fo1/3/10,P2P_MSG-N9K-MAR-CO,connected,routed,full,40G,40Gbase-SR_BD
+Fo1/4/9,P2P_MSG-C6807-TER-,connected,routed,full,40G,40Gbase-LR4
+Fo1/4/10, ,disabled,routed,full,40G,No Connector
+Gi1/5/1,P2P_MSG-143-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/2,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/3,P2P_MSG-271-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/4,P2P_MSG-271-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/5,P2P_MSG-271-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/6,P2P_MSG-271-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/7,P2P_MSG-281-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/8,P2P_MSG-231-BRO,disabled,unassigned,full,1000,1000BaseLH
+Gi1/5/9,P2P_MSG-MAR-DHCP_G,disabled,routed,full,1000,No Transceiver
+Gi1/5/10, ,disabled,routed,full,1000,No Transceiver
+Gi1/5/11,P2P_MSG-221-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/12, ,disabled,routed,full,1000,No Transceiver
+Gi1/5/13, ,disabled,routed,full,1000,No Transceiver
+Gi1/5/14, ,disabled,routed,full,1000,1000BaseLH
+Gi1/5/15,P2P_MSG-251-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/16,P2P_MSG-251-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/17,P2P_MSG-251-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/18,P2P_MSG-211-BUS-b,connected,trunk,full,1000,1000BaseLH
+Gi1/5/19,P2P_MSG-251-BUS,connected,trunk,full,1000,1000BaseLH
+Gi1/5/20,P2P_MSG-251-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/21,P2P_MSG-211-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/22,P2P_MSG-211-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/23,P2P_MSG-211-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/24,P2P_MSG-261-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/25,P2P_MSG-261-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/26,P2P_MSG-261-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/27,P2P_MSG-261-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/28,P2P_MSG-211-DEMORO,disabled,unassigned,full,1000,1000BaseLH
+Gi1/5/29,P2P_MSG-231-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/30,P2P_MSG-231-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/31,P2P_MSG-231-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/32,P2P_MSG-231-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/33, ,disabled,1,full,1000,No Transceiver
+Gi1/5/34,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/35,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/36,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/37,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/38,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/39,P2P_MSG-151-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/40,P2P_MSG-151-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/41,P2P_MSG-152-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/42,P2P_MSG-152-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/43,P2P_MSG-153-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/44,P2P_MSG-153-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/5/45,P2P_MSG-141-BRO,connected,trunk,full,1000,1000BaseLH
+Gi1/5/46,P2P_MSG-142-BRO,connected,trunk,full,1000,1000BaseLH
+Gi1/5/47,P2P_MSG-141-BUS,connected,trunk,full,1000,1000BaseLH
+Gi1/5/48,P2P_MSG-142-BUS,connected,trunk,full,1000,1000BaseLH
+Gi1/6/1,P2P_MSG-281-OFFICE,notconnect,unassigned,full,1000,1000BaseLH
+Gi1/6/2,P2P_MSG-141-TEC,connected,trunk,full,1000,1000BaseLH
+Gi1/6/3,P2P_MSG-143-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/4,P2P_MSG-143-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/5,P2P_MSG-132-BRO,connected,trunk,full,1000,1000BaseLH
+Gi1/6/6,P2P_MSG-131-BUS,connected,trunk,full,1000,1000BaseLH
+Gi1/6/7,P2P_MSG-132-TEC,connected,trunk,full,1000,1000BaseLH
+Gi1/6/8,P2P_MSG-131-TEC,connected,trunk,full,1000,1000BaseLH
+Gi1/6/9,P2P_MSG-132-TEC,connected,trunk,full,1000,1000BaseLH
+Gi1/6/10,P2P_MSG-131-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/11,P2P_MSG-133-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/12,P2P_MSG-133-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/13,P2P_MSG-133-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/14,P2P_MSG-121-BRO,connected,trunk,full,1000,1000BaseLH
+Gi1/6/15,P2P_MSG-122-BRO,connected,trunk,full,1000,1000BaseLH
+Gi1/6/16,P2P_MSG-123-BRO,connected,trunk,full,1000,1000BaseLH
+Gi1/6/17,P2P_MSG-121-BUS,connected,trunk,full,1000,1000BaseLH
+Gi1/6/18,P2P_MSG-122-BUS,connected,trunk,full,1000,1000BaseLH
+Gi1/6/19,P2P_MSG-123-BUS,connected,trunk,full,1000,1000BaseLH
+Gi1/6/20,P2P_MSG-123-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/21,P2P_MSG-111-BRO,connected,trunk,full,1000,1000BaseLH
+Gi1/6/22,P2P_MSG-112-BRO,connected,trunk,full,1000,1000BaseLH
+Gi1/6/23,P2P_MSG-113-BRO,connected,trunk,full,1000,1000BaseLH
+Gi1/6/24,P2P_MSG-111-BUS,connected,trunk,full,1000,1000BaseLH
+Gi1/6/25,P2P_MSG-112-BUS,connected,trunk,full,1000,1000BaseLH
+Gi1/6/26,P2P_MSG-113-BUS,connected,trunk,full,1000,1000BaseLH
+Gi1/6/27, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/28,P2P_MSG-133-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/29, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/30,P2P_MSG-221-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/31, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/32,P2P_MSG-152-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/33,P2P_MSG-152-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/34,P2P_MSG-153-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi1/6/35, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/36, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/37, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/38, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/39, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/40, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/41, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/42, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/43, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/44, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/45, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/46, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/47, ,disabled,routed,full,1000,No Transceiver
+Gi1/6/48, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/1, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/2, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/3, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/4, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/5, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/6, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/7, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/8, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/9, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/10, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/11, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/12, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/13, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/14, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/15, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/16, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/17, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/18, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/19, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/20, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/21, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/22, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/23, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/24, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/25, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/26, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/27, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/28, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/29, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/30, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/31, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/32, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/33, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/34, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/35, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/36, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/37, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/38, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/39, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/40, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/41, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/42, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/43, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/44, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/45, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/46, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/47, ,disabled,routed,full,1000,No Transceiver
+Gi1/7/48,ISE-WIFI-GUEST_Eth,connected,918,full,1000,1000BaseT
+Te2/1/1,P2P_MSG-CIE-N93180,connected,trunk,full,10G,10Gbase-LR
+Te2/1/2,P2P_MSG-151-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/3,P2P_MSG-152-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/4,P2P_MSG-153-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/5,MSG-C9800-WLC-1_Te,connected,trunk,full,10G,10Gbase-LR
+Te2/1/6, ,disabled,routed,full,10G,10Gbase-LR
+Te2/1/7,P2P_MSG-TER-VOD_T4,connected,routed,full,10G,10Gbase-SR
+Te2/1/8,CISCO_DNA_Enterpri,connected,826,full,10G,10Gbase-SR
+Te2/1/9,P2P_MSG-131-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/10,P2P_MSG-132-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/11,P2P_MSG-133-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/12,P2P_MSG-111-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/13,P2P_MSG-112-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/14,P2P_MSG-112-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/15,P2P_MSG-271-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/16,P2P_MSG-251-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/17,P2P_MSG-231-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/18,P2P_MSG-211-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/1/19,P2P_MSG-301-OFFICE,connected,trunk,full,10G,10Gbase-LR
+Te2/1/20, ,disabled,routed,full,10G,10Gbase-LR
+Te2/1/21,P2P_MI2-N93180-AVI,connected,routed,full,10G,10Gbase-LR
+Te2/1/22, ,disabled,routed,full,10G,10Gbase-LR
+Te2/1/23,P2P_MSG-251-BRO-AV,connected,trunk,full,10G,10Gbase-LR
+Te2/1/24,P2P_MSG-231-OFFICE,connected,trunk,full,10G,10Gbase-LR
+Te2/1/25,P2P_MSG-121-BRO-AV,connected,trunk,full,10G,10Gbase-LR
+Te2/1/26,P2P_MSG-122-BRO-AV,connected,trunk,full,10G,10Gbase-LR
+Te2/1/27,"""PA-OFF-01_Outside",connected,trunk,full,10G,10Gbase-SR
+Te2/1/28,"""PA-OFF-02_Outside",connected,trunk,full,10G,10Gbase-LR
+Te2/1/29,"""PA-OFF-01_Inside_",connected,trunk,full,10G,10Gbase-SR
+Te2/1/30,"""PA-OFF-02_Inside_",connected,trunk,full,10G,10Gbase-LR
+Te2/1/31,P2P_to_ARISTA_MSG-,disabled,1,full,10G,10Gbase-LR
+Te2/1/32,P2P_MSG-TER-OFFICE,connected,trunk,full,10G,10Gbase-SR
+Te2/2/1, ,disabled,routed,full,10G,No Connector
+Te2/2/2,P2P_MSG-141-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/3,P2P_MSG-142-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/4,P2P_MSG-143-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/5,MSG-C9800-WLC-2_Te,connected,trunk,full,10G,10Gbase-SR
+Te2/2/6, ,disabled,routed,full,10G,No Connector
+Te2/2/7,P2P_MSG-TER-SDXITO,connected,trunk,full,10G,10Gbase-SR
+Te2/2/8, ,disabled,routed,full,10G,No Connector
+Te2/2/9,P2P_MSG-121-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/10,P2P_MSG-122-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/11,P2P_MSG-123-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/12,P2P_MSG-101-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/13,P2P_MSG-102-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/14,P2P_MSG-103-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/15,P2P_MSG-281-C9K-OF,notconnect,unassigned,full,10G,10Gbase-LR
+Te2/2/16,P2P_MSG-261-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/17,P2P_MSG-241-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/18,P2P_MSG-221-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/19,P2P_MSG-2B1-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/20,P2P_MSG-221-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/21,P2P_MSG-221-C9K-OF,connected,trunk,full,10G,10Gbase-LR
+Te2/2/22, ,disabled,routed,full,10G,No Connector
+Te2/2/23, ,disabled,routed,full,10G,No Connector
+Te2/2/24, ,disabled,routed,full,10G,No Connector
+Te2/2/25, ,disabled,routed,full,10G,No Connector
+Te2/2/26, ,disabled,routed,full,10G,No Connector
+Te2/2/27, ,disabled,routed,full,10G,No Connector
+Te2/2/28, ,disabled,routed,full,10G,No Connector
+Te2/2/29, ,disabled,routed,full,10G,No Connector
+Te2/2/30, ,disabled,routed,full,10G,No Connector
+Te2/2/31,P2P_to_ARISTA_MSG-,disabled,1,full,10G,10Gbase-SR
+Te2/2/32,P2P_MSG-MAR-OFFICE,disabled,routed,full,10G,10Gbase-LR
+Fo2/3/9,P2P_MSG-MAR-C6807-,connected,routed,full,40G,40Gbase-LR4
+Fo2/3/10,P2P_MSG-N9K-TER-CO,connected,routed,full,40G,40Gbase-SR_BD
+mgmt0, ,connected,routed,a-full,a-1000,10/100/1000BaseT
+Fo2/4/9, ,connected,routed,full,40G,40Gbase-LR4
+Fo2/4/10, ,disabled,routed,full,40G,No Connector
+Gi2/5/1,P2P_MSG-143-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/2,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/3,P2P_MSG-271-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/4,P2P_MSG-271-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/5,P2P_MSG-271-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/6,P2P_MSG-271-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/7,P2P_MSG-281-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/8,P2P_MSG-231-BRO,disabled,unassigned,full,1000,1000BaseLH
+Gi2/5/9,P2P_MSG-TER-DHCP_G,disabled,routed,full,1000,No Transceiver
+Gi2/5/10, ,disabled,routed,full,1000,1000BaseLH
+Gi2/5/11,P2P_MSG-221-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/12, ,disabled,routed,full,1000,1000BaseLH
+Gi2/5/13, ,disabled,routed,full,1000,No Transceiver
+Gi2/5/14, ,disabled,routed,full,1000,No Transceiver
+Gi2/5/15,P2P_MSG-251-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/16,P2P_MSG-251-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/17,P2P_MSG-251-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/18,P2P_MSG-211-BUS-b,connected,trunk,full,1000,1000BaseLH
+Gi2/5/19,P2P_MSG-251-BUS,connected,trunk,full,1000,1000BaseLH
+Gi2/5/20,P2P_MSG-251-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/21,P2P_MSG-211-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/22,P2P_MSG-211-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/23,P2P_MSG-211-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/24,P2P_MSG-261-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/25,P2P_MSG-261-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/26,P2P_MSG-261-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/27,P2P_MSG-261-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/28,P2P_MSG-211-DEMORO,disabled,unassigned,full,1000,1000BaseLH
+Gi2/5/29,P2P_MSG-231-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/30,P2P_MSG-231-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/31,P2P_MSG-231-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/32,P2P_MSG-231-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/33, ,disabled,1,full,1000,1000BaseLH
+Gi2/5/34,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/35,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/36,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/37,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/38,P2P_MSG-241-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/39,P2P_MSG-151-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/40,P2P_MSG-151-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/41,P2P_MSG-152-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/42,P2P_MSG-152-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/43,P2P_MSG-153-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/44,P2P_MSG-153-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/5/45,P2P_MSG-141-BRO,connected,trunk,full,1000,1000BaseLH
+Gi2/5/46,P2P_MSG-142-BRO,connected,trunk,full,1000,unknown
+Gi2/5/47,P2P_MSG-141-BUS,connected,trunk,full,1000,1000BaseLH
+Gi2/5/48,P2P_MSG-142-BUS,connected,trunk,full,1000,1000BaseLH
+Gi2/6/1,P2P_MSG-281-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/2,P2P_MSG-141-TEC,connected,trunk,full,1000,1000BaseLH
+Gi2/6/3,GUASTA_NON_UTILI,disabled,routed,full,1000,No Transceiver
+Gi2/6/4,P2P_MSG-143-OFFICE,connected,trunk,full,1000,unknown
+Gi2/6/5,P2P_MSG-132-BRO,connected,trunk,full,1000,1000BaseLH
+Gi2/6/6,P2P_MSG-131-BUS,connected,trunk,full,1000,1000BaseLH
+Gi2/6/7,P2P_MSG-132-TEC,connected,trunk,full,1000,1000BaseLH
+Gi2/6/8,P2P_MSG-131-TEC,connected,trunk,full,1000,1000BaseLH
+Gi2/6/9,P2P_MSG-132-TEC,connected,trunk,full,1000,1000BaseLH
+Gi2/6/10,P2P_MSG-131-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/11,P2P_MSG-133-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/12,P2P_MSG-133-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/13,P2P_MSG-133-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/14,P2P_MSG-121-BRO,connected,trunk,full,1000,1000BaseLH
+Gi2/6/15,P2P_MSG-122-BRO,connected,trunk,full,1000,1000BaseLH
+Gi2/6/16,P2P_MSG-123-BRO,connected,trunk,full,1000,1000BaseLH
+Gi2/6/17,P2P_MSG-121-BUS,connected,trunk,full,1000,1000BaseLH
+Gi2/6/18,P2P_MSG-122-BUS,connected,trunk,full,1000,1000BaseLH
+Gi2/6/19,P2P_MSG-123-BUS,connected,trunk,full,1000,1000BaseLH
+Gi2/6/20,P2P_MSG-123-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/21,P2P_MSG-111-BRO,connected,trunk,full,1000,1000BaseLH
+Gi2/6/22,P2P_MSG-112-BRO,connected,trunk,full,1000,1000BaseLH
+Gi2/6/23,P2P_MSG-113-BRO,connected,trunk,full,1000,1000BaseLH
+Gi2/6/24,P2P_MSG-111-BUS,connected,trunk,full,1000,1000BaseLH
+Gi2/6/25,P2P_MSG-112-BUS,connected,trunk,full,1000,1000BaseLH
+Gi2/6/26,P2P_MSG-113-BUS,connected,trunk,full,1000,1000BaseLH
+Gi2/6/27,P2P_MSG-143-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/28,P2P_MSG-133-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/29, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/30,P2P_MSG-221-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/31, ,disabled,unassigned,full,1000,No Transceiver
+Gi2/6/32,P2P_MSG-152-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/33,P2P_MSG-152-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/34,P2P_MSG-153-OFFICE,connected,trunk,full,1000,1000BaseLH
+Gi2/6/35, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/36, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/37, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/38, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/39, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/40, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/41, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/42, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/43, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/44, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/45, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/46, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/47, ,disabled,routed,full,1000,No Transceiver
+Gi2/6/48, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/1, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/2, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/3, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/4, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/5, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/6, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/7, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/8, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/9, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/10, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/11, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/12, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/13, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/14, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/15, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/16, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/17, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/18, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/19, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/20, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/21, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/22, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/23, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/24, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/25, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/26, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/27, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/28, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/29, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/30, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/31, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/32, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/33, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/34, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/35, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/36, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/37, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/38, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/39, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/40, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/41, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/42, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/43, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/44, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/45, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/46, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/47, ,disabled,routed,full,1000,No Transceiver
+Gi2/7/48, ,disabled,routed,full,1000,No Transceiver
+Po1, ,connected,routed,a-full,40G,
+Po2, ,connected,routed,a-full,40G,
+Po3,P2P_MSG-MAR-OFFICE,disabled,unassigned,full,auto,
+Po4,P2P_MSG-TER-OFFICE,disabled,unassigned,full,auto,
+Po10,P2P_MSG-CIE-N93180,connected,trunk,a-full,a-10G,
+Po15,P2P_MSG-301-OFFICE,connected,trunk,a-full,a-10G,
+Po20,MSG-C9800-WLC-1,connected,trunk,a-full,a-10G,
+Po21,MSG-C9800-WLC-2,connected,trunk,a-full,a-10G,
+Po50,P2P_MSG-241-OFFICE,connected,trunk,a-full,a-1000,
+Po101,P2P_MSG-101-C9K-OF,connected,trunk,a-full,a-10G,
+Po102,P2P_MSG-102-C9K-OF,connected,trunk,a-full,a-10G,
+Po103,P2P_MSG-103-C9K-OF,connected,trunk,a-full,a-10G,
+Po111,P2P_MSG-111-C9K-OF,connected,trunk,a-full,a-10G,
+Po112,P2P_MSG-112-C9K-OF,connected,trunk,a-full,a-10G,
+Po113,P2P_MSG-113-C9K-OF,connected,trunk,a-full,a-10G,
+Po114,P2P_MSG-111-BRO,connected,trunk,a-full,a-1000,
+Po115, ,connected,trunk,a-full,a-1000,
+Po116,P2P_MSG-113-BRO,connected,trunk,a-full,a-1000,
+Po117,P2P_MSG-111-BUS,connected,trunk,a-full,a-1000,
+Po118,P2P_MSG-112-BUS,connected,trunk,a-full,a-1000,
+Po119,P2P_MSG-113-BUS,connected,trunk,a-full,a-1000,
+Po121,P2P_MSG-121-C9K-OF,connected,trunk,a-full,a-10G,
+Po122,P2P_MSG-122-C9K-OF,connected,trunk,a-full,a-10G,
+Po123,P2P_MSG-123-C9K-OF,connected,trunk,a-full,a-10G,
+Po124,P2P_MSG-121-BRO,connected,trunk,a-full,a-1000,
+Po125,P2P_MSG-121-BRO-AV,connected,trunk,a-full,a-10G,
+Po126,P2P_MSG-122-BRO,connected,trunk,a-full,a-1000,
+Po127,P2P_MSG-122-BRO-AV,connected,trunk,a-full,a-10G,
+Po128,P2P_MSG-123-BRO,connected,trunk,a-full,a-1000,
+Po129,P2P_MSG-121-BUS,connected,trunk,a-full,a-1000,
+Po131,P2P_MSG-131-C9K-OF,connected,trunk,a-full,a-10G,
+Po132,P2P_MSG-132-C9K-OF,connected,trunk,a-full,a-10G,
+Po133,P2P_MSG-133-C9K-OF,connected,trunk,a-full,a-10G,
+Po134,P2P_MSG-132-BRO,connected,trunk,a-full,a-1000,
+Po135,P2P_MSG-131-BUS,connected,trunk,a-full,a-1000,
+Po136,P2P_MSG-132-BUS,connected,trunk,a-full,a-1000,
+Po137,P2P_MSG-131-TEC,connected,trunk,a-full,a-1000,
+Po138,P2P_MSG-132-TEC,connected,trunk,a-full,a-1000,
+Po139,P2P_MSG-131-OFFICE,connected,trunk,a-full,a-1000,
+Po141,P2P_MSG-141-C9K-OF,connected,trunk,a-full,a-10G,
+Po142,P2P_MSG-142-C9K-OF,connected,trunk,a-full,a-10G,
+Po143,P2P_MSG-143-C9K-OF,connected,trunk,a-full,a-10G,
+Po144,P2P_MSG-143-OFFICE,connected,trunk,a-full,a-1000,
+Po145,P2P_MSG-141-BRO,connected,trunk,a-full,a-1000,
+Po146,P2P_MSG-142-BRO,connected,trunk,a-full,a-1000,
+Po147,P2P_MSG-141-BUS,connected,trunk,a-full,a-1000,
+Po148,P2P_MSG-142-BUS,connected,trunk,a-full,a-1000,
+Po149,P2P_MSG-141-TEC,connected,trunk,a-full,a-1000,
+Po151,P2P_MSG-151-C9K-OF,connected,trunk,a-full,a-10G,
+Po152,P2P_MSG-152-C9K-OF,connected,trunk,a-full,a-10G,
+Po153,P2P_MSG-153-C9K-OF,connected,trunk,a-full,a-10G,
+Po154,P2P_MSG-151-OFFICE,connected,trunk,a-full,a-1000,
+Po155,P2P_MSG-152-OFFICE,connected,trunk,a-full,a-1000,
+Po156,P2P_MSG-153-OFFICE,connected,trunk,a-full,a-1000,
+Po201,P2P_MSG-201-C9K-OF,connected,trunk,a-full,a-10G,
+Po211,P2P_MSG-211-C9K-OF,connected,trunk,a-full,a-10G,
+Po212,P2P_MSG-211-BUS-b,connected,trunk,a-full,a-1000,
+Po213,P2P_MSG-211-OFFICE,connected,trunk,a-full,a-1000,
+Po214,P2P_MSG-211-OFFICE,connected,trunk,a-full,a-1000,
+Po215,P2P_MSG-211-DEMORO,disabled,unassigned,full,auto,
+Po221,P2P_MSG-221-C9K-OF,connected,trunk,a-full,a-10G,
+Po223,P2P_MSG-221-OFFICE,connected,trunk,a-full,a-1000,
+Po231,P2P_MSG-231-C9K-OF,connected,trunk,a-full,a-10G,
+Po232,P2P_MSG-231-BRO,disabled,unassigned,full,auto,
+Po233,P2P_MSG-231-OFFICE,connected,trunk,a-full,a-1000,
+Po234,P2P_MSG-231-OFFICE,connected,trunk,a-full,a-10G,
+Po235,P2P_MSG-231-OFFICE,connected,trunk,a-full,a-1000,
+Po241,P2P_MSG-241-C9K-OF,connected,trunk,a-full,a-10G,
+Po244,P2P_MSG-241-OFFICE,connected,trunk,a-full,a-1000,
+Po245,P2P_MSG-241-OFFICE,connected,trunk,a-full,a-1000,
+Po246,P2P_MSG-241-OFF-B,connected,trunk,a-full,a-1000,
+Po251,P2P_MSG-251-C9K-OF,connected,trunk,a-full,a-10G,
+Po252,P2P_MSG-251-OFFICE,connected,trunk,a-full,a-1000,
+Po253,P2P_MSG-251-OFFICE,connected,trunk,a-full,a-1000,
+Po254,P2P_MSG-251-OFFICE,connected,trunk,a-full,a-1000,
+Po256,P2P_MSG-251-BRO-AV,connected,trunk,a-full,a-10G,
+Po257,P2P_MSG-251-BUS,connected,trunk,a-full,a-1000,
+Po258,P2P_MSG-251-OFFICE,connected,trunk,a-full,a-1000,
+Po261,P2P_MSG-261-C9K-OF,connected,trunk,a-full,a-10G,
+Po262,P2P_MSG-261-OFFICE,connected,trunk,a-full,a-1000,
+Po263,P2P_MSG-261-OFFICE,connected,trunk,a-full,a-1000,
+Po264,P2P_MSG-261-OFFICE,connected,trunk,a-full,a-1000,
+Po271,P2P_MSG-271-C9K-OF,connected,trunk,a-full,a-10G,
+Po272,P2P_MSG-271-OFFICE,connected,trunk,a-full,a-1000,
+Po273,P2P_MSG-271-OFFICE,connected,trunk,a-full,a-1000,
+Po281,P2P_MSG-281-C9K-OF,connected,trunk,a-full,a-10G,
+Po282,P2P_MSG-281-OFFICE,connected,trunk,a-full,a-1000,
+Po283,P2P_MSG-281-OFFICE,connected,trunk,a-full,a-1000,
+Po300,P2P_MSG-122-BUS,connected,trunk,a-full,a-1000,
+Po301,P2P_MSG-123-BUS,connected,trunk,a-full,a-1000,
+Po302,P2P_MSG-123-OFFICE,connected,trunk,a-full,a-1000,
+Po303,P2P_MSG-133-OFFICE,connected,trunk,a-full,a-1000,
+Po304,P2P_MSG-133-OFFICE,connected,trunk,a-full,a-1000,
+Po305,P2P_MSG-143-OFFICE,connected,trunk,a-full,a-1000,
+Po306,P2P_MSG-133-OFFICE,connected,trunk,a-full,a-1000,
+Po307,Po_PA-OFF-01_Outsi,connected,trunk,a-full,a-10G,
+Po308,Po_PA-OFF-02_Outsi,connected,trunk,a-full,a-10G,
+Po309,Po_PA-OFF-01_Insid,connected,trunk,a-full,a-10G,
+Po310,Po_PA-OFF-02_Insid,connected,trunk,a-full,a-10G,
+Po311,P2P_MSG-221-OFFICE,connected,trunk,a-full,a-1000,
+Po312,P2P_MSG-221-C9K-OF,connected,trunk,a-full,a-10G,
+Po313,MSG-22,connected,trunk,a-full,a-10G,
+Po314,MSG-152-OFFICE-VOD,connected,trunk,a-full,a-1000,
+Po315,P2P_MSG-152-OFFICE,connected,trunk,a-full,a-1000,
+Po316,P2P_MSG-153-OFFICE,connected,trunk,a-full,a-1000,

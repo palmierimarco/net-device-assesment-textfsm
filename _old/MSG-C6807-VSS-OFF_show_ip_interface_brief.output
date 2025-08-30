@@ -1,0 +1,685 @@
+MSG-C6807-VSS-OFF#show ip interface brief
+Interface              IP-Address      OK? Method Status                Protocol
+Te1/1/1                unassigned      YES unset  up                    up
+Te1/1/2                unassigned      YES unset  up                    up
+Te1/1/3                unassigned      YES unset  up                    up
+Te1/1/4                unassigned      YES unset  up                    up
+Te1/1/5                unassigned      YES unset  up                    up
+Te1/1/6                unassigned      YES unset  administratively down down
+Te1/1/7                10.213.254.77   YES NVRAM  up                    up
+Te1/1/8                unassigned      YES unset  administratively down down
+Te1/1/9                unassigned      YES unset  up                    up
+Te1/1/10               unassigned      YES unset  up                    up
+Te1/1/11               unassigned      YES unset  up                    up
+Te1/1/12               unassigned      YES unset  up                    up
+Te1/1/13               unassigned      YES unset  up                    up
+Te1/1/14               unassigned      YES unset  up                    up
+Te1/1/15               unassigned      YES unset  up                    up
+Te1/1/16               unassigned      YES unset  up                    up
+Te1/1/17               unassigned      YES unset  up                    up
+Te1/1/18               unassigned      YES unset  up                    up
+Te1/1/19               unassigned      YES unset  up                    up
+Te1/1/20               unassigned      YES unset  administratively down down
+Te1/1/21               10.75.145.9     YES manual up                    up
+Te1/1/22               unassigned      YES unset  administratively down down
+Te1/1/23               unassigned      YES unset  up                    up
+Te1/1/24               unassigned      YES unset  up                    up
+Te1/1/25               unassigned      YES unset  up                    up
+Te1/1/26               unassigned      YES unset  up                    up
+Te1/1/27               unassigned      YES unset  up                    up
+Te1/1/28               unassigned      YES unset  up                    up
+Te1/1/29               unassigned      YES unset  up                    up
+Te1/1/30               unassigned      YES unset  up                    up
+Te1/1/31               unassigned      YES unset  up                    down
+Te1/1/32               unassigned      YES unset  up                    up
+Te1/2/1                unassigned      YES unset  administratively down down
+Te1/2/2                unassigned      YES unset  up                    up
+Te1/2/3                unassigned      YES unset  up                    up
+Te1/2/4                unassigned      YES unset  up                    up
+Te1/2/5                unassigned      YES unset  up                    up
+Te1/2/6                unassigned      YES unset  administratively down down
+Te1/2/7                unassigned      YES unset  up                    up
+Te1/2/8                unassigned      YES unset  administratively down down
+Te1/2/9                unassigned      YES unset  up                    up
+Te1/2/10               unassigned      YES unset  up                    up
+Te1/2/11               unassigned      YES unset  up                    up
+Te1/2/12               unassigned      YES unset  up                    up
+Te1/2/13               unassigned      YES unset  up                    up
+Te1/2/14               unassigned      YES unset  up                    up
+Te1/2/15               unassigned      YES unset  up                    up
+Te1/2/16               unassigned      YES unset  up                    up
+Te1/2/17               unassigned      YES unset  up                    up
+Te1/2/18               unassigned      YES unset  up                    up
+Te1/2/19               unassigned      YES unset  up                    up
+Te1/2/20               unassigned      YES unset  up                    up
+Te1/2/21               unassigned      YES unset  up                    up
+Te1/2/22               unassigned      YES unset  administratively down down
+Te1/2/23               unassigned      YES unset  administratively down down
+Te1/2/24               unassigned      YES unset  administratively down down
+Te1/2/25               unassigned      YES unset  administratively down down
+Te1/2/26               unassigned      YES unset  administratively down down
+Te1/2/27               unassigned      YES unset  administratively down down
+Te1/2/28               unassigned      YES unset  administratively down down
+Te1/2/29               unassigned      YES unset  administratively down down
+Te1/2/30               unassigned      YES unset  administratively down down
+Te1/2/31               unassigned      YES unset  up                    down
+Te1/2/32               unassigned      YES unset  administratively down down
+Fo1/3/9                unassigned      YES unset  up                    up
+Fo1/3/10               10.72.254.166   YES NVRAM  up                    up
+Fo1/3/10.358           10.213.254.29   YES manual up                    up
+Fo1/4/9                unassigned      YES unset  up                    up
+Fo1/4/10               unassigned      YES unset  administratively down down
+GigabitEthernet1/5/1   unassigned      YES unset  up                    up
+GigabitEthernet1/5/2   unassigned      YES unset  up                    up
+GigabitEthernet1/5/3   unassigned      YES unset  up                    up
+GigabitEthernet1/5/4   unassigned      YES unset  up                    up
+GigabitEthernet1/5/5   unassigned      YES unset  up                    up
+GigabitEthernet1/5/6   unassigned      YES unset  up                    up
+GigabitEthernet1/5/7   unassigned      YES unset  up                    up
+GigabitEthernet1/5/8   unassigned      YES unset  administratively down down
+GigabitEthernet1/5/9   10.72.254.153   YES NVRAM  administratively down down
+GigabitEthernet1/5/10  unassigned      YES unset  administratively down down
+GigabitEthernet1/5/11  unassigned      YES unset  up                    up
+GigabitEthernet1/5/12  unassigned      YES unset  administratively down down
+GigabitEthernet1/5/13  unassigned      YES unset  administratively down down
+GigabitEthernet1/5/14  unassigned      YES unset  administratively down down
+GigabitEthernet1/5/15  unassigned      YES unset  up                    up
+GigabitEthernet1/5/16  unassigned      YES unset  up                    up
+GigabitEthernet1/5/17  unassigned      YES unset  up                    up
+GigabitEthernet1/5/18  unassigned      YES unset  up                    up
+GigabitEthernet1/5/19  unassigned      YES unset  up                    up
+GigabitEthernet1/5/20  unassigned      YES unset  up                    up
+GigabitEthernet1/5/21  unassigned      YES unset  up                    up
+GigabitEthernet1/5/22  unassigned      YES unset  up                    up
+GigabitEthernet1/5/23  unassigned      YES unset  up                    up
+GigabitEthernet1/5/24  unassigned      YES unset  up                    up
+GigabitEthernet1/5/25  unassigned      YES unset  up                    up
+GigabitEthernet1/5/26  unassigned      YES unset  up                    up
+GigabitEthernet1/5/27  unassigned      YES unset  up                    up
+GigabitEthernet1/5/28  unassigned      YES unset  administratively down down
+GigabitEthernet1/5/29  unassigned      YES unset  up                    up
+GigabitEthernet1/5/30  unassigned      YES unset  up                    up
+GigabitEthernet1/5/31  unassigned      YES unset  up                    up
+GigabitEthernet1/5/32  unassigned      YES unset  up                    up
+GigabitEthernet1/5/33  unassigned      YES unset  administratively down down
+GigabitEthernet1/5/34  unassigned      YES unset  up                    up
+GigabitEthernet1/5/35  unassigned      YES unset  up                    up
+GigabitEthernet1/5/36  unassigned      YES unset  up                    up
+GigabitEthernet1/5/37  unassigned      YES unset  up                    up
+GigabitEthernet1/5/38  unassigned      YES unset  up                    up
+GigabitEthernet1/5/39  unassigned      YES unset  up                    up
+GigabitEthernet1/5/40  unassigned      YES unset  up                    up
+GigabitEthernet1/5/41  unassigned      YES unset  up                    up
+GigabitEthernet1/5/42  unassigned      YES unset  up                    up
+GigabitEthernet1/5/43  unassigned      YES unset  up                    up
+GigabitEthernet1/5/44  unassigned      YES unset  up                    up
+GigabitEthernet1/5/45  unassigned      YES unset  up                    up
+GigabitEthernet1/5/46  unassigned      YES unset  up                    up
+GigabitEthernet1/5/47  unassigned      YES unset  up                    up
+GigabitEthernet1/5/48  unassigned      YES unset  up                    up
+GigabitEthernet1/6/1   unassigned      YES unset  down                  down
+GigabitEthernet1/6/2   unassigned      YES unset  up                    up
+GigabitEthernet1/6/3   unassigned      YES unset  up                    up
+GigabitEthernet1/6/4   unassigned      YES unset  up                    up
+GigabitEthernet1/6/5   unassigned      YES unset  up                    up
+GigabitEthernet1/6/6   unassigned      YES unset  up                    up
+GigabitEthernet1/6/7   unassigned      YES unset  up                    up
+GigabitEthernet1/6/8   unassigned      YES unset  up                    up
+GigabitEthernet1/6/9   unassigned      YES unset  up                    up
+GigabitEthernet1/6/10  unassigned      YES unset  up                    up
+GigabitEthernet1/6/11  unassigned      YES unset  up                    up
+GigabitEthernet1/6/12  unassigned      YES unset  up                    up
+GigabitEthernet1/6/13  unassigned      YES unset  up                    up
+GigabitEthernet1/6/14  unassigned      YES unset  up                    up
+GigabitEthernet1/6/15  unassigned      YES unset  up                    up
+GigabitEthernet1/6/16  unassigned      YES unset  up                    up
+GigabitEthernet1/6/17  unassigned      YES unset  up                    up
+GigabitEthernet1/6/18  unassigned      YES unset  up                    up
+GigabitEthernet1/6/19  unassigned      YES unset  up                    up
+GigabitEthernet1/6/20  unassigned      YES unset  up                    up
+GigabitEthernet1/6/21  unassigned      YES unset  up                    up
+GigabitEthernet1/6/22  unassigned      YES unset  up                    up
+GigabitEthernet1/6/23  unassigned      YES unset  up                    up
+GigabitEthernet1/6/24  unassigned      YES unset  up                    up
+GigabitEthernet1/6/25  unassigned      YES unset  up                    up
+GigabitEthernet1/6/26  unassigned      YES unset  up                    up
+GigabitEthernet1/6/27  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/28  unassigned      YES unset  up                    up
+GigabitEthernet1/6/29  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/30  unassigned      YES unset  up                    up
+GigabitEthernet1/6/31  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/32  unassigned      YES unset  up                    up
+GigabitEthernet1/6/33  unassigned      YES unset  up                    up
+GigabitEthernet1/6/34  unassigned      YES unset  up                    up
+GigabitEthernet1/6/35  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/36  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/37  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/38  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/39  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/40  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/41  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/42  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/43  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/44  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/45  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/46  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/47  unassigned      YES unset  administratively down down
+GigabitEthernet1/6/48  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/1   unassigned      YES unset  administratively down down
+GigabitEthernet1/7/2   unassigned      YES unset  administratively down down
+GigabitEthernet1/7/3   unassigned      YES unset  administratively down down
+GigabitEthernet1/7/4   unassigned      YES unset  administratively down down
+GigabitEthernet1/7/5   unassigned      YES unset  administratively down down
+GigabitEthernet1/7/6   unassigned      YES unset  administratively down down
+GigabitEthernet1/7/7   unassigned      YES unset  administratively down down
+GigabitEthernet1/7/8   unassigned      YES unset  administratively down down
+GigabitEthernet1/7/9   unassigned      YES unset  administratively down down
+GigabitEthernet1/7/10  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/11  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/12  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/13  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/14  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/15  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/16  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/17  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/18  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/19  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/20  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/21  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/22  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/23  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/24  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/25  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/26  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/27  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/28  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/29  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/30  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/31  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/32  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/33  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/34  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/35  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/36  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/37  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/38  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/39  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/40  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/41  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/42  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/43  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/44  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/45  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/46  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/47  unassigned      YES unset  administratively down down
+GigabitEthernet1/7/48  unassigned      YES unset  up                    up
+Te2/1/1                unassigned      YES unset  up                    up
+Te2/1/2                unassigned      YES unset  up                    up
+Te2/1/3                unassigned      YES unset  up                    up
+Te2/1/4                unassigned      YES unset  up                    up
+Te2/1/5                unassigned      YES unset  up                    up
+Te2/1/6                unassigned      YES unset  administratively down down
+Te2/1/7                10.213.254.81   YES NVRAM  up                    up
+Te2/1/8                unassigned      YES unset  up                    up
+Te2/1/9                unassigned      YES unset  up                    up
+Te2/1/10               unassigned      YES unset  up                    up
+Te2/1/11               unassigned      YES unset  up                    up
+Te2/1/12               unassigned      YES unset  up                    up
+Te2/1/13               unassigned      YES unset  up                    up
+Te2/1/14               unassigned      YES unset  up                    up
+Te2/1/15               unassigned      YES unset  up                    up
+Te2/1/16               unassigned      YES unset  up                    up
+Te2/1/17               unassigned      YES unset  up                    up
+Te2/1/18               unassigned      YES unset  up                    up
+Te2/1/19               unassigned      YES unset  up                    up
+Te2/1/20               unassigned      YES unset  administratively down down
+Te2/1/21               10.75.145.13    YES manual up                    up
+Te2/1/22               unassigned      YES unset  administratively down down
+Te2/1/23               unassigned      YES unset  up                    up
+Te2/1/24               unassigned      YES unset  up                    up
+Te2/1/25               unassigned      YES unset  up                    up
+Te2/1/26               unassigned      YES unset  up                    up
+Te2/1/27               unassigned      YES unset  up                    up
+Te2/1/28               unassigned      YES unset  up                    up
+Te2/1/29               unassigned      YES unset  up                    up
+Te2/1/30               unassigned      YES unset  up                    up
+Te2/1/31               unassigned      YES unset  administratively down down
+Te2/1/32               unassigned      YES unset  up                    up
+Te2/2/1                unassigned      YES unset  administratively down down
+Te2/2/2                unassigned      YES unset  up                    up
+Te2/2/3                unassigned      YES unset  up                    up
+Te2/2/4                unassigned      YES unset  up                    up
+Te2/2/5                unassigned      YES unset  up                    up
+Te2/2/6                unassigned      YES unset  administratively down down
+Te2/2/7                unassigned      YES unset  up                    up
+Te2/2/8                unassigned      YES unset  administratively down down
+Te2/2/9                unassigned      YES unset  up                    up
+Te2/2/10               unassigned      YES unset  up                    up
+Te2/2/11               unassigned      YES unset  up                    up
+Te2/2/12               unassigned      YES unset  up                    up
+Te2/2/13               unassigned      YES unset  up                    up
+Te2/2/14               unassigned      YES unset  up                    up
+Te2/2/15               unassigned      YES unset  down                  down
+Te2/2/16               unassigned      YES unset  up                    up
+Te2/2/17               unassigned      YES unset  up                    up
+Te2/2/18               unassigned      YES unset  up                    up
+Te2/2/19               unassigned      YES unset  up                    up
+Te2/2/20               unassigned      YES unset  up                    up
+Te2/2/21               unassigned      YES unset  up                    up
+Te2/2/22               unassigned      YES unset  administratively down down
+Te2/2/23               unassigned      YES unset  administratively down down
+Te2/2/24               unassigned      YES unset  administratively down down
+Te2/2/25               unassigned      YES unset  administratively down down
+Te2/2/26               unassigned      YES unset  administratively down down
+Te2/2/27               unassigned      YES unset  administratively down down
+Te2/2/28               unassigned      YES unset  administratively down down
+Te2/2/29               unassigned      YES unset  administratively down down
+Te2/2/30               unassigned      YES unset  administratively down down
+Te2/2/31               unassigned      YES unset  administratively down down
+Te2/2/32               unassigned      YES unset  administratively down down
+Fo2/3/9                unassigned      YES unset  up                    up
+Fo2/3/10               10.72.254.174   YES NVRAM  up                    up
+Fo2/3/10.358           10.213.254.33   YES manual up                    up
+mgmt0                  10.213.111.30   YES NVRAM  up                    up
+Fo2/4/9                unassigned      YES unset  up                    up
+Fo2/4/10               unassigned      YES unset  administratively down down
+GigabitEthernet2/5/1   unassigned      YES unset  up                    up
+GigabitEthernet2/5/2   unassigned      YES unset  up                    up
+GigabitEthernet2/5/3   unassigned      YES unset  up                    up
+GigabitEthernet2/5/4   unassigned      YES unset  up                    up
+GigabitEthernet2/5/5   unassigned      YES unset  up                    up
+GigabitEthernet2/5/6   unassigned      YES unset  up                    up
+GigabitEthernet2/5/7   unassigned      YES unset  up                    up
+GigabitEthernet2/5/8   unassigned      YES unset  administratively down down
+GigabitEthernet2/5/9   10.72.254.149   YES NVRAM  administratively down down
+GigabitEthernet2/5/10  unassigned      YES unset  administratively down down
+GigabitEthernet2/5/11  unassigned      YES unset  up                    up
+GigabitEthernet2/5/12  unassigned      YES unset  administratively down down
+GigabitEthernet2/5/13  unassigned      YES unset  administratively down down
+GigabitEthernet2/5/14  unassigned      YES unset  administratively down down
+GigabitEthernet2/5/15  unassigned      YES unset  up                    up
+GigabitEthernet2/5/16  unassigned      YES unset  up                    up
+GigabitEthernet2/5/17  unassigned      YES unset  up                    up
+GigabitEthernet2/5/18  unassigned      YES unset  up                    up
+GigabitEthernet2/5/19  unassigned      YES unset  up                    up
+GigabitEthernet2/5/20  unassigned      YES unset  up                    up
+GigabitEthernet2/5/21  unassigned      YES unset  up                    up
+GigabitEthernet2/5/22  unassigned      YES unset  up                    up
+GigabitEthernet2/5/23  unassigned      YES unset  up                    up
+GigabitEthernet2/5/24  unassigned      YES unset  up                    up
+GigabitEthernet2/5/25  unassigned      YES unset  up                    up
+GigabitEthernet2/5/26  unassigned      YES unset  up                    up
+GigabitEthernet2/5/27  unassigned      YES unset  up                    up
+GigabitEthernet2/5/28  unassigned      YES unset  administratively down down
+GigabitEthernet2/5/29  unassigned      YES unset  up                    up
+GigabitEthernet2/5/30  unassigned      YES unset  up                    up
+GigabitEthernet2/5/31  unassigned      YES unset  up                    up
+GigabitEthernet2/5/32  unassigned      YES unset  up                    up
+GigabitEthernet2/5/33  unassigned      YES unset  administratively down down
+GigabitEthernet2/5/34  unassigned      YES unset  up                    up
+GigabitEthernet2/5/35  unassigned      YES unset  up                    up
+GigabitEthernet2/5/36  unassigned      YES unset  up                    up
+GigabitEthernet2/5/37  unassigned      YES unset  up                    up
+GigabitEthernet2/5/38  unassigned      YES unset  up                    up
+GigabitEthernet2/5/39  unassigned      YES unset  up                    up
+GigabitEthernet2/5/40  unassigned      YES unset  up                    up
+GigabitEthernet2/5/41  unassigned      YES unset  up                    up
+GigabitEthernet2/5/42  unassigned      YES unset  up                    up
+GigabitEthernet2/5/43  unassigned      YES unset  up                    up
+GigabitEthernet2/5/44  unassigned      YES unset  up                    up
+GigabitEthernet2/5/45  unassigned      YES unset  up                    up
+GigabitEthernet2/5/46  unassigned      YES unset  up                    up
+GigabitEthernet2/5/47  unassigned      YES unset  up                    up
+GigabitEthernet2/5/48  unassigned      YES unset  up                    up
+GigabitEthernet2/6/1   unassigned      YES unset  up                    up
+GigabitEthernet2/6/2   unassigned      YES unset  up                    up
+GigabitEthernet2/6/3   unassigned      YES unset  administratively down down
+GigabitEthernet2/6/4   unassigned      YES unset  up                    up
+GigabitEthernet2/6/5   unassigned      YES unset  up                    up
+GigabitEthernet2/6/6   unassigned      YES unset  up                    up
+GigabitEthernet2/6/7   unassigned      YES unset  up                    up
+GigabitEthernet2/6/8   unassigned      YES unset  up                    up
+GigabitEthernet2/6/9   unassigned      YES unset  up                    up
+GigabitEthernet2/6/10  unassigned      YES unset  up                    up
+GigabitEthernet2/6/11  unassigned      YES unset  up                    up
+GigabitEthernet2/6/12  unassigned      YES unset  up                    up
+GigabitEthernet2/6/13  unassigned      YES unset  up                    up
+GigabitEthernet2/6/14  unassigned      YES unset  up                    up
+GigabitEthernet2/6/15  unassigned      YES unset  up                    up
+GigabitEthernet2/6/16  unassigned      YES unset  up                    up
+GigabitEthernet2/6/17  unassigned      YES unset  up                    up
+GigabitEthernet2/6/18  unassigned      YES unset  up                    up
+GigabitEthernet2/6/19  unassigned      YES unset  up                    up
+GigabitEthernet2/6/20  unassigned      YES unset  up                    up
+GigabitEthernet2/6/21  unassigned      YES unset  up                    up
+GigabitEthernet2/6/22  unassigned      YES unset  up                    up
+GigabitEthernet2/6/23  unassigned      YES unset  up                    up
+GigabitEthernet2/6/24  unassigned      YES unset  up                    up
+GigabitEthernet2/6/25  unassigned      YES unset  up                    up
+GigabitEthernet2/6/26  unassigned      YES unset  up                    up
+GigabitEthernet2/6/27  unassigned      YES unset  up                    up
+GigabitEthernet2/6/28  unassigned      YES unset  up                    up
+GigabitEthernet2/6/29  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/30  unassigned      YES unset  up                    up
+GigabitEthernet2/6/31  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/32  unassigned      YES unset  up                    up
+GigabitEthernet2/6/33  unassigned      YES unset  up                    up
+GigabitEthernet2/6/34  unassigned      YES unset  up                    up
+GigabitEthernet2/6/35  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/36  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/37  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/38  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/39  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/40  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/41  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/42  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/43  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/44  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/45  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/46  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/47  unassigned      YES unset  administratively down down
+GigabitEthernet2/6/48  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/1   unassigned      YES unset  administratively down down
+GigabitEthernet2/7/2   unassigned      YES unset  administratively down down
+GigabitEthernet2/7/3   unassigned      YES unset  administratively down down
+GigabitEthernet2/7/4   unassigned      YES unset  administratively down down
+GigabitEthernet2/7/5   unassigned      YES unset  administratively down down
+GigabitEthernet2/7/6   unassigned      YES unset  administratively down down
+GigabitEthernet2/7/7   unassigned      YES unset  administratively down down
+GigabitEthernet2/7/8   unassigned      YES unset  administratively down down
+GigabitEthernet2/7/9   unassigned      YES unset  administratively down down
+GigabitEthernet2/7/10  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/11  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/12  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/13  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/14  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/15  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/16  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/17  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/18  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/19  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/20  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/21  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/22  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/23  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/24  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/25  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/26  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/27  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/28  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/29  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/30  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/31  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/32  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/33  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/34  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/35  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/36  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/37  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/38  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/39  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/40  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/41  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/42  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/43  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/44  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/45  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/46  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/47  unassigned      YES unset  administratively down down
+GigabitEthernet2/7/48  unassigned      YES unset  administratively down down
+Loopback0              10.72.255.5     YES manual up                    up
+Loopback1              10.213.255.3    YES NVRAM  up                    up
+Port-channel1          unassigned      YES unset  up                    up
+Port-channel2          unassigned      YES unset  up                    up
+Port-channel3          unassigned      YES unset  administratively down down
+Port-channel4          unassigned      YES unset  administratively down down
+Port-channel10         unassigned      YES unset  up                    up
+Port-channel15         unassigned      YES unset  up                    up
+Port-channel20         unassigned      YES unset  up                    up
+Port-channel21         unassigned      YES unset  up                    up
+Port-channel50         unassigned      YES unset  up                    up
+Port-channel101        unassigned      YES unset  up                    up
+Port-channel102        unassigned      YES unset  up                    up
+Port-channel103        unassigned      YES unset  up                    up
+Port-channel111        unassigned      YES unset  up                    up
+Port-channel112        unassigned      YES unset  up                    up
+Port-channel113        unassigned      YES unset  up                    up
+Port-channel114        unassigned      YES unset  up                    up
+Port-channel115        unassigned      YES unset  up                    up
+Port-channel116        unassigned      YES unset  up                    up
+Port-channel117        unassigned      YES unset  up                    up
+Port-channel118        unassigned      YES unset  up                    up
+Port-channel119        unassigned      YES unset  up                    up
+Port-channel121        unassigned      YES unset  up                    up
+Port-channel122        unassigned      YES unset  up                    up
+Port-channel123        unassigned      YES unset  up                    up
+Port-channel124        unassigned      YES unset  up                    up
+Port-channel125        unassigned      YES unset  up                    up
+Port-channel126        unassigned      YES unset  up                    up
+Port-channel127        unassigned      YES unset  up                    up
+Port-channel128        unassigned      YES unset  up                    up
+Port-channel129        unassigned      YES unset  up                    up
+Port-channel131        unassigned      YES unset  up                    up
+Port-channel132        unassigned      YES unset  up                    up
+Port-channel133        unassigned      YES unset  up                    up
+Port-channel134        unassigned      YES unset  up                    up
+Port-channel135        unassigned      YES unset  up                    up
+Port-channel136        unassigned      YES unset  up                    up
+Port-channel137        unassigned      YES unset  up                    up
+Port-channel138        unassigned      YES unset  up                    up
+Port-channel139        unassigned      YES unset  up                    up
+Port-channel141        unassigned      YES unset  up                    up
+Port-channel142        unassigned      YES unset  up                    up
+Port-channel143        unassigned      YES unset  up                    up
+Port-channel144        unassigned      YES unset  up                    up
+Port-channel145        unassigned      YES unset  up                    up
+Port-channel146        unassigned      YES unset  up                    up
+Port-channel147        unassigned      YES unset  up                    up
+Port-channel148        unassigned      YES unset  up                    up
+Port-channel149        unassigned      YES unset  up                    up
+Port-channel151        unassigned      YES unset  up                    up
+Port-channel152        unassigned      YES unset  up                    up
+Port-channel153        unassigned      YES unset  up                    up
+Port-channel154        unassigned      YES unset  up                    up
+Port-channel155        unassigned      YES unset  up                    up
+Port-channel156        unassigned      YES unset  up                    up
+Port-channel201        unassigned      YES unset  up                    up
+Port-channel211        unassigned      YES unset  up                    up
+Port-channel212        unassigned      YES unset  up                    up
+Port-channel213        unassigned      YES unset  up                    up
+Port-channel214        unassigned      YES unset  up                    up
+Port-channel215        unassigned      YES unset  administratively down down
+Port-channel221        unassigned      YES unset  up                    up
+Port-channel223        unassigned      YES unset  up                    up
+Port-channel231        unassigned      YES unset  up                    up
+Port-channel232        unassigned      YES unset  administratively down down
+Port-channel233        unassigned      YES unset  up                    up
+Port-channel234        unassigned      YES unset  up                    up
+Port-channel235        unassigned      YES unset  up                    up
+Port-channel241        unassigned      YES unset  up                    up
+Port-channel244        unassigned      YES unset  up                    up
+Port-channel245        unassigned      YES unset  up                    up
+Port-channel246        unassigned      YES unset  up                    up
+Port-channel251        unassigned      YES unset  up                    up
+Port-channel252        unassigned      YES unset  up                    up
+Port-channel253        unassigned      YES unset  up                    up
+Port-channel254        unassigned      YES unset  up                    up
+Port-channel256        unassigned      YES unset  up                    up
+Port-channel257        unassigned      YES unset  up                    up
+Port-channel258        unassigned      YES unset  up                    up
+Port-channel261        unassigned      YES unset  up                    up
+Port-channel262        unassigned      YES unset  up                    up
+Port-channel263        unassigned      YES unset  up                    up
+Port-channel264        unassigned      YES unset  up                    up
+Port-channel271        unassigned      YES unset  up                    up
+Port-channel272        unassigned      YES unset  up                    up
+Port-channel273        unassigned      YES unset  up                    up
+Port-channel281        unassigned      YES unset  up                    up
+Port-channel282        unassigned      YES unset  up                    up
+Port-channel283        unassigned      YES unset  up                    up
+Port-channel300        unassigned      YES unset  up                    up
+Port-channel301        unassigned      YES unset  up                    up
+Port-channel302        unassigned      YES unset  up                    up
+Port-channel303        unassigned      YES unset  up                    up
+Port-channel304        unassigned      YES unset  up                    up
+Port-channel305        unassigned      YES unset  up                    up
+Port-channel306        unassigned      YES unset  up                    up
+Port-channel307        unassigned      YES unset  up                    up
+Port-channel308        unassigned      YES unset  up                    up
+Port-channel309        unassigned      YES unset  up                    up
+Port-channel310        unassigned      YES unset  up                    up
+Port-channel311        unassigned      YES unset  up                    up
+Port-channel312        unassigned      YES unset  up                    up
+Port-channel313        unassigned      YES unset  up                    up
+Port-channel314        unassigned      YES unset  up                    up
+Port-channel315        unassigned      YES unset  up                    up
+Port-channel316        unassigned      YES unset  up                    up
+Vlan1                  unassigned      YES unset  administratively down down
+Vlan100                10.71.159.227   YES manual up                    up
+Vlan110                10.71.159.1     YES manual up                    up
+Vlan113                10.71.154.129   YES NVRAM  up                    up
+Vlan114                10.71.154.161   YES NVRAM  up                    up
+Vlan120                10.71.128.1     YES NVRAM  up                    up
+Vlan121                10.71.130.1     YES NVRAM  up                    up
+Vlan122                10.71.132.1     YES NVRAM  up                    up
+Vlan123                10.71.134.1     YES NVRAM  up                    up
+Vlan124                10.71.136.1     YES NVRAM  up                    up
+Vlan130                10.71.151.129   YES NVRAM  up                    up
+Vlan131                10.71.127.1     YES NVRAM  up                    up
+Vlan141                10.71.198.1     YES NVRAM  administratively down down
+Vlan143                10.25.94.33     YES manual up                    up
+Vlan144                10.26.13.1      YES manual up                    up
+Vlan145                10.26.13.129    YES manual up                    up
+Vlan160                10.71.0.1       YES NVRAM  up                    up
+Vlan161                10.71.2.1       YES NVRAM  up                    up
+Vlan162                10.71.4.1       YES NVRAM  up                    up
+Vlan163                10.71.6.1       YES NVRAM  up                    up
+Vlan164                10.71.8.1       YES NVRAM  up                    up
+Vlan174                unassigned      YES unset  down                  down
+Vlan185                10.71.199.1     YES manual up                    up
+Vlan186                10.71.199.33    YES NVRAM  administratively down down
+Vlan187                10.71.199.65    YES NVRAM  administratively down down
+Vlan188                10.71.199.97    YES NVRAM  administratively down down
+Vlan189                10.71.199.129   YES NVRAM  administratively down down
+Vlan196                10.71.151.17    YES NVRAM  up                    up
+Vlan200                10.74.159.227   YES manual up                    up
+Vlan210                10.74.159.1     YES manual up                    up
+Vlan214                10.71.151.65    YES NVRAM  up                    up
+Vlan223                10.74.134.1     YES NVRAM  up                    up
+Vlan224                10.74.136.1     YES NVRAM  up                    up
+Vlan240                10.74.20.1      YES NVRAM  up                    up
+Vlan300                10.75.159.227   YES NVRAM  up                    up
+Vlan310                10.75.159.1     YES manual up                    up
+Vlan320                10.75.128.1     YES NVRAM  up                    up
+Vlan321                10.75.130.1     YES NVRAM  up                    up
+Vlan322                10.75.132.1     YES NVRAM  up                    up
+Vlan323                10.75.134.1     YES NVRAM  up                    up
+Vlan324                10.75.136.1     YES NVRAM  up                    up
+Vlan325                unassigned      YES unset  up                    up
+Vlan328                10.75.144.1     YES NVRAM  up                    up
+Vlan329                10.75.145.3     YES NVRAM  up                    up
+Vlan330                10.75.146.1     YES NVRAM  administratively down down
+Vlan360                10.75.0.1       YES NVRAM  up                    up
+Vlan361                10.75.2.1       YES NVRAM  up                    up
+Vlan362                10.75.4.1       YES NVRAM  up                    up
+Vlan363                10.75.6.1       YES NVRAM  up                    up
+Vlan364                10.75.8.1       YES NVRAM  up                    up
+Vlan600                10.25.0.17      YES NVRAM  up                    up
+Vlan601                10.25.0.33      YES NVRAM  up                    up
+Vlan610                10.25.10.1      YES NVRAM  up                    up
+Vlan611                10.25.11.1      YES NVRAM  up                    up
+Vlan612                10.25.12.1      YES NVRAM  up                    up
+Vlan613                10.25.13.1      YES NVRAM  up                    up
+Vlan614                10.25.14.1      YES NVRAM  up                    up
+Vlan615                10.25.15.1      YES NVRAM  up                    up
+Vlan620                10.25.20.1      YES NVRAM  up                    up
+Vlan621                10.25.21.1      YES NVRAM  up                    up
+Vlan622                10.25.22.1      YES NVRAM  up                    up
+Vlan623                10.25.23.1      YES NVRAM  up                    up
+Vlan624                10.25.24.1      YES NVRAM  up                    up
+Vlan625                10.25.25.1      YES NVRAM  up                    up
+Vlan626                10.25.26.1      YES NVRAM  up                    up
+Vlan627                10.25.27.1      YES NVRAM  up                    up
+Vlan628                10.25.28.1      YES NVRAM  up                    up
+Vlan630                10.25.30.1      YES NVRAM  up                    up
+Vlan632                10.25.32.1      YES NVRAM  up                    up
+Vlan633                10.25.33.1      YES NVRAM  up                    up
+Vlan634                10.25.34.1      YES NVRAM  up                    up
+Vlan635                10.25.35.1      YES NVRAM  up                    up
+Vlan636                10.25.36.1      YES NVRAM  up                    up
+Vlan640                10.25.120.1     YES NVRAM  up                    up
+Vlan641                10.25.121.1     YES NVRAM  up                    up
+Vlan642                10.25.122.1     YES NVRAM  up                    up
+Vlan643                10.25.123.1     YES NVRAM  up                    up
+Vlan644                10.25.124.1     YES NVRAM  up                    up
+Vlan645                10.25.125.1     YES NVRAM  up                    up
+Vlan646                10.25.126.1     YES NVRAM  up                    up
+Vlan647                10.25.127.1     YES NVRAM  up                    up
+Vlan648                10.25.128.1     YES NVRAM  up                    up
+Vlan649                10.25.129.1     YES NVRAM  up                    up
+Vlan650                10.25.130.1     YES NVRAM  up                    up
+Vlan651                10.25.131.1     YES NVRAM  up                    up
+Vlan653                10.25.133.1     YES NVRAM  up                    up
+Vlan654                10.25.134.1     YES NVRAM  up                    up
+Vlan655                10.25.135.1     YES NVRAM  up                    up
+Vlan656                10.25.136.1     YES NVRAM  up                    up
+Vlan657                10.25.137.1     YES NVRAM  up                    up
+Vlan658                10.25.138.1     YES NVRAM  up                    up
+Vlan661                10.25.141.1     YES NVRAM  up                    up
+Vlan662                10.25.142.1     YES NVRAM  up                    up
+Vlan664                10.25.144.1     YES NVRAM  up                    up
+Vlan665                10.25.145.1     YES NVRAM  up                    up
+Vlan667                10.25.147.1     YES NVRAM  up                    up
+Vlan668                10.25.148.1     YES NVRAM  up                    up
+Vlan669                10.25.149.1     YES NVRAM  up                    up
+Vlan671                10.25.151.1     YES NVRAM  up                    up
+Vlan673                10.25.153.1     YES NVRAM  up                    up
+Vlan674                10.25.154.1     YES NVRAM  up                    up
+Vlan675                10.25.155.1     YES NVRAM  up                    up
+Vlan677                10.25.157.1     YES NVRAM  up                    up
+Vlan678                10.25.158.1     YES NVRAM  up                    up
+Vlan679                10.25.159.1     YES NVRAM  up                    up
+Vlan681                10.25.161.1     YES NVRAM  up                    up
+Vlan682                10.25.162.1     YES NVRAM  up                    up
+Vlan683                10.25.163.1     YES NVRAM  up                    up
+Vlan684                10.25.164.1     YES NVRAM  up                    up
+Vlan685                10.25.165.1     YES NVRAM  up                    up
+Vlan686                unassigned      YES unset  up                    up
+Vlan687                10.25.167.1     YES manual up                    up
+Vlan688                10.25.168.1     YES NVRAM  up                    up
+Vlan689                10.25.170.1     YES NVRAM  up                    up
+Vlan690                10.25.172.1     YES NVRAM  up                    up
+Vlan692                10.25.102.1     YES NVRAM  up                    up
+Vlan693                10.25.178.1     YES NVRAM  up                    up
+Vlan694                10.25.180.1     YES NVRAM  up                    up
+Vlan695                10.25.182.1     YES NVRAM  up                    up
+Vlan696                10.25.184.1     YES NVRAM  up                    up
+Vlan699                10.25.190.1     YES NVRAM  up                    up
+Vlan710                10.25.50.1      YES NVRAM  up                    up
+Vlan711                10.25.52.1      YES NVRAM  up                    up
+Vlan712                10.25.54.1      YES NVRAM  up                    up
+Vlan713                10.25.56.1      YES NVRAM  up                    up
+Vlan714                10.25.58.1      YES NVRAM  up                    up
+Vlan715                10.25.60.1      YES NVRAM  up                    up
+Vlan720                10.25.62.1      YES NVRAM  up                    up
+Vlan721                10.25.64.1      YES NVRAM  up                    up
+Vlan722                10.25.66.1      YES NVRAM  up                    up
+Vlan723                10.25.68.1      YES NVRAM  up                    up
+Vlan724                10.25.70.1      YES NVRAM  up                    up
+Vlan725                10.25.72.1      YES NVRAM  up                    up
+Vlan726                10.25.74.1      YES NVRAM  up                    up
+Vlan727                10.25.76.1      YES NVRAM  up                    up
+Vlan728                10.25.78.1      YES NVRAM  up                    up
+Vlan730                10.25.80.1      YES NVRAM  up                    up
+Vlan732                10.25.82.1      YES NVRAM  up                    up
+Vlan733                10.25.84.1      YES NVRAM  up                    up
+Vlan734                10.25.86.1      YES NVRAM  up                    up
+Vlan735                10.25.88.1      YES NVRAM  up                    up
+Vlan736                10.25.90.1      YES NVRAM  up                    up
+Vlan737                10.25.92.1      YES NVRAM  up                    up
+Vlan738                10.25.94.1      YES NVRAM  up                    up
+Vlan741                10.25.98.1      YES NVRAM  up                    up
+Vlan751                10.25.104.1     YES NVRAM  up                    up
+Vlan810                10.25.110.1     YES manual up                    up
+Vlan826                10.25.109.1     YES manual up                    up
+Vlan830                10.213.253.145  YES manual up                    up

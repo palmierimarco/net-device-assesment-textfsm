@@ -1,0 +1,303 @@
+Port         Name               Status       Vlan       Duplex  Speed Type
+Gi1/1        P2P_MSG-131-TEC_Gi disabled     1            full   1000 No Transceiver
+Gi1/2        P2P_MSG-132-TEC_Gi disabled     1            full   1000 No Transceiver
+Gi1/3        P2P_MSG-141-TEC_Gi disabled     1            full   1000 No Transceiver
+Gi1/4        P2P_MSG-241-TEC_Gi disabled     1            full   1000 No Transceiver
+Gi1/5        P2P_MSG-251-BRO_Gi disabled     1            full   1000 No Transceiver
+Gi1/6        P2P_MSG-251-BRO_Gi disabled     1            full   1000 No Transceiver
+Gi1/7        P2P_MSG-142-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi1/8        P2P_MSG-241-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi1/9        P2P_MSG-MAR-DHCP_G connected    routed       full   1000 1000BaseLH
+Gi1/10       P2P_MSG-101-BRO_Gi connected    trunk        full   1000 1000BaseLH
+Gi1/11       P2P_MSG-231-BRO_Gi notconnect   1            full   1000 1000BaseLH
+Gi1/12       P2P_MSG-261-OFFICE disabled     unassigned   full   1000 1000BaseLH
+Gi1/13       P2P_MSG-121-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi1/14       P2P_MSG-112-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi1/15       P2P_MSG-103-BRO_Gi connected    trunk        full   1000 1000BaseLH
+Gi1/16       P2P_MSG-113-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi1/17       P2P_MSG-102-BRO_Gi connected    trunk        full   1000 1000BaseLH
+Gi1/18       P2P_MSG-132-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi1/19       P2P_MSG-123-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi1/20       P2P_MSG-221-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi1/21       P2P_MSG-122-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi1/22       P2P_MSG-111-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi1/23       P2P_MSG-221-BRO_Gi disabled     1            full   1000 No Transceiver
+Gi1/24       P2P-MSG-241-OFFICE disabled     unassigned   full   1000 No Transceiver
+Gi2/1                           disabled     1            full   1000 1000BaseLH
+Gi2/2        ASA PRIMARY - MAGI notconnect   800          full   1000 1000BaseLH
+Gi2/3        P2P_MSG-123-OFFICE disabled     1            full   1000 1000BaseLH
+Gi2/4        P2P_MSG-241-TEC_Gi disabled     1            full   1000 1000BaseLH
+Gi2/5        P2P_MSG-251-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/6        P2P_MSG-251-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/7        P2P_MSG-251-OFFICE disabled     1            full   1000 1000BaseLH
+Gi2/8        P2P_MSG-241-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/9        P2P_MSG-141-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/10       P2P-MSG-251-OFFICE disabled     unassigned   full   1000 1000BaseLH
+Gi2/11       P2P_MSG-231-BRO_Gi notconnect   1            full   1000 1000BaseLH
+Gi2/12       P2P_MSG-M4-OFFICE_ connected    trunk        full   1000 1000BaseLH
+Gi2/13       P2P_MSG-121-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/14       P2P_MSG-112-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/15       P2P_MSG-133-OFFICE disabled     1            full   1000 1000BaseLH
+Gi2/16       P2P_MSG-251-OFFICE disabled     1            full   1000 1000BaseLH
+Gi2/17       P2P-MSG-241-OFFICE disabled     unassigned   full   1000 1000BaseLH
+Gi2/18       P2P_MSG-132-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/19       P2P_MSG-221-BRO_b_ disabled     1            full   1000 1000BaseLH
+Gi2/20       P2P_MSG-221-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/21       P2P_MSG-122-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/22       P2P_MSG-111-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/23       P2P_MSG-221-BRO_Gi disabled     1            full   1000 1000BaseLH
+Gi2/24                          disabled     routed       full   1000 No Transceiver
+Gi3/1        P2P_MSG-152-OFFICE disabled     1            full   1000 1000BaseLH
+Gi3/2        P2P_MSG-151-OFFICE disabled     1            full   1000 1000BaseLH
+Gi3/3        P2P_MSG-1A1-BRO_Gi connected    trunk        full   1000 1000BaseLH
+Gi3/4        P2P_MSG-251-BRO-b_ disabled     1            full   1000 1000BaseLH
+Gi3/5        MSG-271-BRO-AVID-1 disabled     1            full   1000 1000BaseLH
+Gi3/6                           disabled     routed       full   1000 1000BaseLH
+Gi3/7        P2P_MSG-101-BUS_Gi connected    trunk        full   1000 1000BaseLH
+Gi3/8        P2P_MSG-103-BUS-B_ connected    trunk        full   1000 1000BaseLH
+Gi3/9        P2P_MSG-112-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi3/10       P2P_MSG-121-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi3/11       P2P_MSG-123-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi3/12       P2P_MSG-132-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi3/13       P2P_MSG-133-OFFICE disabled     1            full   1000 1000BaseLH
+Gi3/14       P2P_MSG-142-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi3/15       P2P_MSG-143-OFFICE disabled     1            full   1000 1000BaseLH
+Gi3/16       P2P_MSG-143-OFFICE disabled     1            full   1000 1000BaseLH
+Gi3/17       P2P_MSG-MAR-WLC3_p connected    trunk        full   1000 1000BaseLH
+Gi3/18       P2P_MSG-151-OFFICE disabled     1            full   1000 1000BaseLH
+Gi3/19       P2P_MSG-152-OFFICE disabled     1            full   1000 1000BaseLH
+Gi3/20       P2P_MSG-221-BRO_b_ disabled     1            full   1000 1000BaseLH
+Gi3/21       P2P_MSG-241-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi3/22       P2P_MSG-1A1-BUS_Gi connected    trunk        full   1000 1000BaseLH
+Gi3/23       P2P_MSG-211-OFFICE disabled     1            full   1000 1000BaseLH
+Gi3/24       P2P_MSG-211-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/1        ForeScout-01-mgmt  connected    110          full   1000 1000BaseSX
+Gi4/2        P2P_MSG-133-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/3        to_MSG-SPA-142-NAC connected    trunk        full   1000 1000BaseSX
+Gi4/4        LINK_6500_BROADCAS connected    routed       full   1000 1000BaseLH
+Gi4/5        P2P_MSG-211-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/6        P2P_MSG-151-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/7        P2P_MSG-103-BUS_Gi connected    trunk        full   1000 1000BaseLH
+Gi4/8        P2P_MSG-111-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi4/9        P2P_MSG-113-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi4/10       P2P_MSG-122-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi4/11       P2P_MSG-131-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi4/12       P2P_MSG-133-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/13       P2P_MSG-141-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi4/14       P2P_MSG-142-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi4/15       P2P_MSG-143-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/16       P2P_MSG-143-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/17       P2P_MSG-152-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/18       P2P_MSG-151-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/19       P2P_MSG-152-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/20       P2P_MSG-153-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/21       P2P_MSG-241-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi4/22       P2P_MSG-211-BUS-b_ disabled     1            full   1000 1000BaseLH
+Gi4/23       P2P_MSG-211-OFFICE disabled     1            full   1000 1000BaseLH
+Gi4/24       P2P_MSG-211-OFFICE disabled     1            full   1000 1000BaseLH
+Gi5/1        P2P_MSG-231-OFFICE disabled     1            full   1000 1000BaseLH
+Gi5/2        P2P_MSG-231-OFFICE disabled     1            full   1000 1000BaseLH
+Gi5/3        P2P_MSG-MAR-WLC3_p connected    trunk        full   1000 1000BaseLH
+Gi5/4        P2P_MSG-231-OFFICE disabled     1            full   1000 1000BaseLH
+Gi5/5        P2P_MSG-231-OFFICE disabled     1            full   1000 1000BaseLH
+Gi5/6        MSG-211-DEMOROOM   disabled     1            full   1000 1000BaseLH
+Gi5/7        P2P_PaloAlto_Main_ connected    trunk        full   1000 1000BaseSX
+Gi5/8        P2P_MSG-153-OFFICE disabled     1            full   1000 1000BaseLH
+Gi5/9        link to MSG-241-BU disabled     1            full   1000 1000BaseLH
+Gi5/10       P2P_MSG-251-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi5/11       P2P_MSG-261-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi5/12       P2P_MSG-261-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi5/13       P2P_MSG-261-BUS-b_ disabled     1            full   1000 1000BaseLH
+Gi5/14       P2P_MSG-271-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi5/15       P2P_MSG-281-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi5/16       P2P_MSG-2B1-BUS_Gi connected    trunk        full   1000 1000BaseLH
+Gi5/17       P2P_MSG-TER-BUS-A1 connected    trunk        full   1000 1000BaseLH
+Gi5/18       P2P_MSG-123-Tech-V disabled     1            full   1000 No Transceiver
+Gi5/19       P2P_MSG-221-OFFICE disabled     1            full   1000 1000BaseLH
+Gi5/20       P2P_FORESCOUT5140_ disabled     1            full   1000 1000BaseLH
+Gi5/21       P2P_MSG-131-Tech-V disabled     1            full   1000 No Transceiver
+Gi5/22       P2P_PaloAlto_Main_ disabled     1            full   1000 1000BaseSX
+Gi5/23       ForeScout-01-Respo connected    trunk        full   1000 1000BaseSX
+Gi5/24       P2P_MSG-MAR-WLC1_p connected    trunk        full   1000 1000BaseLH
+Gi6/1        P2P_MSG-231-OFFICE disabled     1            full   1000 1000BaseLH
+Gi6/2        P2P_MSG-231-OFFICE disabled     1            full   1000 1000BaseLH
+Gi6/3        P2P_MSG-TER-DHCP_G connected    routed       full   1000 1000BaseLH
+Gi6/4        P2P_MSG-231-OFFICE disabled     1            full   1000 1000BaseLH
+Gi6/5        P2P_MSG-231-OFFICE disabled     1            full   1000 1000BaseLH
+Gi6/6        P2P_MSG-221-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi6/7        P2P_MSG-271-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi6/8        P2P_MSG-153-OFFICE disabled     1            full   1000 1000BaseLH
+Gi6/9        link to MSG-241-BU disabled     1            full   1000 1000BaseLH
+Gi6/10       P2P_MSG-251-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi6/11       P2P_MSG-261-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi6/12       P2P_MSG-261-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi6/13       P2P_MSG-261-BUS-b_ disabled     1            full   1000 1000BaseLH
+Gi6/14       P2P_MSG-271-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi6/15       P2P_MSG-281-BUS_Gi disabled     1            full   1000 1000BaseLH
+Gi6/16       P2P_MSG-MAR-ADSL_G connected    trunk        full   1000 1000BaseLH
+Gi6/17       P2P_MSG-MAR-ADSL-b connected    trunk        full   1000 1000BaseLH
+Gi6/18       P2P_MSG-153-OFFICE disabled     1            full   1000 1000BaseLH
+Gi6/19       P2P_MSG-133-OFFICE disabled     1            full   1000 No Transceiver
+Gi6/20       P2P_MSG-131-Tech-V disabled     1            full   1000 No Transceiver
+Gi6/21       P2P_MSG-131-Tech-V disabled     1            full   1000 No Transceiver
+Gi6/22       P2P_MSG-133-OFFICE disabled     1            full   1000 1000BaseLH
+Gi6/23       ForeScout-02-Respo connected    trunk        full   1000 1000BaseSX
+Gi6/24       P2P_MSG-MAR-WLC1_p connected    trunk        full   1000 1000BaseLH
+Gi7/1                           disabled     unassigned   full   1000 No Transceiver
+Gi7/2                           disabled     routed       full   1000 No Transceiver
+Gi8/1                           disabled     unassigned   full   1000 No Transceiver
+Gi8/2                           disabled     routed       full   1000 No Transceiver
+Te9/1                           disabled     routed       full    10G 10Gbase-LR
+Te9/2        P2P_MSG-121-BRO-AV disabled     1            full    10G No Connector
+Te9/3        P2P_MSG-221-BRO-AV disabled     1            full    10G 10Gbase-LR
+Te9/4        P2P_MSG-221-BRO-AV disabled     1            full    10G 10Gbase-LR
+Te9/5        P2P_MSG-221-BRO-AV disabled     1            full    10G 10Gbase-LR
+Te9/6        P2P_MSG-231-OFFICE disabled     1            full    10G 10Gbase-LR
+Te9/7        P2P_MSG-122-BRO-AV disabled     unassigned   full    10G 10Gbase-LR
+Te9/8        P2P_MI2-N93180-AVI notconnect   routed       full    10G 10Gbase-LR
+Te10/1       MSG-N9K-MAR-CORE-0 connected    routed       full    10G 10Gbase-SR
+Te10/2       P2P_ASA-OFFICE-ETH connected    trunk        full    10G 10Gbase-SR
+Te10/3       P2P_MSG-TER-OFFICE connected    trunk        full    10G 10Gbase-LR
+Te10/4       ForeScout-01-Monit monitoring   unassigned   full    10G 10Gbase-SR
+Te11/1       MSG-N9K-TER-CORE-0 connected    routed       full    10G 10Gbase-LR
+Te11/2       P2P_ASA-OFFICE-ETH connected    trunk        full    10G 10Gbase-SR
+Te11/3       P2P_MSG-TER-OFFICE connected    trunk        full    10G 10Gbase-LR
+Te11/4       ForeScout-02-Monit monitoring   unassigned   full    10G 10Gbase-LR
+Te12/1       P2P_MSG-C6807-VSS- connected    trunk        full    10G 10Gbase-SR
+Te12/2       P2P_MSG-301-OFFICE disabled     1            full    10G 10Gbase-LR
+Te12/3       DarkTrace - Antone disabled     unassigned   full    10G 10Gbase-SR
+Te12/4                          disabled     routed       full    10G No Connector
+Te12/5       P2P_MSG-251-BRO-AV disabled     1            full    10G 10Gbase-LR
+Te12/6                          disabled     routed       full    10G No Connector
+Te12/7       P2P_MSG-MAR-VOD    disabled     routed       full    10G 10Gbase-SR
+Te12/8       P2P_MI4_AA1C6509-C disabled     315          full    10G 10Gbase-LR
+Gi13/1       SKYGUEST SALA SICU disabled     743          auto   auto 10/100/1000BaseT
+Gi13/2       SKYGUEST SALA SICU disabled     57           auto   auto 10/100/1000BaseT
+Gi13/3       SKYGUEST SALA SICU disabled     198          auto   auto 10/100/1000BaseT
+Gi13/4       SKYGUEST SALA SICU disabled     198          auto   auto 10/100/1000BaseT
+Gi13/5       NETFLOW02_10.71.15 connected    119        a-full a-1000 10/100/1000BaseT
+Gi13/6       NETFLOW01_10.71.15 connected    119        a-full a-1000 10/100/1000BaseT
+Gi13/7       ISE-WIFI-GUEST_Eth disabled     918          full   auto 10/100/1000BaseT
+Gi13/8                          disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/9       P2P_MSG-MAR-Foresc connected    810        a-full a-1000 10/100/1000BaseT
+Gi13/10      P2P_FORESCOUT5140_ connected    143        a-full a-1000 10/100/1000BaseT
+Gi13/11      P2P_FORESCOUT5140_ connected    trunk      a-full a-1000 10/100/1000BaseT
+Gi13/12      P2P_FORESCOUT5140_ connected    143        a-full a-1000 10/100/1000BaseT
+Gi13/13                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/14                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/15                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/16                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/17                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/18                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/19                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/20      temp_Palmieri_NTT  notconnect   666          full   auto 10/100/1000BaseT
+Gi13/21                         disabled     2026         auto   auto 10/100/1000BaseT
+Gi13/22                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/23                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/24                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/25      TEST Copia AWS     notconnect   routed       full   auto 10/100/1000BaseT
+Gi13/26                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/27                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/28                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/29                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/30                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/31                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/32      +++SCCMDPMI-PRD1_I connected    663        a-full a-1000 10/100/1000BaseT
+Gi13/33      +++SCCMDPMI-PRD1_L connected    663        a-full a-1000 10/100/1000BaseT
+Gi13/34      +++SCCMDPMI-PRD1_L connected    663        a-full a-1000 10/100/1000BaseT
+Gi13/35      MSG-RogueDetector0 connected    trunk      a-full a-1000 10/100/1000BaseT
+Gi13/36                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/37      Service-port MSG-M connected    110        a-full a-1000 10/100/1000BaseT
+Gi13/38      Service-port MSG-M connected    110        a-full a-1000 10/100/1000BaseT
+Gi13/39      *** Router VOD - T disabled     72           auto   auto 10/100/1000BaseT
+Gi13/40                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/41      MX-PE1 - MGNT RE1  connected    210        a-full a-1000 10/100/1000BaseT
+Gi13/42      MX-PE1 - MGNT RE2  connected    210        a-full a-1000 10/100/1000BaseT
+Gi13/43                         disabled     routed       auto   auto 10/100/1000BaseT
+Gi13/44      +++SCCMDPMI-MAC (d notconnect   863          auto   auto 10/100/1000BaseT
+Gi13/45      +++SCCMDPMI-MAC (d connected    863        a-full a-1000 10/100/1000BaseT
+Gi13/46      +++SCCMDPMI-PRD1_L connected    663        a-full  a-100 10/100/1000BaseT
+Gi13/47      +++SCCMDPMI-PRD1_L connected    663        a-full  a-100 10/100/1000BaseT
+Gi13/48      +++SCCMDPMI-PRD1_I connected    663        a-full  a-100 10/100/1000BaseT
+Po1          P2P_MSG-TER-OFFICE connected    trunk      a-full    10G
+Po3          P2P_MSG-C6807-VSS- notconnect   unassigned   auto   auto
+Po10         ASA-OFFICE-INSIDE  connected    trunk      a-full    10G
+Po20         ASA-OFFICE-OUTSIDE connected    trunk      a-full    10G
+Po30         P2P_MSG-MAR-WLC1   connected    trunk      a-full a-1000
+Po40         P2P_MSG-MAR-WLC3   connected    trunk      a-full a-1000
+Po50         P2P_MSG-131-TEC_Po disabled     1            auto   auto
+Po51         P2P_MSG-132-TEC_Po disabled     1            auto   auto
+Po52         P2P_MSG-141-TEC_Po disabled     1            auto   auto
+Po53         P2P_MSG-241-TEC_Po disabled     1            auto   auto
+Po60         P2P_MSG-132-BRO_Po disabled     1            auto   auto
+Po61         P2P_MSG-111-BRO_Po disabled     1            auto   auto
+Po62         P2P_MSG-112-BRO_Po disabled     1            auto   auto
+Po63         P2P_MSG-113-BRO_Po disabled     1            auto   auto
+Po64         P2P_MSG-122-BRO_Po disabled     1            auto   auto
+Po65         P2P_MSG-141-BRO_Po disabled     1            auto   auto
+Po66         P2P_MSG-142-BRO_Po disabled     1            auto   auto
+Po67         P2P_MSG-221-BRO_Po disabled     1            auto   auto
+Po68         P2P_MSG-231-BRO_Po notconnect   1            auto   auto
+Po69         P2P_MSG-241-BRO_Po disabled     1            auto   auto
+Po70         P2P_MSG-121-BRO_Po disabled     1            auto   auto
+Po71         P2P_MSG-251-BRO_Po disabled     1            auto   auto
+Po73         P2P_MSG-1A1-BRO_Po connected    trunk      a-full a-1000
+Po74         P2P_MSG-102-BRO_Po connected    trunk      a-full a-1000
+Po75         P2P_MSG-251-BRO-b_ disabled     1            auto   auto
+Po76         P2P_MSG-103-BRO_Po connected    trunk      a-full a-1000
+Po77         P2P_MSG-221-BRO_b_ disabled     1            auto   auto
+Po78         MSG-123-BRO_Po1    disabled     1            auto   auto
+Po80         MSG-271-BRO-AVID-1 disabled     1            auto   auto
+Po81         P2P_MSG-251-BRO-b  connected    trunk      a-full a-1000
+Po90         P2P_MSG-101-BUS_Po connected    trunk      a-full a-1000
+Po91         P2P_MSG-103-BUS_Po connected    trunk      a-full a-1000
+Po92         des P2P_MSG-103-BU connected    trunk      a-full a-1000
+Po93         P2P_MSG-111-BUS_Po disabled     1            auto   auto
+Po94         P2P_MSG-112-BUS_Po disabled     1            auto   auto
+Po95         P2P_MSG-113-BUS_Po disabled     1            auto   auto
+Po96         P2P_MSG-121-BUS_Po disabled     1            auto   auto
+Po97         P2P_MSG-122-BUS_Po disabled     1            auto   auto
+Po98         P2P_MSG-123-BUS_Po disabled     1            auto   auto
+Po99         P2P_MSG-131-BUS_Po disabled     1            auto   auto
+Po100        P2P_MSG-132-BUS_Po disabled     1            auto   auto
+Po101        P2P_MSG-133-OFFICE disabled     1            auto   auto
+Po102        P2P_MSG-261-OFFICE disabled     unassigned   auto   auto
+Po103        P2P_MSG-141-BUS_Po disabled     1            auto   auto
+Po104        P2P_MSG-142-BUS_Po disabled     1            auto   auto
+Po105        P2P_MSG-143-OFFICE disabled     1            auto   auto
+Po106        P2P_MSG-251-OFFICE disabled     1            auto   auto
+Po107        P2P_MSG-151-OFFICE disabled     1            auto   auto
+Po108        P2P_MSG-152-OFFICE disabled     1            auto   auto
+Po110        P2P_MSG-153-OFFICE disabled     1            auto   auto
+Po111        P2P_MSG-1A1-BUS_Po connected    trunk      a-full a-1000
+Po112        P2P_MSG-211-OFFICE disabled     1            auto   auto
+Po113        P2P_MSG-211-BUS-b_ disabled     1            auto   auto
+Po114        P2P_MSG-221-BUS_Po disabled     1            auto   auto
+Po115        P2P_MSG-211-OFFICE disabled     1            auto   auto
+Po119        P2P_MSG-241-BUS_Po disabled     1            auto   auto
+Po120        link to MSG-241-BU disabled     1            auto   auto
+Po121        P2P_MSG-251-BUS_Po disabled     1            auto   auto
+Po122        P2P_MSG-261-OFFICE disabled     1            auto   auto
+Po123        P2P_MSG-261-OFFICE disabled     1            auto   auto
+Po124        P2P_MSG-271-OFFICE disabled     1            auto   auto
+Po125        P2P_MSG-271-OFFICE disabled     1            auto   auto
+Po126        MSG-281-OFFICE_Po1 disabled     1            auto   auto
+Po127        P2P_MSG-2B1-BUS_Po connected    trunk      a-full a-1000
+Po128        P2P_MSG-TER-BUS-A1 connected    trunk      a-full a-1000
+Po129        P2P_MSG-133-OFFICE disabled     1            auto   auto
+Po130        P2P_MSG-301-OFFICE disabled     1            auto   auto
+Po131        P2P_MSG-221-OFFICE disabled     1            auto   auto
+Po132        P2P_MSG-M4-OFFICE_ connected    trunk      a-full a-1000
+Po133        P2P_MSG-133-OFFICE disabled     1            auto   auto
+Po134        P2P_MSG-131-Tech-V disabled     1            auto   auto
+Po135        P2P_MSG-131-Tech-V disabled     1            auto   auto
+Po136        P2P_MSG-251-OFFICE disabled     1            auto   auto
+Po137        P2P_MSG-123-OFFICE disabled     1            auto   auto
+Po138        P2P_MSG_231_OFFICE disabled     1            auto   auto
+Po139        P2P_MSG-231-OFFICE disabled     1            auto   auto
+Po140                           disabled     1            auto   auto
+Po141        P2P-MSG-251-OFFICE disabled     unassigned   auto   auto
+Po142        P2P_MSG-211-OFFICE disabled     unassigned   auto   auto
+Po143        P2P-MSG-241-OFFICE disabled     unassigned   auto   auto
+Po144        P2P-MSG-241-OFFICE disabled     unassigned   auto   auto
+Po150        +++SCCMDPMI-MAC (d notconnect   863          full   auto

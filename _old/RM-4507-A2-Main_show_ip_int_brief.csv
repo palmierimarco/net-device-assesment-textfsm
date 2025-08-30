@@ -1,0 +1,142 @@
+Interface,IP,Status,Protocol
+GigabitEthernet1/8,10.27.0.1,up,up
+GigabitEthernet1/9,10.27.0.4,up,up
+GigabitEthernet1/20,192.168.1.1,administratively down,down
+GigabitEthernet1/22,192.168.71.149,administratively down,down
+GigabitEthernet1/24,192.168.124.134,administratively down,down
+GigabitEthernet2/24,192.168.124.138,administratively down,down
+TenGigabitEthernet4/1,192.168.124.114,administratively down,down
+TenGigabitEthernet5/3,192.168.124.178,down,down
+TenGigabitEthernet5/10,192.168.124.110,down,down
+TenGigabitEthernet6/3,10.207.114.197,up,up
+TenGigabitEthernet7/2,192.168.71.153,up,up
+TenGigabitEthernet7/3,10.207.114.201,up,up
+Loopback0,192.168.73.211,up,up
+Vlan1,192.168.128.3,up,up
+Vlan74,192.168.74.1,up,up
+Vlan110,10.27.111.252,up,up
+Vlan112,10.27.112.3,up,up
+Vlan129,192.168.129.3,administratively down,down
+Vlan130,192.168.130.3,administratively down,down
+Vlan131,192.168.131.3,administratively down,down
+Vlan132,192.168.132.3,administratively down,down
+Vlan133,192.168.133.3,administratively down,down
+Vlan134,192.168.134.3,administratively down,down
+Vlan135,192.168.135.3,administratively down,down
+Vlan136,192.168.136.3,administratively down,down
+Vlan137,192.168.137.3,administratively down,down
+Vlan138,192.168.138.3,administratively down,down
+Vlan139,192.168.139.3,administratively down,down
+Vlan140,192.168.140.3,administratively down,down
+Vlan141,192.168.141.3,administratively down,down
+Vlan143,192.168.143.3,administratively down,down
+Vlan145,192.168.145.3,administratively down,down
+Vlan146,192.168.146.3,administratively down,down
+Vlan147,192.168.147.3,administratively down,down
+Vlan148,192.168.148.3,administratively down,down
+Vlan149,192.168.149.3,administratively down,down
+Vlan150,192.168.150.3,administratively down,down
+Vlan151,192.168.151.3,administratively down,down
+Vlan152,192.168.152.3,administratively down,down
+Vlan153,192.168.153.3,administratively down,down
+Vlan154,192.168.154.3,administratively down,down
+Vlan155,192.168.155.3,administratively down,down
+Vlan156,192.168.156.3,administratively down,down
+Vlan157,192.168.157.3,administratively down,down
+Vlan158,192.168.158.3,administratively down,down
+Vlan159,192.168.159.3,administratively down,down
+Vlan161,192.168.161.1,administratively down,down
+Vlan162,192.168.162.1,administratively down,down
+Vlan176,192.168.176.3,administratively down,down
+Vlan177,192.168.177.3,administratively down,down
+Vlan178,192.168.178.3,administratively down,down
+Vlan179,192.168.179.3,administratively down,down
+Vlan181,192.168.181.3,administratively down,down
+Vlan182,192.168.182.3,administratively down,down
+Vlan183,192.168.183.3,administratively down,down
+Vlan184,192.168.184.3,administratively down,down
+Vlan185,192.168.185.3,administratively down,down
+Vlan186,192.168.186.3,administratively down,down
+Vlan187,192.168.187.3,administratively down,down
+Vlan188,192.168.188.3,administratively down,down
+Vlan189,192.168.189.3,administratively down,down
+Vlan190,192.168.190.3,administratively down,down
+Vlan191,192.168.191.3,administratively down,down
+Vlan197,192.168.197.3,administratively down,down
+Vlan198,192.168.198.3,administratively down,down
+Vlan199,192.168.199.3,administratively down,down
+Vlan200,192.168.200.3,administratively down,down
+Vlan201,10.240.6.3,administratively down,down
+Vlan260,10.67.68.3,administratively down,down
+Vlan265,10.67.69.3,administratively down,down
+Vlan340,10.27.120.2,administratively down,down
+Vlan343,10.27.123.3,administratively down,down
+Vlan345,10.27.125.2,administratively down,down
+Vlan346,10.27.126.3,administratively down,down
+Vlan347,10.27.127.3,administratively down,down
+Vlan348,10.27.128.3,administratively down,down
+Vlan349,10.27.129.3,administratively down,down
+Vlan350,10.27.130.3,administratively down,down
+Vlan351,10.27.131.3,administratively down,down
+Vlan352,10.27.132.1,administratively down,down
+Vlan353,10.27.133.3,administratively down,down
+Vlan355,10.27.135.3,administratively down,down
+Vlan356,10.27.136.3,administratively down,down
+Vlan357,10.27.137.3,administratively down,down
+Vlan358,10.27.138.3,administratively down,down
+Vlan359,10.27.139.1,administratively down,down
+Vlan360,10.27.140.1,administratively down,down
+Vlan361,10.27.141.3,administratively down,down
+Vlan362,10.27.142.3,administratively down,down
+Vlan363,10.27.143.1,administratively down,down
+Vlan364,10.27.144.3,administratively down,down
+Vlan365,10.27.145.3,administratively down,down
+Vlan366,10.27.146.2,administratively down,down
+Vlan367,10.27.147.3,administratively down,down
+Vlan368,10.27.148.3,administratively down,down
+Vlan369,10.27.149.3,administratively down,down
+Vlan370,10.27.150.1,administratively down,down
+Vlan371,10.27.151.3,administratively down,down
+Vlan372,10.27.152.1,administratively down,down
+Vlan373,10.27.153.3,administratively down,down
+Vlan374,10.27.154.3,administratively down,down
+Vlan375,10.27.155.3,administratively down,down
+Vlan376,10.27.156.1,administratively down,down
+Vlan377,10.27.157.3,administratively down,down
+Vlan378,10.27.158.3,administratively down,down
+Vlan379,10.27.159.3,administratively down,down
+Vlan380,10.27.160.1,administratively down,down
+Vlan381,10.27.161.3,administratively down,down
+Vlan382,10.27.162.3,administratively down,down
+Vlan383,10.27.163.3,administratively down,down
+Vlan385,10.27.165.3,administratively down,down
+Vlan388,10.27.168.3,administratively down,down
+Vlan389,10.27.170.3,administratively down,down
+Vlan390,10.27.171.3,administratively down,down
+Vlan392,10.27.176.3,administratively down,down
+Vlan393,10.27.178.3,administratively down,down
+Vlan394,10.27.180.3,administratively down,down
+Vlan395,10.27.182.3,administratively down,down
+Vlan396,10.27.184.3,administratively down,down
+Vlan397,10.27.186.1,administratively down,down
+Vlan399,10.27.190.3,administratively down,down
+Vlan449,10.24.33.3,administratively down,down
+Vlan450,10.240.1.3,administratively down,down
+Vlan452,10.240.1.131,administratively down,down
+Vlan455,10.240.2.3,administratively down,down
+Vlan457,10.240.2.45,administratively down,down
+Vlan600,10.27.0.34,up,up
+Vlan601,10.27.0.18,up,up
+Vlan602,10.27.0.66,administratively down,down
+Vlan603,10.27.0.74,administratively down,down
+Vlan610,10.27.10.3,administratively down,down
+Vlan612,10.27.12.3,administratively down,down
+Vlan621,10.27.21.2,administratively down,down
+Vlan640,10.27.39.3,up,up
+Vlan654,10.41.36.1,administratively down,down
+Vlan655,10.41.144.1,administratively down,down
+Vlan665,10.27.49.34,administratively down,down
+Vlan700,10.150.16.1,administratively down,down
+Vlan701,10.207.108.1,administratively down,down
+Vlan2000,10.207.112.1,up,up
+Vlan2001,10.207.112.65,administratively down,down

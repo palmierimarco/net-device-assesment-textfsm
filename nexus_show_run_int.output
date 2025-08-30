@@ -1,0 +1,3378 @@
+interface port-channel27
+  description P2P_MSG-SPA-DSF-A5-DELLS48-1_PO100 (ITTL03 F5R7)
+  switchport mode trunk
+  switchport trunk allowed vlan 1119-1120,1122
+  spanning-tree guard root
+  speed 10000
+  vpc 27
+
+interface port-channel28
+  description P2P_MSG-SPA-DSF-A5-DELLS48-2_PO100 (ITTL03 F5R8)
+  switchport mode trunk
+  switchport trunk allowed vlan 1119-1120,1122
+  spanning-tree guard root
+  speed 10000
+  vpc 28
+
+interface port-channel31
+  description P2P-MSG-N7K-SPA-AGGDC
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 2-4094
+  vpc 31
+
+interface port-channel33
+  description nbumedmi-prd3_PROD
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 722,756
+  spanning-tree port type edge trunk
+  spanning-tree bpduguard enable
+  speed 10000
+  vpc 33
+
+interface port-channel34
+  description nbumedmi-prd3_ORACLE_EXADATA
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 823
+  spanning-tree port type edge trunk
+  spanning-tree bpduguard enable
+  speed 10000
+  vpc 34
+
+interface port-channel35
+  description MICLUS03ESX01_LAN10G
+  switchport mode trunk
+  switchport trunk allowed vlan 705,722-723,737,740,744-745,748,757,891,944-945,1310-1311,1315-1316,1321,1338,1340-1341,1346,1406,1409-1411,1708,2327-2330,3100-3102
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 35
+
+interface port-channel36
+  description MICLUS03ESX02_LAN10G
+  switchport mode trunk
+  switchport trunk allowed vlan 705,722-723,737,740,744-745,748,757,891,944-945,1310-1311,1315-1316,1321,1338,1340,1346,1406,1409-1411,1708,2327-2330,3100-3102
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 36
+
+interface port-channel37
+  description MICLUS03ESX03_LAN10G
+  switchport mode trunk
+  switchport trunk allowed vlan 705,722-723,737,740,744-745,748,757,891,944-945,1310-1311,1315-1316,1321,1338,1340,1346,1406,1409-1411,1708,2327-2330,3100-3102
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 37
+
+interface port-channel38
+  description MICLUS03ESX04_LAN10G
+  switchport mode trunk
+  switchport trunk allowed vlan 705,722-723,737,740,744-745,748,757,891,944-945,1310-1311,1315-1316,1321,1338,1340,1346,1406,1409-1411,1708,2327-2330,3100-3102
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 38
+
+interface port-channel39
+  description ORACLE-ES1-24
+  shutdown
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 823
+  speed 10000
+  vpc 39
+
+interface port-channel41
+  description ESENAS8040MI1-erogazione
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 722,756-757,761,1341-1344
+  spanning-tree port type edge trunk
+  spanning-tree bpduguard enable
+  speed 10000
+  vpc 41
+
+interface port-channel42
+  description ESENAS8040MI2-erogazione
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 722,756-757,761,1341-1344
+  spanning-tree port type edge trunk
+  spanning-tree bpduguard enable
+  speed 10000
+  vpc 42
+
+interface port-channel56
+  description VPC PEER-LINK
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 2-3011,3013-4094
+  spanning-tree port type network
+  vpc peer-link
+
+interface port-channel121
+  description MSG-SPA-10G-F2R5_01
+  switchport mode fex-fabric
+  fex associate 121
+
+interface port-channel123
+  description MSG-SPA-1G-F2R5_01
+  switchport mode fex-fabric
+  fex associate 123
+
+interface port-channel131
+  description MSG-SPA-10G-F3R5_01
+  switchport mode fex-fabric
+  fex associate 131
+
+interface port-channel133
+  description MSG-SPA-1G-F3R5_01
+  switchport mode fex-fabric
+  fex associate 133
+
+interface port-channel151
+  description MSG-SPA-10G-F5R5_01
+  switchport mode fex-fabric
+  fex associate 151
+
+interface port-channel153
+  description MSG-SPA-1G-F5R5_01
+  switchport mode fex-fabric
+  fex associate 153
+
+interface port-channel155
+  description MSG-SPA-10G-F5R2_01
+  switchport mode fex-fabric
+  fex associate 155
+
+interface port-channel157
+  description MSG-SPA-1G-F5R5_01
+  switchport mode fex-fabric
+  fex associate 157
+
+interface port-channel161
+  switchport mode fex-fabric
+  fex associate 161
+
+interface port-channel163
+  switchport mode fex-fabric
+  fex associate 163
+
+interface port-channel165
+  description MSG-SPA-10G-F6R2-01
+  switchport mode fex-fabric
+  fex associate 165
+
+interface port-channel167
+  description MSG-SPA-10G-F6R9-01
+  switchport mode fex-fabric
+  fex associate 167
+
+interface port-channel169
+  description P2P_MSG-1.3.40-BG08-M1_PO1
+  switchport mode trunk
+  switchport trunk native vlan 999
+  speed 1000
+  vpc 169
+
+interface port-channel197
+  description MSG-M5-10G-4CD03-02
+  switchport mode fex-fabric
+  fex associate 197
+
+interface port-channel198
+  description MSG-BRO-MCR-1G-4AN6
+  switchport mode fex-fabric
+  fex associate 198
+  vpc 198
+
+interface port-channel199
+  description MSG-BRO-MMA-1G-3AW11
+  switchport mode fex-fabric
+  fex associate 199
+  vpc 199
+
+interface port-channel211
+  description ITA-ICE-MSG-3-68-N06-OOB-01
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 1712,1715-1716
+  spanning-tree guard root
+  speed 10000
+  vpc 211
+
+interface port-channel212
+  description ITA-ICE-MSG-3-68-N11-OOB-02
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 1712-1713,1715-1716
+  spanning-tree guard root
+  speed 10000
+  vpc 212
+
+interface port-channel213
+  description ITA-ICE-MSG-4-58-R10-OOB-03
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 1712,1715-1716
+  spanning-tree guard root
+  speed 10000
+  vpc 213
+
+interface port-channel214
+  description ITA-ICE-MSG-3-68-BL10-OOB-04
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 1712,1715-1716
+  spanning-tree guard root
+  speed 10000
+  vpc 214
+
+interface port-channel215
+  description MSG-1.4.65-OOB-MGMT-01
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 1712,1719
+  spanning-tree guard root
+  speed 10000
+  vpc 215
+
+interface port-channel216
+  description MSG-1.3.13-OOB-MGMT-01
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 1712,1719
+  spanning-tree guard root
+  speed 10000
+  vpc 216
+
+interface port-channel1000
+  description ESEMIMTFSAPP1
+  switchport access vlan 1112
+  vpc 1000
+
+interface port-channel1001
+  description ESEMIPCIDB1
+  switchport access vlan 1116
+  vpc 1001
+
+interface port-channel1002
+  description ESEMIIGFSAPP1
+  switchport access vlan 1113
+  vpc 1002
+
+interface port-channel1003
+  description ESEMIMAGAPP01
+  switchport access vlan 1928
+  spanning-tree port type edge
+  vpc 1003
+
+interface port-channel1004
+  description ESEMIMAGAPP02
+  switchport access vlan 1928
+  spanning-tree port type edge
+  vpc 1004
+
+interface port-channel1005
+  description ESEMIMAGAPP03
+  switchport access vlan 1928
+  spanning-tree port type edge
+  vpc 1005
+
+interface port-channel1006
+  description MICLUS01ESX01_LAN1
+  switchport access vlan 745
+  spanning-tree port type edge
+  vpc 1006
+
+interface port-channel1007
+  description MICLUS01ESX01 LAN3/LAN4
+  switchport access vlan 744
+  spanning-tree port type edge
+  vpc 1007
+
+interface port-channel1008
+  description MICLUS01ESX02 LAN1/LAN2
+  switchport access vlan 745
+  spanning-tree port type edge
+  vpc 1008
+
+interface port-channel1009
+  description MICLUS01ESX02 LAN3/LAN4
+  switchport access vlan 744
+  spanning-tree port type edge
+  vpc 1009
+
+interface port-channel1010
+  description MICLUS01ESX03 LAN1/LAN2
+  switchport access vlan 745
+  spanning-tree port type edge
+  vpc 1010
+
+interface port-channel1011
+  description MICLUS01ESX03 LAN3/LAN4
+  switchport access vlan 744
+  spanning-tree port type edge
+  vpc 1011
+
+interface port-channel1012
+  description ESEMIMAGAPP01 LAN3/LAN4
+  switchport access vlan 756
+  spanning-tree port type edge
+  vpc 1012
+
+interface port-channel1013
+  description ESEMIMAGAPP02 LAN3/LAN4
+  switchport access vlan 756
+  spanning-tree port type edge
+  vpc 1013
+
+interface port-channel1014
+  description ESEMIMAGAPP03 LAN3/LAN4
+  switchport access vlan 756
+  spanning-tree port type edge
+  vpc 1014
+
+interface port-channel1015
+  description MICLUS01ESX01_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1015
+
+interface port-channel1016
+  description MICLUS01ESX02_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1016
+
+interface port-channel1017
+  description MICLUS01ESX03_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1017
+
+interface port-channel1018
+  description EXADATA
+  shutdown
+  switchport mode trunk
+  switchport trunk allowed vlan 1208
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1018
+
+interface port-channel1019
+  description EXADATA
+  shutdown
+  switchport mode trunk
+  switchport trunk allowed vlan 1208
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1019
+
+interface port-channel1021
+  description esemiesxi04 LAN1/LAN2
+  switchport access vlan 745
+  spanning-tree port type edge
+  vpc 1021
+
+interface port-channel1022
+  description esemiesxi04 LAN3/LAN4
+  switchport access vlan 744
+  spanning-tree port type edge
+  vpc 1022
+
+interface port-channel1023
+  description esemiwcmsdb02
+  switchport access vlan 1208
+  spanning-tree port type edge
+  vpc 1023
+
+interface port-channel1025
+  description ESEMIWCMSDB01
+  switchport access vlan 756
+  spanning-tree port type edge
+  load-interval counter 2 30
+  vpc 1025
+
+interface port-channel1027
+  switchport access vlan 1208
+  spanning-tree port type edge
+  vpc 1027
+
+interface port-channel1029
+  description esenas3220mi1
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 756
+  spanning-tree port type edge trunk
+  speed 10000
+  flowcontrol send off
+  vpc 1029
+
+interface port-channel1030
+  description esenas3220mi2
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 756
+  spanning-tree port type edge trunk
+  speed 10000
+  flowcontrol send off
+  vpc 1030
+
+interface port-channel1031
+  description esenas3220mi1-CIFS
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 761,1208,1343
+  spanning-tree port type edge trunk
+  speed 10000
+  flowcontrol send off
+  vpc 1031
+
+interface port-channel1032
+  description esenas3220mi2-CIFS
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 761,1208,1343
+  spanning-tree port type edge trunk
+  speed 10000
+  flowcontrol send off
+  vpc 1032
+
+interface port-channel1033
+  description MICLUS01ESX05 LAN1/LAN2
+  switchport access vlan 745
+  spanning-tree port type edge
+  vpc 1033
+
+interface port-channel1034
+  description MICLUS01ESX05 LAN3/LAN4
+  switchport access vlan 744
+  spanning-tree port type edge
+  vpc 1034
+
+interface port-channel1035
+  description MICLUS01ESX05_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1035
+
+interface port-channel1036
+  description ESEMIWCMSPUB01_LAN1/LAN2
+  switchport access vlan 1107
+  spanning-tree port type edge
+  vpc 1036
+
+interface port-channel1037
+  description ESEMIWCMSPUB02_LAN1/LAN2
+  switchport access vlan 1107
+  spanning-tree port type edge
+  vpc 1037
+
+interface port-channel1038
+  description ESEMIWCMSPUB03_LAN1/LAN2
+  switchport access vlan 1107
+  spanning-tree port type edge
+  vpc 1038
+
+interface port-channel1039
+  description TSTMIW3PUB01
+  no lacp graceful-convergence
+  switchport access vlan 1410
+  spanning-tree port type edge
+  vpc 1039
+
+interface port-channel1040
+  description TSTMIW3AUT01
+  no lacp graceful-convergence
+  switchport access vlan 1310
+  spanning-tree port type edge
+  vpc 1040
+
+interface port-channel1041
+  description COLLMIWCMSPUB01_LAN1/LAN2
+  switchport access vlan 1104
+  spanning-tree port type edge
+  vpc 1041
+
+interface port-channel1042
+  description COLLMIWCMSAUT01_LAN1/LAN2
+  switchport access vlan 1204
+  spanning-tree port type edge
+  vpc 1042
+
+interface port-channel1043
+  description esemipveitnet01 LAN1/LAN2
+  switchport access vlan 1714
+  spanning-tree port type edge
+  vpc 1043
+
+interface port-channel1044
+  description esemipveitnet02 LAN1/LAN2
+  switchport access vlan 1714
+  spanning-tree port type edge
+  vpc 1044
+
+interface port-channel1045
+  description esemiw3pub01
+  no lacp graceful-convergence
+  switchport access vlan 1107
+  spanning-tree port type edge
+  vpc 1045
+
+interface port-channel1046
+  description esemiw3aut01
+  no lacp graceful-convergence
+  switchport access vlan 1207
+  spanning-tree port type edge
+  vpc 1046
+
+interface port-channel1047
+  description esemiw3mongo01
+  no lacp graceful-convergence
+  switchport access vlan 1208
+  spanning-tree port type edge
+  vpc 1047
+
+interface port-channel1048
+  description esemiw3web01
+  no lacp graceful-convergence
+  switchport access vlan 542
+  spanning-tree port type edge
+  vpc 1048
+
+interface port-channel1049
+  description esemiw3aut02
+  no lacp graceful-convergence
+  switchport access vlan 1207
+  spanning-tree port type edge
+  vpc 1049
+
+interface port-channel1050
+  description esemiw3mongo02
+  no lacp graceful-convergence
+  switchport access vlan 1208
+  spanning-tree port type edge
+  vpc 1050
+
+interface port-channel1051
+  description miclus08esx01_EROGAZIONE
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1051
+
+interface port-channel1052
+  description miclus08esx02_EROGAZIONE
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1052
+
+interface port-channel1053
+  description miclus08esx03_EROGAZIONE
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1053
+
+interface port-channel1054
+  description miclus08esx04_EROGAZIONE
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1054
+
+interface port-channel1055
+  description miclus08esx05_EROGAZIONE
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1055
+
+interface port-channel1056
+  description miclus08esx06_EROGAZIONE
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1056
+
+interface port-channel1057
+  description miclus08esx07_EROGAZIONE
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1057
+
+interface port-channel1058
+  description miclus08esx08_EROGAZIONE
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1058
+
+interface port-channel1110
+  description TO-MSG-SPA-DSF-A5-N11-1
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 2-4094
+  vpc 1110
+
+interface port-channel1111
+  description TO-MSG-SPA-DSF-A5-N11-2
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 2-4094
+  vpc 1111
+
+interface port-channel1112
+  description MICLUS02ESX01_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1171-1172,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1112
+
+interface port-channel1113
+  description MICLUS02ESX02_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1113
+
+interface port-channel1114
+  description MICLUS02ESX03_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1114
+
+interface port-channel1115
+  description MICLUS02ESX04_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1115
+
+interface port-channel1116
+  description MICLUS02ESX05_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1116
+
+interface port-channel1117
+  description MICLUS02ESX06_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1117
+
+interface port-channel1118
+  description MICLUS02ESX07_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1118
+
+interface port-channel1119
+  description MICLUS02ESX08_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1119
+
+interface port-channel1120
+  description MICLUS02ESX09_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1120
+
+interface port-channel1121
+  description MICLUS01ESX04_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1121
+
+interface port-channel1122
+  description C7K02MIVC01_BAY1
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 544,551,594,745,756,821-822,1101,1107,1341,1346,1409,1921-1924,1926-1930,1932-1935
+  spanning-tree port type edge trunk
+  speed 10000
+  flowcontrol send off
+  load-interval counter 2 30
+  vpc 1122
+
+interface port-channel1123
+  description C7K02MIVC04_BAY6
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 544,551,594,745,756,821-822,1101,1107,1341,1346,1401,1409,1921-1924,1926-1930,1932-1935
+  spanning-tree port type edge trunk
+  speed 10000
+  flowcontrol send off
+  load-interval counter 2 30
+  vpc 1123
+
+interface port-channel1124
+  description MTXMIC7K01VC03_BAY5
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 503-504,508,543-544,551,821-822,1341,1926-1928,1934-1935
+  spanning-tree port type edge trunk
+  speed 10000
+  flowcontrol send off
+  load-interval counter 2 30
+  vpc 1124
+
+interface port-channel1125
+  description MTXMIC7K01VC04_BAY6
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 503-504,508,543-544,551,821-822,1341,1926-1928,1934-1935
+  spanning-tree port type edge trunk
+  speed 10000
+  flowcontrol send off
+  load-interval counter 2 30
+  vpc 1125
+
+interface port-channel1126
+  description MICLUS01ESX06_erog1/erog2
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1126
+
+interface port-channel1127
+  description MICLUS03ESX05_erog1/erog2
+  switchport mode trunk
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1127
+
+interface port-channel1128
+  description MICLUS01ESX06_service_console
+  switchport access vlan 745
+  spanning-tree port type edge
+  vpc 1128
+
+interface port-channel1129
+  description MICLUS01ESX06_vmotion
+  switchport access vlan 744
+  spanning-tree port type edge
+  vpc 1129
+
+interface port-channel1130
+  description BRO-MIBCAUTO01_FTP
+  no lacp graceful-convergence
+  switchport access vlan 561
+  spanning-tree port type edge
+
+interface port-channel1131
+  description F5 LTM-Intranet2
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 1725-1726
+  spanning-tree port type edge trunk
+  vpc 1131
+
+interface port-channel1132
+  description F5 LTM-Intranet1
+  switchport mode trunk
+  switchport trunk allowed vlan 1725-1726
+  spanning-tree port type edge trunk
+  vpc 1132
+
+interface port-channel1133
+  description esebckmed-dr
+  switchport mode trunk
+  switchport trunk allowed vlan 1316
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1133
+
+interface port-channel1134
+  switchport mode trunk
+  switchport trunk allowed vlan 759
+  speed 10000
+  vpc 1134
+
+interface port-channel1135
+  switchport mode trunk
+  switchport trunk allowed vlan 759
+  speed 10000
+  vpc 1135
+
+interface port-channel1136
+  description ESEMIW3OPSMAN
+  no lacp graceful-convergence
+  switchport access vlan 1208
+  spanning-tree port type edge
+  vpc 1136
+
+interface port-channel1137
+  description SYNERGY_PROD
+  switchport mode trunk
+  no lacp graceful-convergence
+  switchport trunk allowed vlan 722,775,778,1403,1406
+  spanning-tree port type edge trunk
+  spanning-tree bpduguard enable
+  speed 10000
+  vpc 1137
+
+interface port-channel1140
+  description MICLUS05ESX01_Erogazione
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1140
+
+interface port-channel1141
+  description MICLUS05ESX02_Erogazione
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1141
+
+interface port-channel1142
+  description MICLUS05ESX03_Erogazione
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1142
+
+interface port-channel1143
+  description MICLUS05ESX04_Erogazione
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1143
+
+interface port-channel1144
+  description MICLUS05ESX05_Erogazione
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1144
+
+interface port-channel1145
+  description MICLUS05ESX06_Erogazione
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1145
+
+interface port-channel1146
+  description MICLUS07ESX04_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 729,826,850,1170-1172,1305,1311,1314,1316,1341,1720,1722-1723,1912,1916,2350
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1146
+
+interface port-channel1147
+  description MICLUS07ESX03_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 729,826,850,1170-1172,1305,1311,1314,1316,1341,1720,1722-1723,1912,1916,2350
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1147
+
+interface port-channel1148
+  description MICLUS07ESX02_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 729,826,850,1170-1172,1305,1311,1314,1316,1341,1720,1722-1723,1912,1916,2350
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1148
+
+interface port-channel1149
+  description MICLUS07ESX01_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 729,826,850,1170-1172,1305,1311,1314,1316,1341,1720,1722-1723,1912,1916,2350
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1149
+
+interface port-channel1150
+  description PRDMINBU523001-EROG
+  switchport access vlan 1316
+  spanning-tree port type edge
+  vpc 1150
+
+interface port-channel1151
+  description prdmilbbspkix01_EROGAZIONE1
+  switchport access vlan 2334
+  spanning-tree port type edge
+  speed 10000
+  vpc 1151
+
+interface port-channel1152
+  description FAS2720 com-mi01
+  switchport access vlan 755
+  spanning-tree port type edge
+  speed 10000
+  vpc 1152
+
+interface port-channel1153
+  description FAS2720 com-mi02
+  switchport access vlan 755
+  spanning-tree port type edge
+  speed 10000
+  vpc 1153
+
+interface port-channel1154
+  description t6320feb5mi-cd_Erogazione
+  switchport mode trunk
+  switchport trunk allowed vlan 1322
+  spanning-tree port type edge trunk
+  vpc 1154
+
+interface port-channel1155
+  description prdmilbbspkix04_EROGAZIONE
+  switchport mode trunk
+  switchport trunk allowed vlan 741
+  spanning-tree port type edge trunk
+  speed 10000
+  vpc 1155
+
+interface port-channel1156
+  description ESEORAGRIDB2_PREPROD
+  switchport access vlan 809
+  spanning-tree port type edge
+  speed 1000
+  vpc 1156
+
+interface port-channel1157
+  description ESEORAGRIDB1_PREPROD
+  switchport access vlan 809
+  spanning-tree port type edge
+  speed 1000
+  vpc 1157
+
+interface port-channel1158
+  description ESEORAGRIDB3_PREPROD
+  switchport access vlan 809
+  speed 1000
+  vpc 1158
+
+interface Ethernet1/1
+  description VPC PEER-LINK
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 2-3011,3013-4094
+  channel-group 56 mode active
+
+interface Ethernet1/2
+  description VPC PEER-LINK
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 2-3011,3013-4094
+  channel-group 56 mode active
+
+interface Ethernet1/3
+  description SYNERGY_EROG1
+  switchport mode trunk
+  switchport trunk allowed vlan 722,775,778,1403,1406
+  channel-group 1137 mode active
+
+interface Ethernet1/4
+
+interface Ethernet1/5
+  description P2P_MSG-N7K-SPA-1-AGGDC
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 2-4094
+  channel-group 31 mode active
+
+interface Ethernet1/6
+  description P2P_MSG-N7K-SPA-2-AGGDC
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 2-4094
+  channel-group 31 mode active
+
+interface Ethernet1/7
+  description P2P_NETWORKCRITICAL_P4
+  shutdown
+  switchport mode trunk
+  switchport monitor
+
+interface Ethernet1/8
+  description P2P_MSG-S2-N93180-3BK9-03_E1/43
+  switchport monitor
+
+interface Ethernet1/9
+  description MSG-SPA-10G-F2R5_01
+  switchport mode fex-fabric
+  fex associate 121
+  channel-group 121
+
+interface Ethernet1/10
+  description MSG-SPA-10G-F2R5_01
+  switchport mode fex-fabric
+  fex associate 121
+  channel-group 121
+
+interface Ethernet1/11
+  description MSG-SPA-10G-F2R5_01
+  switchport mode fex-fabric
+  fex associate 121
+  channel-group 121
+
+interface Ethernet1/12
+  description MSG-SPA-10G-F2R5_01
+  switchport mode fex-fabric
+  fex associate 121
+  channel-group 121
+
+interface Ethernet1/13
+  description MSG-SPA-10G-F5R5_01
+  switchport mode fex-fabric
+  fex associate 151
+  channel-group 151
+
+interface Ethernet1/14
+  description MSG-SPA-10G-F5R5_01
+  switchport mode fex-fabric
+  fex associate 151
+  channel-group 151
+
+interface Ethernet1/15
+  description MSG-SPA-10G-F3R5_01
+  switchport mode fex-fabric
+  fex associate 131
+  channel-group 131
+
+interface Ethernet1/16
+  description MSG-SPA-10G-F3R5_01
+  switchport mode fex-fabric
+  fex associate 131
+  channel-group 131
+
+interface Ethernet1/17
+  description MSG-SPA-1G-F5R5_02
+  switchport mode fex-fabric
+  fex associate 157
+  channel-group 157
+
+interface Ethernet1/18
+  description MSG-SPA-1G-F5R5_02
+  switchport mode fex-fabric
+  fex associate 157
+  channel-group 157
+
+interface Ethernet1/19
+  description MSG-SPA-1G-F3R5_01
+  switchport mode fex-fabric
+  fex associate 133
+  channel-group 133
+
+interface Ethernet1/20
+  description MSG-SPA-1G-F3R5_01
+  switchport mode fex-fabric
+  fex associate 133
+  channel-group 133
+
+interface Ethernet1/21
+  description MSG-SPA-10G-F5R5_01
+  switchport mode fex-fabric
+  fex associate 151
+  channel-group 151
+
+interface Ethernet1/22
+  description MSG-SPA-10G-F5R5_01
+  switchport mode fex-fabric
+  fex associate 151
+  channel-group 151
+
+interface Ethernet1/23
+  description MSG-BRO-MMA-1G-3AW11
+  switchport mode fex-fabric
+  fex associate 199
+  channel-group 199
+
+interface Ethernet1/24
+  description ESEBCKMED-DR
+  switchport mode trunk
+  switchport trunk allowed vlan 1316
+  channel-group 1133 mode active
+
+interface Ethernet1/25
+  description MSG-SPA-1G-F5R5_01
+  switchport mode fex-fabric
+  fex associate 153
+  channel-group 153
+
+interface Ethernet1/26
+  description MSG-SPA-1G-F5R5_01
+  switchport mode fex-fabric
+  fex associate 153
+  channel-group 153
+
+interface Ethernet1/27
+  description P2P_MSG-SPA-DSF-A5-DELLS48-1_G1/47
+  switchport mode trunk
+  switchport trunk allowed vlan 1119-1120,1122
+  channel-group 27 mode active
+
+interface Ethernet1/28
+  description P2P_MSG-SPA-DSF-A5-DELLS48-2_G1/47
+  switchport mode trunk
+  switchport trunk allowed vlan 1119-1120,1122
+  channel-group 28 mode active
+
+interface Ethernet1/29
+  description MSG-SPA-10G-F5R2_01
+  switchport mode fex-fabric
+  fex associate 155
+  channel-group 155
+
+interface Ethernet1/30
+  description MSG-SPA-10G-F5R2_01
+  switchport mode fex-fabric
+  fex associate 155
+  channel-group 155
+
+interface Ethernet1/31
+  description MSG-SPA-10G-F5R2_01
+  switchport mode fex-fabric
+  fex associate 155
+  channel-group 155
+
+interface Ethernet1/32
+  description MSG-SPA-10G-F5R2_01
+  switchport mode fex-fabric
+  fex associate 155
+  channel-group 155
+
+interface Ethernet1/33
+  description nbumedmi-prd3_G1
+  switchport mode trunk
+  switchport trunk allowed vlan 722,756
+  channel-group 33 mode active
+
+interface Ethernet1/34
+  description nbumedmi-prd3_G2
+  switchport mode trunk
+  switchport trunk allowed vlan 823
+  channel-group 34 mode active
+
+interface Ethernet1/35
+  description MICLUS03ESX01_LAN1
+  switchport mode trunk
+  switchport trunk allowed vlan 705,722-723,737,740,744-745,748,757,891,944-945,1310-1311,1315-1316,1321,1338,1340-1341,1346,1406,1409-1411,1708,2327-2330,3100-3102
+  channel-group 35 mode active
+
+interface Ethernet1/36
+  description MICLUS03ESX02_LAN1
+  switchport mode trunk
+  switchport trunk allowed vlan 705,722-723,737,740,744-745,748,757,891,944-945,1310-1311,1315-1316,1321,1338,1340,1346,1406,1409-1411,1708,2327-2330,3100-3102
+  channel-group 36 mode active
+
+interface Ethernet1/37
+  description MICLUS03ESX03_LAN1
+  switchport mode trunk
+  switchport trunk allowed vlan 705,722-723,737,740,744-745,748,757,891,944-945,1310-1311,1315-1316,1321,1338,1340,1346,1406,1409-1411,1708,2327-2330,3100-3102
+  channel-group 37 mode active
+
+interface Ethernet1/38
+  description MICLUS03ESX04_LAN1
+  switchport mode trunk
+  switchport trunk allowed vlan 705,722-723,737,740,744-745,748,757,891,944-945,1310-1311,1315-1316,1321,1338,1340,1346,1406,1409-1411,1708,2327-2330,3100-3102
+  channel-group 38 mode active
+
+interface Ethernet1/39
+  description P2P_ORACLE-ES1-24_E1/22
+  switchport mode trunk
+  switchport trunk allowed vlan 823
+  channel-group 39 mode active
+
+interface Ethernet1/40
+  description MSG-BRO-MCR-1G-4AN6
+  switchport mode fex-fabric
+  fex associate 198
+  channel-group 198
+
+interface Ethernet1/41
+  description ESENAS8040MI1-erogazione1
+  switchport mode trunk
+  switchport trunk allowed vlan 722,756-757,761,1341-1344
+  channel-group 41 mode active
+
+interface Ethernet1/42
+  description ESENAS8040MI2-erogazione1
+  switchport mode trunk
+  switchport trunk allowed vlan 722,756-757,761,1341-1344
+  channel-group 42 mode active
+
+interface Ethernet1/43
+  description P2P_MSG-S2-3BK9-M3A
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 740,763,999,1340,1713
+  speed 1000
+  vpc orphan-port suspend
+
+interface Ethernet1/44
+  description P2P_MSG-TER-DSF-M3a_G1/2
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 740,999,1170,1340,1712-1713
+  speed 1000
+  vpc orphan-port suspend
+
+interface Ethernet1/45
+  description MSG-M5-10G-4CD03-02
+  switchport mode fex-fabric
+  fex associate 197
+  channel-group 197
+
+interface Ethernet1/46
+  description MSG-M5-10G-4CD03-02
+  switchport mode fex-fabric
+  fex associate 197
+  channel-group 197
+
+interface Ethernet1/47
+  description SYNERGY_EROG1
+  switchport mode trunk
+  switchport trunk allowed vlan 722,775,778,1403,1406
+  channel-group 1137 mode active
+
+interface Ethernet1/48
+  description Riverbed_MONITOR_Port
+  switchport monitor
+  spanning-tree port type edge
+  spanning-tree bpduguard enable
+  vpc orphan-port suspend
+
+interface Ethernet1/49
+
+interface Ethernet1/50
+
+interface Ethernet1/51
+
+interface Ethernet1/52
+
+interface Ethernet2/1
+  description MSG-SPA-10G-F6R3-01
+  switchport mode fex-fabric
+  fex associate 161
+  channel-group 161
+
+interface Ethernet2/2
+  description MSG-SPA-10G-F6R3-01
+  switchport mode fex-fabric
+  fex associate 161
+  channel-group 161
+
+interface Ethernet2/3
+  description MSG-SPA-10G-F6R3-02
+  switchport mode fex-fabric
+  fex associate 163
+  channel-group 163
+
+interface Ethernet2/4
+  description MSG-SPA-10G-F6R3-02
+  switchport mode fex-fabric
+  fex associate 163
+  channel-group 163
+
+interface Ethernet2/5
+  description MSG-SPA-10G-F6R2-01
+  switchport mode fex-fabric
+  fex associate 165
+  channel-group 165
+
+interface Ethernet2/6
+  description MSG-SPA-10G-F6R2-01
+  switchport mode fex-fabric
+  fex associate 165
+  channel-group 165
+
+interface Ethernet2/7
+  description MSG-SPA-10G-F6R9-01
+  switchport mode fex-fabric
+  fex associate 167
+  channel-group 167
+
+interface Ethernet2/8
+  description MSG-SPA-10G-F6R9-01
+  switchport mode fex-fabric
+  fex associate 167
+  channel-group 167
+
+interface Ethernet2/9
+  description P2P_MSG-1.3.40-3BH6-M3A
+  switchport mode trunk
+  switchport trunk native vlan 999
+  switchport trunk allowed vlan 721,740,763,999,1170,1340,1713
+  speed 1000
+  vpc orphan-port suspend
+
+interface Ethernet2/10
+  description P2P_MSG-1.3.40-BG08-M1_GE1/1/1
+  switchport mode trunk
+  switchport trunk native vlan 999
+  speed 1000
+  channel-group 169 mode active
+
+interface Ethernet2/11
+  description ITA-ICE-MSG-3-68-N06-OOB-01
+  switchport mode trunk
+  switchport trunk allowed vlan 1712,1715-1716
+  channel-group 211 mode active
+
+interface Ethernet2/12
+  description ITA-ICE-MSG-3-68-N11-OOB-02
+  switchport mode trunk
+  switchport trunk allowed vlan 1712-1713,1715-1716
+  channel-group 212 mode active
+
+interface Ethernet2/13
+  description ITA-ICE-MSG-4-58-R10-OOB-03
+  switchport mode trunk
+  switchport trunk allowed vlan 1712,1715-1716
+  channel-group 213 mode active
+
+interface Ethernet2/14
+  description ITA-ICE-MSG-3-68-BL10-OOB-04
+  switchport mode trunk
+  switchport trunk allowed vlan 1712,1715-1716
+  channel-group 214 mode active
+
+interface Ethernet2/15
+  description MSG-1.4.65-OOB-MGMT-01
+  switchport mode trunk
+  switchport trunk allowed vlan 1712,1719
+  channel-group 215 mode active
+
+interface Ethernet2/16
+  description MSG-1.3.13-OOB-MGMT-01
+  switchport mode trunk
+  switchport trunk allowed vlan 1712,1719
+  channel-group 216 mode active
+
+interface Ethernet2/17
+
+interface Ethernet2/18
+
+interface Ethernet2/19
+
+interface Ethernet2/20
+
+interface Ethernet2/21
+
+interface Ethernet2/22
+
+interface Ethernet2/23
+  description SDX14K-01 eth10/9
+  switchport mode trunk
+  switchport trunk allowed vlan 1322-1323,1352,1725,2334
+  vpc orphan-port suspend
+
+interface Ethernet2/24
+  description SDX14K-01 eth10/10
+  switchport mode trunk
+  switchport trunk allowed vlan 722,1315,1322,1325,1353,1362-1363
+  vpc orphan-port suspend
+
+interface Ethernet2/25
+
+interface Ethernet2/26
+
+interface mgmt0
+  description P2P_MSG-SPA-DSF-A6-C2K-1
+  vrf member management
+  ip address 10.73.159.28/26
+
+interface Ethernet121/1/1
+  description esenas3220mi1
+  switchport mode trunk
+  switchport trunk allowed vlan 756
+  flowcontrol send off
+  channel-group 1029 mode active
+
+interface Ethernet121/1/2
+  description esenas3220mi2
+  switchport mode trunk
+  switchport trunk allowed vlan 756
+  flowcontrol send off
+  channel-group 1030 mode active
+
+interface Ethernet121/1/3
+  description esenas3220mi1-CIFS
+  switchport mode trunk
+  switchport trunk allowed vlan 761,1208,1343
+  flowcontrol send off
+  channel-group 1031 mode active
+
+interface Ethernet121/1/4
+  description esenas3220mi2-CIFS
+  switchport mode trunk
+  switchport trunk allowed vlan 761,1208,1343
+  flowcontrol send off
+  channel-group 1032 mode active
+
+interface Ethernet121/1/5
+  description NAS1_NetApp_3220
+  switchport mode trunk
+  switchport trunk allowed vlan 756,761
+  spanning-tree port type edge trunk
+  flowcontrol send off
+  vpc orphan-port suspend
+
+interface Ethernet121/1/6
+  description FAS2240BMSMI01
+  switchport mode trunk
+  switchport trunk allowed vlan 759
+  channel-group 1134 mode active
+
+interface Ethernet121/1/7
+  description FAS2240BMSMI02
+  switchport mode trunk
+  switchport trunk allowed vlan 759
+  channel-group 1135 mode active
+
+interface Ethernet121/1/8
+  description ESEAUDVLTMI01_Erogazione
+  switchport access vlan 1316
+  spanning-tree port type edge
+
+interface Ethernet121/1/9
+  description ESEAUDVLTMI01_Resilient
+  switchport access vlan 1347
+  spanning-tree port type edge
+
+interface Ethernet121/1/10
+  description ESEAUDVLTMI01_NFS
+  switchport access vlan 1341
+  spanning-tree port type edge
+
+interface Ethernet121/1/11
+  description ESEAUDVLTMI01_FW
+  switchport access vlan 1316
+  spanning-tree port type edge
+
+interface Ethernet121/1/12
+  description ESEAUDFWLMI01_FW
+  switchport access vlan 1316
+  spanning-tree port type edge
+
+interface Ethernet121/1/13
+  description ESEAUDFWLMI01_SPAN
+  shutdown
+
+interface Ethernet121/1/14
+  description COLAUDVLTMI01_Erogazione
+  switchport access vlan 1305
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet121/1/15
+  description COLAUDVLTMI01_NFS
+  switchport access vlan 1342
+  spanning-tree port type edge
+
+interface Ethernet121/1/16
+
+interface Ethernet121/1/17
+
+interface Ethernet121/1/18
+
+interface Ethernet121/1/19
+
+interface Ethernet121/1/20
+
+interface Ethernet121/1/21
+
+interface Ethernet121/1/22
+
+interface Ethernet121/1/23
+  description ESEORAGRIDB3_PREPROD
+  switchport access vlan 809
+  speed 1000
+  channel-group 1158 mode active
+
+interface Ethernet121/1/24
+  description ESEORAGRIDB2_PREPROD_ETH3
+  switchport access vlan 809
+  speed 1000
+  channel-group 1156 mode active
+
+interface Ethernet121/1/25
+  description ESEORAGRIDB1_PREPROD
+  switchport access vlan 809
+  speed 1000
+  channel-group 1157 mode active
+
+interface Ethernet121/1/26
+  description GUASTA
+
+interface Ethernet121/1/27
+
+interface Ethernet121/1/28
+  speed 1000
+
+interface Ethernet121/1/29
+
+interface Ethernet121/1/30
+
+interface Ethernet121/1/31
+
+interface Ethernet121/1/32
+
+interface Ethernet131/1/1
+  description FAS2720 com-mi01
+  switchport access vlan 755
+  channel-group 1152 mode active
+
+interface Ethernet131/1/2
+  description FAS2720 com-mi02
+  switchport access vlan 755
+  channel-group 1153 mode active
+
+interface Ethernet131/1/3
+  description C7K02MIVC01_BAY1_X5
+  switchport mode trunk
+  switchport trunk allowed vlan 544,551,594,745,756,821-822,1101,1107,1341,1346,1409,1921-1924,1926-1930,1932-1935
+  flowcontrol send off
+  load-interval counter 2 30
+  channel-group 1122 mode active
+
+interface Ethernet131/1/4
+  description C7K02MIVC04_BAY6_X5
+  switchport mode trunk
+  switchport trunk allowed vlan 544,551,594,745,756,821-822,1101,1107,1341,1346,1401,1409,1921-1924,1926-1930,1932-1935
+  flowcontrol send off
+  load-interval counter 2 30
+  channel-group 1123 mode active
+
+interface Ethernet131/1/5
+
+interface Ethernet131/1/6
+  description MTXMIC7K01VC03_BAY5_X5
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,543-544,551,821-822,1341,1926-1928,1934-1935
+  flowcontrol send off
+  load-interval counter 2 30
+  channel-group 1124 mode active
+
+interface Ethernet131/1/7
+  description SERVICE_CONSOLE_MTXMIC7K01VC02_BAY2_X5
+  switchport mode trunk
+  switchport trunk allowed vlan 745,990-991
+  spanning-tree port type edge trunk
+  vpc orphan-port suspend
+
+interface Ethernet131/1/8
+  description MTXMIC7K01VC04_BAY6_X5
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,543-544,551,821-822,1341,1926-1928,1934-1935
+  flowcontrol send off
+  load-interval counter 2 30
+  channel-group 1125 mode active
+
+interface Ethernet131/1/9
+
+interface Ethernet131/1/10
+  shutdown
+
+interface Ethernet131/1/11
+  shutdown
+
+interface Ethernet131/1/12
+
+interface Ethernet131/1/13
+  switchport access vlan 756
+
+interface Ethernet131/1/14
+
+interface Ethernet131/1/15
+
+interface Ethernet131/1/16
+
+interface Ethernet131/1/17
+
+interface Ethernet131/1/18
+
+interface Ethernet131/1/19
+
+interface Ethernet131/1/20
+
+interface Ethernet131/1/21
+
+interface Ethernet131/1/22
+
+interface Ethernet131/1/23
+
+interface Ethernet131/1/24
+
+interface Ethernet131/1/25
+
+interface Ethernet131/1/26
+
+interface Ethernet131/1/27
+
+interface Ethernet131/1/28
+
+interface Ethernet131/1/29
+
+interface Ethernet131/1/30
+
+interface Ethernet131/1/31
+
+interface Ethernet131/1/32
+
+interface Ethernet133/1/1
+  description F5 LTM-Intranet1_mgmt
+  switchport access vlan 1713
+  spanning-tree port type edge
+
+interface Ethernet133/1/2
+
+interface Ethernet133/1/3
+  description t6320feb5mi-cd_Erogazione
+  switchport mode trunk
+  switchport trunk allowed vlan 1322
+  channel-group 1154 mode active
+
+interface Ethernet133/1/4
+
+interface Ethernet133/1/5
+
+interface Ethernet133/1/6
+
+interface Ethernet133/1/7
+
+interface Ethernet133/1/8
+
+interface Ethernet133/1/9
+  description F5 LTM-Intranet2_eth1.1
+  switchport mode trunk
+  switchport trunk allowed vlan 1725-1726
+  channel-group 1131 mode active
+
+interface Ethernet133/1/10
+  description F5 LTM-Intranet1_eth1.1
+  switchport mode trunk
+  switchport trunk allowed vlan 1725-1726
+  channel-group 1132 mode active
+
+interface Ethernet133/1/11
+
+interface Ethernet133/1/12
+
+interface Ethernet133/1/13
+
+interface Ethernet133/1/14
+
+interface Ethernet133/1/15
+
+interface Ethernet133/1/16
+  description DHCP servizio RDP Matrix
+  switchport access vlan 990
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet133/1/17
+
+interface Ethernet133/1/18
+
+interface Ethernet133/1/19
+
+interface Ethernet133/1/20
+
+interface Ethernet133/1/21
+
+interface Ethernet133/1/22
+
+interface Ethernet133/1/23
+
+interface Ethernet133/1/24
+
+interface Ethernet133/1/25
+
+interface Ethernet133/1/26
+
+interface Ethernet133/1/27
+
+interface Ethernet133/1/28
+
+interface Ethernet133/1/29
+
+interface Ethernet133/1/30
+
+interface Ethernet133/1/31
+
+interface Ethernet133/1/32
+
+interface Ethernet133/1/33
+
+interface Ethernet133/1/34
+
+interface Ethernet133/1/35
+
+interface Ethernet133/1/36
+
+interface Ethernet133/1/37
+
+interface Ethernet133/1/38
+
+interface Ethernet133/1/39
+
+interface Ethernet133/1/40
+
+interface Ethernet133/1/41
+
+interface Ethernet133/1/42
+
+interface Ethernet133/1/43
+
+interface Ethernet133/1/44
+
+interface Ethernet133/1/45
+
+interface Ethernet133/1/46
+
+interface Ethernet133/1/47
+
+interface Ethernet133/1/48
+
+interface Ethernet151/1/1
+  description MICLUS01ESX01_erog1
+  no lldp transmit
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  spanning-tree port type edge trunk
+  channel-group 1015 mode active
+
+interface Ethernet151/1/2
+  description MICLUS01ESX02_erog1
+  no lldp transmit
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  spanning-tree port type edge trunk
+  channel-group 1016 mode active
+
+interface Ethernet151/1/3
+  description MICLUS01ESX03_erog1
+  no lldp transmit
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  spanning-tree port type edge trunk
+  channel-group 1017 mode active
+
+interface Ethernet151/1/4
+  description EXADATA
+  switchport mode trunk
+  switchport trunk allowed vlan 1208
+  spanning-tree port type edge trunk
+  channel-group 1018 mode active
+
+interface Ethernet151/1/5
+  description EXADATA
+  switchport mode trunk
+  switchport trunk allowed vlan 1208
+  spanning-tree port type edge trunk
+  channel-group 1019 mode active
+
+interface Ethernet151/1/6
+  description 3PAR_NFS
+  switchport access vlan 756
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet151/1/7
+  description 3PAR_NFS
+  switchport access vlan 756
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet151/1/8
+  description MICLUS03ESX05_erog1
+  switchport mode trunk
+  channel-group 1127 mode active
+
+interface Ethernet151/1/9
+  description MICLUS01ESX06_erog1
+  no lldp transmit
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  channel-group 1126 mode active
+
+interface Ethernet151/1/10
+  description COLAUDFWLMI01_Erogazione
+  switchport access vlan 1305
+  vpc orphan-port suspend
+
+interface Ethernet151/1/11
+  description COLAUDFWLMI01_SPAN
+  shutdown
+
+interface Ethernet151/1/12
+  description MICLUS05ESX04_Erogazione1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  channel-group 1143 mode active
+
+interface Ethernet151/1/13
+  description MICLUS05ESX05_Erogazione1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  channel-group 1144 mode active
+
+interface Ethernet151/1/14
+
+interface Ethernet151/1/15
+
+interface Ethernet151/1/16
+
+interface Ethernet151/1/17
+
+interface Ethernet151/1/18
+
+interface Ethernet151/1/19
+
+interface Ethernet151/1/20
+
+interface Ethernet151/1/21
+
+interface Ethernet151/1/22
+
+interface Ethernet151/1/23
+
+interface Ethernet151/1/24
+
+interface Ethernet151/1/25
+
+interface Ethernet151/1/26
+
+interface Ethernet151/1/27
+
+interface Ethernet151/1/28
+
+interface Ethernet151/1/29
+
+interface Ethernet151/1/30
+
+interface Ethernet151/1/31
+
+interface Ethernet151/1/32
+
+interface Ethernet153/1/1
+  description ESEMIMTFSAPP1_eth1
+  switchport access vlan 1112
+  channel-group 1000 mode active
+
+interface Ethernet153/1/2
+  description ESEMIPCIDB1_eth1
+  switchport access vlan 1116
+  channel-group 1001 mode active
+
+interface Ethernet153/1/3
+  shutdown
+
+interface Ethernet153/1/4
+  description ESEMIIGFSAPP1_eth1
+  switchport access vlan 1113
+  channel-group 1002 mode active
+
+interface Ethernet153/1/5
+  description ESEMIMAGAPP02_LAN1
+  switchport access vlan 1928
+  channel-group 1004 mode active
+
+interface Ethernet153/1/6
+  description ESEMIMAGAPP03_LAN1
+  switchport access vlan 1928
+  channel-group 1005 mode active
+
+interface Ethernet153/1/7
+  description ESEMIMAGAPP01_LAN1
+  switchport access vlan 1928
+  channel-group 1003 mode active
+
+interface Ethernet153/1/8
+  description MICLUS01ESX03_LAN1
+  switchport access vlan 745
+  channel-group 1010 mode active
+
+interface Ethernet153/1/9
+  description MICLUS01ESX03_LAN3
+  switchport access vlan 744
+  channel-group 1011 mode active
+
+interface Ethernet153/1/10
+  description MICLUS01ESX01_LAN1
+  switchport access vlan 745
+  channel-group 1006 mode active
+
+interface Ethernet153/1/11
+  description MICLUS01ESX01_LAN3
+  switchport access vlan 744
+  channel-group 1007 mode active
+
+interface Ethernet153/1/12
+  description MICLUS01ESX02_LAN1
+  switchport access vlan 745
+  channel-group 1008 mode active
+
+interface Ethernet153/1/13
+  description MICLUS01ESX02_LAN3
+  switchport access vlan 744
+  channel-group 1009 mode active
+
+interface Ethernet153/1/14
+  description ESEMIMAGAPP01_LAN3
+  switchport access vlan 756
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet153/1/15
+  description ESEMIMAGAPP02_LAN3
+  switchport access vlan 756
+  channel-group 1013 mode active
+
+interface Ethernet153/1/16
+  description ESEMIMAGAPP03_LAN3
+  switchport access vlan 756
+  channel-group 1014 mode active
+
+interface Ethernet153/1/17
+  description esemiesxi04_lan1
+  switchport access vlan 745
+  channel-group 1021 mode active
+
+interface Ethernet153/1/18
+  description esemiesxi04_lan3
+  switchport access vlan 744
+  channel-group 1022 mode active
+
+interface Ethernet153/1/19
+  description esemiwcmsdb02_LAN2
+  switchport access vlan 1208
+  spanning-tree port type edge
+  channel-group 1023 mode active
+
+interface Ethernet153/1/20
+  description ESEMIWCMSDB01_LAN2
+  switchport access vlan 1208
+  spanning-tree port type edge
+  channel-group 1027 mode active
+
+interface Ethernet153/1/21
+  description ESEMIWCMSDB01_Lan4
+  switchport access vlan 756
+  load-interval counter 2 30
+  channel-group 1025 mode active
+
+interface Ethernet153/1/22
+  description ESEMIWCMSMMS01_lan1
+  switchport mode trunk
+  switchport trunk native vlan 1208
+  switchport trunk allowed vlan 756,1208
+  spanning-tree port type edge trunk
+  vpc orphan-port suspend
+
+interface Ethernet153/1/23
+  description MICLUS01ESX05_LAN2
+  switchport access vlan 745
+  channel-group 1033 mode active
+
+interface Ethernet153/1/24
+  description MICLUS01ESX05_LAN4
+  switchport access vlan 744
+  channel-group 1034 mode active
+
+interface Ethernet153/1/25
+  description ESEMIWCMSPUB01_Lan3
+  switchport access vlan 756
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet153/1/26
+  description ESEMIWCMSPUB01_LAN1
+  switchport access vlan 1107
+  channel-group 1036 mode active
+
+interface Ethernet153/1/27
+  description ESEMIWCMSPUB02_LAN2
+  switchport access vlan 1107
+  channel-group 1037 mode active
+
+interface Ethernet153/1/28
+  description ESEMIWCMSPUB03_LAN1
+  switchport access vlan 1107
+  channel-group 1038 mode active
+
+interface Ethernet153/1/29
+  description MICLUS01ESX06_LOM3
+  switchport access vlan 745
+  spanning-tree port type edge
+  channel-group 1128 mode active
+
+interface Ethernet153/1/30
+  description MICLUS01ESX06_LOM1
+  switchport access vlan 744
+  spanning-tree port type edge
+  channel-group 1129 mode active
+
+interface Ethernet153/1/31
+  description PREMIWCMSAUT01_LAN1
+  switchport access vlan 1310
+  channel-group 1040 mode active
+
+interface Ethernet153/1/32
+  description PREMIWCMSPUB01_LAN1
+  switchport access vlan 1410
+  spanning-tree port type edge
+  channel-group 1039 mode active
+
+interface Ethernet153/1/33
+  description PREMIWCMSAUT01_LAN3
+  switchport access vlan 756
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet153/1/34
+  description 3PAR_CONTROLLER
+  switchport access vlan 761
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet153/1/35
+  description 3PAR_CONTROLLER
+  switchport access vlan 761
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet153/1/36
+
+interface Ethernet153/1/37
+  description miclus03esx01_lan1G_nic1
+  shutdown
+  switchport access vlan 745
+  spanning-tree port type edge
+
+interface Ethernet153/1/38
+  description miclus03esx01_lan1G_nic2
+  shutdown
+  switchport access vlan 3012
+  spanning-tree port type edge
+
+interface Ethernet153/1/39
+  description miclus03esx03_lan1G_nic2
+  shutdown
+  switchport access vlan 3012
+  spanning-tree port type edge
+
+interface Ethernet153/1/40
+  description miclus03esx01_lan1G_nic4
+  shutdown
+
+interface Ethernet153/1/41
+  description miclus03esx02_lan1G_nic1
+  shutdown
+  switchport access vlan 745
+  spanning-tree port type edge
+
+interface Ethernet153/1/42
+  description miclus03esx02_lan1G_nic2
+  shutdown
+  switchport access vlan 3012
+  spanning-tree port type edge
+
+interface Ethernet153/1/43
+  description miclus03esx04_lan1G_nic2
+  shutdown
+  switchport access vlan 3012
+  spanning-tree port type edge
+
+interface Ethernet153/1/44
+  description miclus03esx02_lan1G_nic4
+  shutdown
+
+interface Ethernet153/1/45
+  description 3PAR_REPLICA
+  switchport access vlan 762
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet153/1/46
+  description 3PAR_REPLICA
+  switchport access vlan 762
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet153/1/47
+  description esemipveitnet02 LAN5
+  switchport access vlan 1714
+  spanning-tree port type edge
+  channel-group 1044 mode active
+
+interface Ethernet153/1/48
+  description esemipveitnet01 LAN5
+  switchport access vlan 1714
+  spanning-tree port type edge
+  channel-group 1043 mode active
+
+interface Ethernet155/1/1
+  description MICLUS02ESX01_erog1
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1171-1172,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  channel-group 1112 mode active
+
+interface Ethernet155/1/2
+  description MICLUS02ESX02_erog1
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  channel-group 1113 mode active
+
+interface Ethernet155/1/3
+  description MICLUS02ESX03_erog1
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  channel-group 1114 mode active
+
+interface Ethernet155/1/4
+  description MICLUS02ESX04_erog1
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  channel-group 1115 mode active
+
+interface Ethernet155/1/5
+  description MICLUS02ESX05_erog1
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  channel-group 1116 mode active
+
+interface Ethernet155/1/6
+  description MICLUS02ESX06_erog1
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  channel-group 1117 mode active
+
+interface Ethernet155/1/7
+  description MICLUS02ESX07_erog1
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  channel-group 1118 mode active
+
+interface Ethernet155/1/8
+  description MICLUS02ESX08_erog1
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  channel-group 1119 mode active
+
+interface Ethernet155/1/9
+  description MICLUS02ESX09_erog1
+  switchport mode trunk
+  switchport trunk allowed vlan 542,703,706,708,722,744-745,748,756,1107,1117-1123,1204,1207,1301,1309-1311,1314-1316,1341,1346,1350,1406,1707
+  channel-group 1120 mode active
+
+interface Ethernet155/1/10
+  description MICLUS01ESX04_erog1
+  no lldp transmit
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  channel-group 1121 mode active
+
+interface Ethernet155/1/11
+  description MICLUS01ESX05_erog2
+  no lldp transmit
+  switchport mode trunk
+  switchport trunk allowed vlan 506,508,542-543,550,722,731,737,741-742,745-746,756,763,805,917,1106-1107,1117-1123,1305,1312-1316,1321,1341,1343,1346,1363,1406-1411,1725
+  channel-group 1035 mode active
+
+interface Ethernet155/1/12
+  description miclus03esx01_lan10G_1
+  switchport mode trunk
+  switchport trunk allowed vlan 744-745,748,891
+  flowcontrol send off
+
+interface Ethernet155/1/13
+  description miclus03esx02_lan10G_1
+  switchport mode trunk
+  switchport trunk allowed vlan 744-745,748,891
+  flowcontrol send off
+
+interface Ethernet155/1/14
+  description miclus03esx03_lan10G_1
+  switchport mode trunk
+  switchport trunk allowed vlan 744-745,748,891
+  flowcontrol send off
+
+interface Ethernet155/1/15
+  description miclus03esx04_lan10G_1
+  switchport mode trunk
+  switchport trunk allowed vlan 744-745,748,891
+  flowcontrol send off
+
+interface Ethernet155/1/16
+
+interface Ethernet155/1/17
+
+interface Ethernet155/1/18
+
+interface Ethernet155/1/19
+
+interface Ethernet155/1/20
+
+interface Ethernet155/1/21
+
+interface Ethernet155/1/22
+
+interface Ethernet155/1/23
+
+interface Ethernet155/1/24
+
+interface Ethernet155/1/25
+
+interface Ethernet155/1/26
+
+interface Ethernet155/1/27
+
+interface Ethernet155/1/28
+
+interface Ethernet155/1/29
+
+interface Ethernet155/1/30
+
+interface Ethernet155/1/31
+
+interface Ethernet155/1/32
+
+interface Ethernet157/1/1
+  description COLLMIWCMSPUB01_LAN1
+  switchport access vlan 1104
+  channel-group 1041 mode active
+
+interface Ethernet157/1/2
+  description COLLMIWCMSAUT01_LAN1
+  switchport access vlan 1204
+  channel-group 1042 mode active
+
+interface Ethernet157/1/3
+  description ESENAS8040MI1- repl1
+  switchport access vlan 2029
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet157/1/4
+  description esemiw3pub01_LAN1
+  switchport access vlan 1107
+  channel-group 1045 mode active
+
+interface Ethernet157/1/5
+  description esemiw3aut01_LAN1
+  switchport access vlan 1207
+  channel-group 1046 mode active
+
+interface Ethernet157/1/6
+  description esemiw3mongo01_LAN1
+  switchport access vlan 1208
+  channel-group 1047 mode active
+
+interface Ethernet157/1/7
+  description esemiw3web01_LAN1
+  switchport access vlan 542
+  channel-group 1048 mode active
+
+interface Ethernet157/1/8
+  description esemiw3aut02_LAN1
+  switchport access vlan 1207
+  channel-group 1049 mode active
+
+interface Ethernet157/1/9
+  description esemiw3mongo02_LAN1
+  switchport access vlan 1208
+  channel-group 1050 mode active
+
+interface Ethernet157/1/10
+  description ESEMIW3OPSMAN01_EROG1
+  switchport access vlan 1208
+  channel-group 1136 mode active
+
+interface Ethernet157/1/11
+  description NAS_NetApp01
+  switchport access vlan 756
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet157/1/12
+  shutdown
+
+interface Ethernet157/1/13
+  shutdown
+
+interface Ethernet157/1/14
+  shutdown
+
+interface Ethernet157/1/15
+  description miclus05esx04_ILO
+  switchport access vlan 740
+  spanning-tree port type edge
+
+interface Ethernet157/1/16
+  description MICLUS01ESX01_NFS
+  switchport mode trunk
+  switchport trunk allowed vlan 1341
+
+interface Ethernet157/1/17
+  description ESEMIW3AUT01_LAN1
+  switchport access vlan 1341
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet157/1/18
+  description ESEMIW3AUT02_LAN1
+  switchport access vlan 1341
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet157/1/19
+  description PRDMINBU523001-ILO
+  switchport access vlan 740
+  spanning-tree port type edge
+
+interface Ethernet157/1/20
+  description PRDMINBU523001-EROG
+  switchport access vlan 1316
+  channel-group 1150 mode active
+
+interface Ethernet157/1/21
+  description miclus08esx01_ILO
+  switchport access vlan 1170
+  spanning-tree port type edge
+
+interface Ethernet157/1/22
+  description miclus08esx03_ILO
+  switchport access vlan 1170
+  spanning-tree port type edge
+
+interface Ethernet157/1/23
+  description miclus08esx05_ILO
+  switchport access vlan 1170
+  spanning-tree port type edge
+
+interface Ethernet157/1/24
+  description prdmiw3mongo1_ILO
+  switchport access vlan 1340
+  spanning-tree port type edge
+
+interface Ethernet157/1/25
+  description esekfxapp2_ILO
+  switchport access vlan 1340
+  spanning-tree port type edge
+
+interface Ethernet157/1/26
+  description prdmiw3mongo2_ILO
+  switchport access vlan 1340
+  spanning-tree port type edge
+
+interface Ethernet157/1/27
+  description prdmiw3mongo1_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk native vlan 1208
+  switchport trunk allowed vlan 1208
+  spanning-tree port type edge trunk
+  vpc orphan-port suspend
+
+interface Ethernet157/1/28
+  description prdmiw3mongo2_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk native vlan 1208
+  switchport trunk allowed vlan 1208
+  spanning-tree port type edge trunk
+  vpc orphan-port suspend
+
+interface Ethernet157/1/29
+  description esesbe4bi1_ILO
+  switchport access vlan 1170
+  spanning-tree port type edge
+
+interface Ethernet157/1/30
+  description nbumedmi-prod01-1
+  switchport access vlan 1316
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet157/1/31
+  description esemiovmmdw03_ILO
+  switchport access vlan 740
+  spanning-tree port type edge
+
+interface Ethernet157/1/32
+  description esemiovmmdw03_EROG1
+  switchport access vlan 705
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet157/1/33
+  description esemiovmmdw04_EROG1
+  switchport access vlan 705
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet157/1/34
+  shutdown
+
+interface Ethernet157/1/35
+  shutdown
+
+interface Ethernet157/1/36
+  shutdown
+
+interface Ethernet157/1/37
+  shutdown
+
+interface Ethernet157/1/38
+  shutdown
+
+interface Ethernet157/1/39
+  shutdown
+
+interface Ethernet157/1/40
+  shutdown
+
+interface Ethernet157/1/41
+  shutdown
+
+interface Ethernet157/1/42
+  shutdown
+
+interface Ethernet157/1/43
+  shutdown
+
+interface Ethernet157/1/44
+  shutdown
+
+interface Ethernet157/1/45
+  shutdown
+
+interface Ethernet157/1/46
+  shutdown
+
+interface Ethernet157/1/47
+  shutdown
+
+interface Ethernet157/1/48
+  shutdown
+
+interface Ethernet161/1/1
+  description miclus08esx07_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  channel-group 1057 mode active
+
+interface Ethernet161/1/2
+
+interface Ethernet161/1/3
+  description MICLUS05ESX01_Erogazione1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  channel-group 1140 mode active
+
+interface Ethernet161/1/4
+  description MICLUS05ESX02_Erogazione1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  channel-group 1141 mode active
+
+interface Ethernet161/1/5
+  description MICLUS07ESX04_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 729,826,850,1170-1172,1305,1311,1314,1316,1341,1720,1722-1723,1912,1916,2350
+  channel-group 1146 mode active
+
+interface Ethernet161/1/6
+  description MICLUS07ESX02_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 729,826,850,1170-1172,1305,1311,1314,1316,1341,1720,1722-1723,1912,1916,2350
+  channel-group 1148 mode active
+
+interface Ethernet161/1/7
+
+interface Ethernet161/1/8
+
+interface Ethernet161/1/9
+
+interface Ethernet161/1/10
+
+interface Ethernet161/1/11
+
+interface Ethernet161/1/12
+
+interface Ethernet161/1/13
+
+interface Ethernet161/1/14
+
+interface Ethernet161/1/15
+
+interface Ethernet161/1/16
+
+interface Ethernet161/1/17
+
+interface Ethernet161/1/18
+
+interface Ethernet161/1/19
+
+interface Ethernet161/1/20
+
+interface Ethernet161/1/21
+
+interface Ethernet161/1/22
+
+interface Ethernet161/1/23
+
+interface Ethernet161/1/24
+
+interface Ethernet161/1/25
+
+interface Ethernet161/1/26
+
+interface Ethernet161/1/27
+
+interface Ethernet161/1/28
+
+interface Ethernet161/1/29
+
+interface Ethernet161/1/30
+
+interface Ethernet161/1/31
+
+interface Ethernet161/1/32
+
+interface Ethernet163/1/1
+  description miclus08esx08_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  channel-group 1058 mode active
+
+interface Ethernet163/1/2
+
+interface Ethernet163/1/3
+  description MICLUS05ESX03_Erogazione1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  channel-group 1142 mode active
+
+interface Ethernet163/1/4
+  description MICLUS05ESX06_Erogazione1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,551,722,725,741,744-745,756,763,1101,1300-1302,1305,1309-1316,1321,1341,1343,1346,1400-1411,1418,1708,1714,1720,1921-1923,1927-1928,2333-2334
+  channel-group 1145 mode active
+
+interface Ethernet163/1/5
+  description MICLUS07ESX03_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 729,826,850,1170-1172,1305,1311,1314,1316,1341,1720,1722-1723,1912,1916,2350
+  channel-group 1147 mode active
+
+interface Ethernet163/1/6
+  description MICLUS07ESX01_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 729,826,850,1170-1172,1305,1311,1314,1316,1341,1720,1722-1723,1912,1916,2350
+  channel-group 1149 mode active
+
+interface Ethernet163/1/7
+
+interface Ethernet163/1/8
+
+interface Ethernet163/1/9
+
+interface Ethernet163/1/10
+
+interface Ethernet163/1/11
+
+interface Ethernet163/1/12
+
+interface Ethernet163/1/13
+
+interface Ethernet163/1/14
+
+interface Ethernet163/1/15
+
+interface Ethernet163/1/16
+
+interface Ethernet163/1/17
+
+interface Ethernet163/1/18
+
+interface Ethernet163/1/19
+
+interface Ethernet163/1/20
+
+interface Ethernet163/1/21
+
+interface Ethernet163/1/22
+
+interface Ethernet163/1/23
+
+interface Ethernet163/1/24
+
+interface Ethernet163/1/25
+
+interface Ethernet163/1/26
+
+interface Ethernet163/1/27
+
+interface Ethernet163/1/28
+
+interface Ethernet163/1/29
+
+interface Ethernet163/1/30
+
+interface Ethernet163/1/31
+
+interface Ethernet163/1/32
+
+interface Ethernet165/1/1
+  description miclus08esx05_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  channel-group 1055 mode active
+
+interface Ethernet165/1/2
+  description miclus08esx06_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  channel-group 1056 mode active
+
+interface Ethernet165/1/3
+  description prdmilbbspkix01_EROGAZIONE1
+  switchport access vlan 2334
+  channel-group 1151 mode active
+
+interface Ethernet165/1/4
+  description prdmilbbspkix04_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 741
+  channel-group 1155 mode active
+
+interface Ethernet165/1/5
+
+interface Ethernet165/1/6
+
+interface Ethernet165/1/7
+
+interface Ethernet165/1/8
+
+interface Ethernet165/1/9
+
+interface Ethernet165/1/10
+
+interface Ethernet165/1/11
+
+interface Ethernet165/1/12
+
+interface Ethernet165/1/13
+
+interface Ethernet165/1/14
+
+interface Ethernet165/1/15
+
+interface Ethernet165/1/16
+
+interface Ethernet165/1/17
+
+interface Ethernet165/1/18
+
+interface Ethernet165/1/19
+
+interface Ethernet165/1/20
+
+interface Ethernet165/1/21
+
+interface Ethernet165/1/22
+
+interface Ethernet165/1/23
+
+interface Ethernet165/1/24
+
+interface Ethernet165/1/25
+
+interface Ethernet165/1/26
+
+interface Ethernet165/1/27
+
+interface Ethernet165/1/28
+
+interface Ethernet165/1/29
+
+interface Ethernet165/1/30
+
+interface Ethernet165/1/31
+
+interface Ethernet165/1/32
+
+interface Ethernet167/1/1
+  description miclus08esx01_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  channel-group 1051 mode active
+
+interface Ethernet167/1/2
+  description miclus08esx02_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  channel-group 1052 mode active
+
+interface Ethernet167/1/3
+  description miclus08esx03_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  channel-group 1053 mode active
+
+interface Ethernet167/1/4
+  description miclus08esx04_EROGAZIONE1
+  switchport mode trunk
+  switchport trunk allowed vlan 503-504,508,542-543,550,722,744-745,750,756,763,825,1107,1171-1172,1300-1302,1305,1309-1316,1341,1346,1400-1411,1418,1708,1713,1720,1722-1723,1729,1839,1922-1923,1927-1928,2333-2334
+  channel-group 1054 mode active
+
+interface Ethernet167/1/5
+
+interface Ethernet167/1/6
+
+interface Ethernet167/1/7
+
+interface Ethernet167/1/8
+
+interface Ethernet167/1/9
+
+interface Ethernet167/1/10
+
+interface Ethernet167/1/11
+
+interface Ethernet167/1/12
+
+interface Ethernet167/1/13
+
+interface Ethernet167/1/14
+
+interface Ethernet167/1/15
+
+interface Ethernet167/1/16
+
+interface Ethernet167/1/17
+
+interface Ethernet167/1/18
+
+interface Ethernet167/1/19
+
+interface Ethernet167/1/20
+
+interface Ethernet167/1/21
+
+interface Ethernet167/1/22
+
+interface Ethernet167/1/23
+
+interface Ethernet167/1/24
+
+interface Ethernet167/1/25
+
+interface Ethernet167/1/26
+
+interface Ethernet167/1/27
+
+interface Ethernet167/1/28
+
+interface Ethernet167/1/29
+
+interface Ethernet167/1/30
+
+interface Ethernet167/1/31
+
+interface Ethernet167/1/32
+
+interface Ethernet197/1/1
+  description NASTECH_Eth02
+  switchport access vlan 725
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet197/1/2
+  description SIMPLIVITY1_Eth02
+  switchport access vlan 765
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet197/1/3
+  description SIMPLIVITY2_Eth02
+  switchport access vlan 765
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet197/1/4
+  description SIMPLIVITY3_Eth02
+  switchport access vlan 765
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet197/1/5
+  description SIMPLIVITY4_Eth02
+  switchport access vlan 765
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet197/1/6
+  shutdown
+
+interface Ethernet197/1/7
+  shutdown
+
+interface Ethernet197/1/8
+  shutdown
+
+interface Ethernet197/1/9
+  shutdown
+
+interface Ethernet197/1/10
+  shutdown
+
+interface Ethernet197/1/11
+  shutdown
+
+interface Ethernet197/1/12
+  shutdown
+
+interface Ethernet197/1/13
+  shutdown
+
+interface Ethernet197/1/14
+  shutdown
+
+interface Ethernet197/1/15
+  shutdown
+
+interface Ethernet197/1/16
+  shutdown
+
+interface Ethernet197/1/17
+  shutdown
+
+interface Ethernet197/1/18
+  shutdown
+
+interface Ethernet197/1/19
+  shutdown
+
+interface Ethernet197/1/20
+  shutdown
+
+interface Ethernet197/1/21
+  shutdown
+
+interface Ethernet197/1/22
+  shutdown
+
+interface Ethernet197/1/23
+  shutdown
+
+interface Ethernet197/1/24
+  shutdown
+
+interface Ethernet197/1/25
+  shutdown
+
+interface Ethernet197/1/26
+  shutdown
+
+interface Ethernet197/1/27
+  shutdown
+
+interface Ethernet197/1/28
+  shutdown
+
+interface Ethernet197/1/29
+  shutdown
+
+interface Ethernet197/1/30
+  shutdown
+
+interface Ethernet197/1/31
+  shutdown
+
+interface Ethernet197/1/32
+  shutdown
+
+interface Ethernet198/1/1
+  description MIBCVMWNODE06
+  switchport mode trunk
+  switchport trunk allowed vlan 350,561
+  spanning-tree port type edge trunk
+
+interface Ethernet198/1/2
+  description MIBCVMWNODE07
+  switchport mode trunk
+  switchport trunk allowed vlan 350,561
+  spanning-tree port type edge trunk
+
+interface Ethernet198/1/3
+  description MIBCVMWNODE08
+  switchport mode trunk
+  switchport trunk allowed vlan 350,561
+  spanning-tree port type edge trunk
+
+interface Ethernet198/1/4
+  description MIBCVMWNODE09
+  switchport mode trunk
+  switchport trunk allowed vlan 350,561
+  spanning-tree port type edge trunk
+
+interface Ethernet198/1/5
+  description ZAINETTI_SPORT_TEMPORANEO
+  switchport access vlan 1415
+  spanning-tree port type edge
+
+interface Ethernet198/1/6
+  shutdown
+
+interface Ethernet198/1/7
+  shutdown
+
+interface Ethernet198/1/8
+  shutdown
+
+interface Ethernet198/1/9
+  shutdown
+
+interface Ethernet198/1/10
+  shutdown
+
+interface Ethernet198/1/11
+  shutdown
+
+interface Ethernet198/1/12
+  shutdown
+
+interface Ethernet198/1/13
+  shutdown
+
+interface Ethernet198/1/14
+  shutdown
+
+interface Ethernet198/1/15
+  shutdown
+
+interface Ethernet198/1/16
+  shutdown
+
+interface Ethernet198/1/17
+  shutdown
+
+interface Ethernet198/1/18
+  shutdown
+
+interface Ethernet198/1/19
+  shutdown
+
+interface Ethernet198/1/20
+  shutdown
+
+interface Ethernet198/1/21
+  shutdown
+
+interface Ethernet198/1/22
+  shutdown
+
+interface Ethernet198/1/23
+  shutdown
+
+interface Ethernet198/1/24
+  shutdown
+
+interface Ethernet198/1/25
+  shutdown
+
+interface Ethernet198/1/26
+  shutdown
+
+interface Ethernet198/1/27
+  shutdown
+
+interface Ethernet198/1/28
+  shutdown
+
+interface Ethernet198/1/29
+  shutdown
+
+interface Ethernet198/1/30
+  shutdown
+
+interface Ethernet198/1/31
+  shutdown
+
+interface Ethernet198/1/32
+  shutdown
+
+interface Ethernet198/1/33
+  shutdown
+
+interface Ethernet198/1/34
+  shutdown
+
+interface Ethernet198/1/35
+  shutdown
+
+interface Ethernet198/1/36
+  shutdown
+
+interface Ethernet198/1/37
+  shutdown
+
+interface Ethernet198/1/38
+  shutdown
+
+interface Ethernet198/1/39
+  shutdown
+
+interface Ethernet198/1/40
+  shutdown
+
+interface Ethernet198/1/41
+  shutdown
+
+interface Ethernet198/1/42
+  shutdown
+
+interface Ethernet198/1/43
+  shutdown
+
+interface Ethernet198/1/44
+  shutdown
+
+interface Ethernet198/1/45
+  shutdown
+
+interface Ethernet198/1/46
+  shutdown
+
+interface Ethernet198/1/47
+  shutdown
+
+interface Ethernet198/1/48
+  shutdown
+
+interface Ethernet199/1/1
+  description TEST-OTV-BRO
+  shutdown
+  switchport access vlan 3100
+  spanning-tree port type edge
+
+interface Ethernet199/1/2
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/3
+  description MIBCSFTP01
+  switchport access vlan 561
+  spanning-tree port type edge
+
+interface Ethernet199/1/4
+  description MIBCSFTP01
+  switchport access vlan 561
+  spanning-tree port type edge
+
+interface Ethernet199/1/5
+  description MIBCVMWNODE01
+  switchport mode trunk
+  switchport trunk allowed vlan 350,561
+  spanning-tree port type edge trunk
+
+interface Ethernet199/1/6
+  description MIBCVMWNODE02
+  switchport mode trunk
+  switchport trunk allowed vlan 350,561
+  spanning-tree port type edge trunk
+
+interface Ethernet199/1/7
+  description MIBCVMWNODE03
+  switchport mode trunk
+  switchport trunk allowed vlan 350,561
+  spanning-tree port type edge trunk
+
+interface Ethernet199/1/8
+  description MIBCVMWNODE04
+  switchport mode trunk
+  switchport trunk allowed vlan 350,561
+  spanning-tree port type edge trunk
+
+interface Ethernet199/1/9
+  description MIBCVMWNODE05
+  switchport mode trunk
+  switchport trunk allowed vlan 350,561
+  spanning-tree port type edge trunk
+
+interface Ethernet199/1/10
+  description BOX SIMULAZIONE PUNTO VENDITA - CROCE 29/05/2020
+  switchport access vlan 1415
+  spanning-tree port type edge
+
+interface Ethernet199/1/11
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/12
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/13
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/14
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/15
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/16
+  description BOX SIMULAZIONE PUNTO VENDITA
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/17
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/18
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/19
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/20
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/21
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/22
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/23
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/24
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/25
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/26
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/27
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/28
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/29
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/30
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/31
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/32
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/33
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/34
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/35
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/36
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/37
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/38
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/39
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/40
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/41
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/42
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/43
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/44
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/45
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/46
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/47
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+
+interface Ethernet199/1/48
+  shutdown
+  switchport access vlan 1415
+  spanning-tree port type edge
+  vpc orphan-port suspend
+

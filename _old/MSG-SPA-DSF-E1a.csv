@@ -1,0 +1,57 @@
+PORT,NAME,STATUS,VLAN_ID,DUPLEX,SPEED,TYPE
+Gi1/1,esescmsapp1 Slot I,notconnect,635,auto,auto,10/100/1000-TX
+Gi1/2,esescmsapp1 Slot I,notconnect,44,auto,auto,10/100/1000-TX
+Gi1/3,esescmsapp2 Slot I,notconnect,635,auto,auto,10/100/1000-TX
+Gi1/4,esekfxdb1_erog1,disabled,1,auto,auto,10/100/1000-TX
+Gi1/5,esekfxdb1_Intra1,notconnect,634,auto,auto,10/100/1000-TX
+Gi1/6,ESESAPDBS1-DR_LAN2,connected,1408,a-full,a-1000,10/100/1000-TX
+Gi1/7, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/8,ESESAPDBS1-DR_LAN1,connected,1408,a-full,a-1000,10/100/1000-TX
+Gi1/9,esekfxdb2_erog1,disabled,1,auto,auto,10/100/1000-TX
+Gi1/10,esekfxdb2_Intra1,notconnect,634,auto,auto,10/100/1000-TX
+Gi1/11,ESEIBMSDB1-DR_LAN1,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/12,SERVER-HP-IGNITE,connected,808,a-full,a-1000,10/100/1000-TX
+Gi1/13,F5 WEB-CRM Port1/1,disabled,52,auto,auto,10/100/1000-TX
+Gi1/14,esescmsapp2 Slot I,notconnect,44,auto,auto,10/100/1000-TX
+Gi1/15,ESEMIORAVMSRV02_VM,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/16,F5 APP-CRM Port1/1,disabled,57,auto,auto,10/100/1000-TX
+Gi1/17,ESEIBMSDB1-DR_LAN2,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/18,ESEIBMSDB1-DR_LAN3,connected,638,a-full,a-1000,10/100/1000-TX
+Gi1/19,ESEIBMSDB1-DR_LAN4,connected,638,a-full,a-1000,10/100/1000-TX
+Gi1/20,P2P_C7000_VMware_D,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/21,esekenanapp1 Slot,notconnect,636,auto,auto,10/100/1000-TX
+Gi1/22,esekenanapp1 Slot,notconnect,42,auto,auto,10/100/1000-TX
+Gi1/23,P2P_C7000_VMware_D,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/24,SAPDBS1-DR_ETH4,connected,routed,a-full,a-1000,10/100/1000-TX
+Gi1/25,esesbedb1_CL1,notconnect,907,auto,auto,10/100/1000-TX
+Gi1/26,esesbedb1 Eth15,disabled,1408,auto,auto,10/100/1000-TX
+Gi1/27,esesbedb1 Eth19,disabled,1408,auto,auto,10/100/1000-TX
+Gi1/28,ESEMIORAVMSRV02_VM,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/29,ESEMIORAVMSRV02_VM,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/30,ESEMIORAVMSRV02_VM,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/31,F5 APP-SALES Port1,disabled,57,auto,auto,10/100/1000-TX
+Gi1/32,ESEMIORAVMSRV02_MN,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/33,ESEMIORAVMSRV02_HE,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/34,ESEIBMSDB1-Replica,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/35,ESEMIORAVMSRV02_LI,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/36,ESEIBMSDB1-Replica,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/37,ESEMIORAVMSRV02_VM,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/38,esekenanapp2 Slot,notconnect,636,auto,auto,10/100/1000-TX
+Gi1/39,M9000 esebackE4asr,notconnect,42,auto,auto,10/100/1000-TX
+Gi1/40,M9000 esebackE4asr,notconnect,613,auto,auto,10/100/1000-TX
+Gi1/41,ESEMIORAVMSRV02_VM,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/42,ESEMIORAVMSRV01_MN,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/43,ESEMIORAVMSRV01_HE,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/44,ESEMIORAVMSRV01_HE,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/45,esekenanapp2 Slot,notconnect,42,auto,auto,10/100/1000-TX
+Gi1/46,ESESAPAS1-DR NFS-L,notconnect,1141,auto,auto,10/100/1000-TX
+Gi1/47,ESESAPDBS1-DR NFS-,connected,1141,a-full,a-1000,10/100/1000-TX
+Gi1/48, ,notconnect,1,auto,auto,10/100/1000-TX
+Te1/49,P2P_MSG-CIE-DSF1,connected,trunk,full,10G,10GBase-SR
+Te1/50,P2P_MSG-CIE-DSF2,connected,trunk,full,10G,10GBase-SR
+Po10,esesbedb1_PROD,disabled,1408,auto,auto,
+Po20,ESEMIORAVMSRV02,connected,trunk,a-full,a-1000,
+Po30,ESEMIORAVMSRV02_VM,connected,trunk,a-full,a-1000,
+Po40,ESESAPDBS1-DR,connected,1408,a-full,a-1000,
+Po50,ESEIBMSDB1-DR,connected,trunk,a-full,a-1000,
+Po60,ESEIBMSDB1-Replica,connected,trunk,a-full,a-1000,

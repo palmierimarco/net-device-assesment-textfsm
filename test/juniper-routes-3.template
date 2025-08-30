@@ -1,0 +1,39 @@
+# Questo template non funziona bene perchè ci perdiamo i next-hop multipli
+Value Protocol (\S)
+Value Type (\S\S)
+Value Required Prefix (\S+)
+Value List Gateway (\S+)
+Value Distance (\d+)
+Value Metric (\d+)
+Value LastChange (\S+)
+
+# Si noti che nello stato 'Inizio' abbiamo una corrispondenza speciale per una riga di trattini.
+# Questo scarta implicitamente il testo inserito fino al completamento delle intestazioni.
+
+Start
+  ^.*----- -> Routes
+
+# Routes
+#   ^  ${Protocol} ${Type} ${Prefix}\s+via ${Gateway}\s+${Distance}/${Metric}\s+${LastChange} -> Record
+
+# Per estrarre le altre voci del gateway, è necessario procedere in due fasi:
+# Non 'Registrare' fino all'inizio della voce successiva del prefisso 
+# (in caso di righe aggiuntive del gateway) e Analizzare le altre righe del gateway.
+# Per occuparci del primo punto, dovremo apportare due modifiche. 
+# In primo luogo, si rimuove la dichiarazione 'Record' esistente. 
+# In secondo luogo, aggiungiamo un'istruzione prima di quella esistente che,
+# quando corrisponde a una nuova voce di prefisso, 'registra' quella esistente 
+# e poi continua con la riga di input corrente:
+
+# La nuova riga non utilizza le sostituzioni di valore, poiché è necessario salvare i record 
+# di immissione del prefisso precedente, non sovrascriverli. L'istruzione 'Continua' riprende 
+# quindi la regola successiva dopo aver 'registrato' i dati precedenti, utilizzando la 
+# riga di input corrente. Se si esegue questa operazione, si nota che l'output è identico a quello precedente.
+# Il secondo passo per far funzionare l'Elenco è quello di creare una regola per soddisfare le voci aggiuntive del Gateway. 
+# Questa andrà alla fine. Si noti che qui non viene eseguita la registrazione, che avviene solo quando viene elaborata la voce successiva. 
+# Ricordate anche che un EOF causerà anche la "registrazione" della voce corrente.
+
+Routes
+  ^  \S \S\S -> Continue.Record
+  ^  ${Protocol} ${Type} ${Prefix}\s+via ${Gateway}\s+${Distance}/${Metric}\s+${LastChange}
+  ^\s+via ${Gateway}

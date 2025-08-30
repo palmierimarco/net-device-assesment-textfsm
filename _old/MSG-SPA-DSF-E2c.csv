@@ -1,0 +1,53 @@
+PORT,NAME,STATUS,VLAN_ID,DUPLEX,SPEED,TYPE
+Gi1/1,"T6320A-1 PCIEM0.0,",connected,31,a-full,a-1000,10/100/1000-TX
+Gi1/2,"T6320A-1 PCIEM0.0,",connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/3,"T6320A-2 PCIEM1.0,",connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/4,"T6320A-2 PCIEM1.0,",connected,906,a-full,a-1000,10/100/1000-TX
+Gi1/5,T6320FEB3MI-CD g1,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/6,"T6320A-3 PCIEM2.0,",notconnect,168,auto,auto,10/100/1000-TX
+Gi1/7,"T6320A-4 PCIEM3.0,",notconnect,52,auto,auto,10/100/1000-TX
+Gi1/8,"T6320A-4 PCIEM3.0,",connected,58,a-full,a-1000,10/100/1000-TX
+Gi1/9,"T6320B-1 PCIEM0.0,",connected,31,a-full,a-1000,10/100/1000-TX
+Gi1/10,"T6320B-1 PCIEM0.0,",connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/11,"T6320B-2 PCIEM1.0,",connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/12,"T6320B-2 PCIEM1.0,",connected,906,a-full,a-1000,10/100/1000-TX
+Gi1/13,"T6320B-3 PCIEM2.0,",notconnect,1,auto,auto,10/100/1000-TX
+Gi1/14,T6320FEB3MI-CD g3,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/15,"T6320B-4 PCIEM3.0,",connected,52,a-full,a-1000,10/100/1000-TX
+Gi1/16,esesbedb2_CL2,notconnect,907,auto,auto,10/100/1000-TX
+Gi1/17,"T5440-A1 M PCI0,0",notconnect,42,auto,auto,10/100/1000-TX
+Gi1/18,ESEBCKMED-DR-LAN1,disabled,1,auto,auto,10/100/1000-TX
+Gi1/19,ESEBCKMED-DR-LAN2,disabled,1,auto,auto,10/100/1000-TX
+Gi1/20,DD670VTL MILANO,disabled,733,auto,auto,10/100/1000-TX
+Gi1/21,ESEDATADOMAIN_DD42,notconnect,733,auto,auto,10/100/1000-TX
+Gi1/22,ESEDATADOMAIN_DD42,notconnect,733,auto,auto,10/100/1000-TX
+Gi1/23, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/24,esecmsanyapp02_LAN,notconnect,633,auto,auto,10/100/1000-TX
+Gi1/25,"T6320A4-PCIEM3.0,1",connected,52,a-full,a-1000,10/100/1000-TX
+Gi1/26,"T5440-A2 MI PCI5,3",notconnect,57,auto,auto,10/100/1000-TX
+Gi1/27, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/28,ESEKENANAPP1_,notconnect,44,auto,auto,10/100/1000-TX
+Gi1/29, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/30, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/31,ESESPAZIO1_nxge4,connected,trunk,a-full,a-1000,10/100/1000-TX
+Gi1/32, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/33, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/34, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/35, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/36, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/37,ESEBKPSRV-DR-02-la,notconnect,42,auto,auto,10/100/1000-TX
+Gi1/38,ESEBKPSRV-DR-02-la,notconnect,42,auto,auto,10/100/1000-TX
+Gi1/39, ,disabled,804,auto,auto,10/100/1000-TX
+Gi1/40,"T6320B-1 PCIEM0.1,",connected,31,a-full,a-1000,10/100/1000-TX
+Gi1/41,"T6320B-4 PCIEM3.0,",connected,58,a-full,a-1000,10/100/1000-TX
+Gi1/42,MTFS-1 lan3,notconnect,542,auto,auto,10/100/1000-TX
+Gi1/43,SCHEDSRV-ESE01_LAN,notconnect,1820,auto,auto,10/100/1000-TX
+Gi1/44, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/45, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/46, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/47, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/48,mrmese Ce1,notconnect,169,auto,auto,10/100/1000-TX
+Te1/49,P2P_MSG-CIE-DSF1,connected,trunk,full,10G,10GBase-SR
+Te1/50,P2P_MSG-CIE-DSF2,connected,trunk,full,10G,10GBase-SR
+Po10,T6320FEB3MI-CD,notconnect,1,auto,auto,
+Po20,ESEDATADOMAIN_DD42,notconnect,733,auto,auto,

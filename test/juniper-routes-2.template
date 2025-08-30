@@ -1,0 +1,16 @@
+# Questo template non funziona bene perchè ci perdiamo i next-hop multipli
+Value Protocol (\S)
+Value Type (\S\S)
+Value Required Prefix (\S+)
+Value List Gateway (\S+)
+Value Distance (\d+)
+Value Metric (\d+)
+Value LastChange (\S+)
+
+# Si noti che nello stato 'Inizio' abbiamo una corrispondenza speciale per una riga di trattini.
+# Questo scarta implicitamente il testo inserito fino al completamento delle intestazioni.
+Start
+  ^.*----- -> Routes
+
+Routes
+  ^  ${Protocol} ${Type} ${Prefix}\s+via ${Gateway}\s+${Distance}/${Metric}\s+${LastChange} -> Record

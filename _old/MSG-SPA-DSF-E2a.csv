@@ -1,0 +1,56 @@
+PORT,NAME,STATUS,VLAN_ID,DUPLEX,SPEED,TYPE
+Gi1/1,ESEORAGRIDB2_EROG2,notconnect,169,auto,auto,10/100/1000-TX
+Gi1/2,ESEORAGRIDB2_EROG4,notconnect,169,auto,auto,10/100/1000-TX
+Gi1/3,ESEORAGRIDB1_PRIV1,disabled,905,auto,auto,10/100/1000-TX
+Gi1/4,ESEORAGRIDB1_MGNT,disabled,51,auto,auto,10/100/1000-TX
+Gi1/5,ESEORAGRIDB2_EROG1,notconnect,169,auto,auto,10/100/1000-TX
+Gi1/6,ESEORAGRIDB2_EROG3,notconnect,169,auto,auto,10/100/1000-TX
+Gi1/7,ESEORAGRIDB2_PRIV1,notconnect,905,auto,auto,10/100/1000-TX
+Gi1/8,ESEORAGRIDB2_MGNT,notconnect,51,auto,auto,10/100/1000-TX
+Gi1/9,EPGSRV-ESE1_LAN1,disabled,44,auto,auto,10/100/1000-TX
+Gi1/10,EPGSRV-ESE1_LAN3,disabled,44,auto,auto,10/100/1000-TX
+Gi1/11,esecmsanyapp01_LAN,notconnect,169,auto,auto,10/100/1000-TX
+Gi1/12,esecmsanyapp01_LAN,notconnect,633,auto,auto,10/100/1000-TX
+Gi1/13,esecmsanyapp01_LAN,notconnect,804,auto,auto,10/100/1000-TX
+Gi1/14,esecmsanyapp02_LAN,notconnect,169,auto,auto,10/100/1000-TX
+Gi1/15,ESEORAGRIDB1_PrePr,disabled,809,auto,auto,10/100/1000-TX
+Gi1/16,esecmsanyapp02_LAN,notconnect,804,auto,auto,10/100/1000-TX
+Gi1/17,ESEORAGRIDB1_PrePr,disabled,809,auto,auto,10/100/1000-TX
+Gi1/18,ESEORAGRIDB2_PrePr,notconnect,809,auto,auto,10/100/1000-TX
+Gi1/19,ESEORAGRIDB2_PrePr,notconnect,809,auto,auto,10/100/1000-TX
+Gi1/20,eseoragridb3_LAN1,notconnect,51,auto,auto,10/100/1000-TX
+Gi1/21, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/22, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/23, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/24, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/25,Kenan3-I/O-10-nic1,notconnect,42,auto,auto,10/100/1000-TX
+Gi1/26, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/27,Kenan4-I/O-12-nic1,notconnect,42,auto,auto,10/100/1000-TX
+Gi1/28, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/29,Kenan3-I/O-10-nic2,notconnect,627,auto,auto,10/100/1000-TX
+Gi1/30,Kenan3-I/O-9-nic2,notconnect,627,auto,auto,10/100/1000-TX
+Gi1/31, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/32, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/33,nPAR-1 SCMSDBS1 bc,notconnect,42,auto,auto,10/100/1000-TX
+Gi1/34,nPAR-1 SCMSDBS1 cl,notconnect,625,auto,auto,10/100/1000-TX
+Gi1/35, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/36, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/37,siebel-2_prod,notconnect,126,auto,auto,10/100/1000-TX
+Gi1/38,siebel-2_prod,notconnect,126,auto,auto,10/100/1000-TX
+Gi1/39,siebel-2_clus901,notconnect,628,auto,auto,10/100/1000-TX
+Gi1/40,siebel-2_clus901,notconnect,628,auto,auto,10/100/1000-TX
+Gi1/41,siebel-2_clus903,notconnect,629,auto,auto,10/100/1000-TX
+Gi1/42,siebel-2_clus903,notconnect,629,auto,auto,10/100/1000-TX
+Gi1/43,NSF_Siebel_2,notconnect,630,auto,auto,10/100/1000-TX
+Gi1/44,eseoragridb3_LAN7,notconnect,905,auto,auto,10/100/1000-TX
+Gi1/45, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/46,cluster_ibms,notconnect,636,auto,auto,10/100/1000-TX
+Gi1/47, ,notconnect,1,auto,auto,10/100/1000-TX
+Gi1/48, ,notconnect,1,auto,auto,10/100/1000-TX
+Te1/49,P2P_MSG-CIE-DSF1,connected,trunk,full,10G,10GBase-SR
+Te1/50,P2P_MSG-CIE-DSF2,connected,trunk,full,10G,10GBase-SR
+Po2,siebel-2_prod,notconnect,126,auto,auto,
+Po4,vparSAP2_LAN01-2,notconnect,42,auto,auto,
+Po10,ESEORAGRIDB2_EROG,notconnect,169,auto,auto,
+Po11,ESEORAGRIDB1_PREPR,disabled,809,auto,auto,
+Po12,ESEORAGRIDB2_PREPR,notconnect,809,auto,auto,
